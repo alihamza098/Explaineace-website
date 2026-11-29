@@ -1,53 +1,64 @@
 "use client";
 
 import React, { useState, useEffect, useRef } from "react";
-import Link from "next/link";
-import { Play, ArrowRight, Pause, RotateCw, Sparkles, CheckCircle2, Film } from "lucide-react";
-import { VideoModal } from "@/components/VideoModal";
-import { projects } from "@/data/projects";
+import Image from "next/image";
+import { Play, ArrowRight, Pause, Volume2, Sparkles, CheckCircle2, Film } from "lucide-react";
 
 export const StudioHero: React.FC = () => {
-  const [modalOpen, setModalOpen] = useState(false);
-  const [isPaused, setIsPaused] = useState(false);
-  const [isOffscreen, setIsOffscreen] = useState(false);
-  const [isReducedMotion, setIsReducedMotion] = useState(false);
+  const [isPlaying, setIsPlaying] = useState(false);
   const heroRef = useRef<HTMLElement>(null);
-  const canvasRef = useRef<HTMLCanvasElement>(null);
-  const animFrameRef = useRef<number | null>(null);
+  const videoRef = useRef<HTMLVideoElement>(null);
+  const playerContainerRef = useRef<HTMLDivElement>(null);
 
-  // Orbitra One is the premier launch film
-  const launchFilm = projects.find((p) => p.id === "orbitra-one-saas-promo") || projects[0];
-
-  // Check prefers-reduced-motion
-  useEffect(() => {
-    if (typeof window !== "undefined") {
-      const mediaQuery = window.matchMedia("(prefers-reduced-motion: reduce)");
-      setIsReducedMotion(mediaQuery.matches);
-      const listener = (e: MediaQueryListEvent) => setIsReducedMotion(e.matches);
-      mediaQuery.addEventListener("change", listener);
-      return () => mediaQuery.removeEventListener("change", listener);
+  // Play video with audio
+  const handlePlayVideo = () => {
+    if (videoRef.current) {
+      videoRef.current
+        .play()
+        .then(() => {
+          setIsPlaying(true);
+        })
+        .catch((err) => {
+          console.warn("Autoplay with audio blocked or interrupted:", err);
+          setIsPlaying(true);
+        });
+    } else {
+      setIsPlaying(true);
     }
-  }, []);
 
-  // Pause rendering when hero is offscreen or document is hidden
+    // On mobile, ensure video is in view
+    if (window.innerWidth < 1024 && playerContainerRef.current) {
+      playerContainerRef.current.scrollIntoView({ behavior: "smooth", block: "center" });
+    }
+  };
+
+  const handlePauseVideo = () => {
+    if (videoRef.current) {
+      videoRef.current.pause();
+    }
+    setIsPlaying(false);
+  };
+
+  // Auto-pause video when scrolled completely offscreen or tab hidden
   useEffect(() => {
     if (!heroRef.current || typeof window === "undefined") return;
 
     const observer = new IntersectionObserver(
       ([entry]) => {
-        setIsOffscreen(!entry.isIntersecting);
+        if (!entry.isIntersecting && videoRef.current && !videoRef.current.paused) {
+          videoRef.current.pause();
+          setIsPlaying(false);
+        }
       },
-      { threshold: 0.1 }
+      { threshold: 0.15 }
     );
 
     observer.observe(heroRef.current);
 
     const handleVisibilityChange = () => {
-      if (document.hidden) {
-        setIsOffscreen(true);
-      } else if (heroRef.current) {
-        const rect = heroRef.current.getBoundingClientRect();
-        setIsOffscreen(rect.bottom < 0 || rect.top > window.innerHeight);
+      if (document.hidden && videoRef.current && !videoRef.current.paused) {
+        videoRef.current.pause();
+        setIsPlaying(false);
       }
     };
 
@@ -59,124 +70,6 @@ export const StudioHero: React.FC = () => {
     };
   }, []);
 
-  // Canvas sculptural chrome loop simulation that turns and catches soft lime reflections
-  useEffect(() => {
-    const canvas = canvasRef.current;
-    if (!canvas) return;
-
-    const ctx = canvas.getContext("2d");
-    if (!ctx) return;
-
-    let width = (canvas.width = canvas.offsetWidth * (window.devicePixelRatio || 1));
-    let height = (canvas.height = canvas.offsetHeight * (window.devicePixelRatio || 1));
-
-    let angle = 0;
-    const shouldAnimate = !isPaused && !isOffscreen && !isReducedMotion;
-
-    const drawSculpture = () => {
-      ctx.clearRect(0, 0, width, height);
-
-      const cx = width * 0.5;
-      const cy = height * 0.5;
-      const baseR = Math.min(width, height) * 0.36;
-
-      // Draw 3 intertwined chrome ribbon loops with soft lime specular highlights
-      const ribbons = [
-        { rotOffset: 0, tilt: 0.35, scaleX: 1.0, scaleY: 0.58 },
-        { rotOffset: Math.PI / 3, tilt: -0.4, scaleX: 0.88, scaleY: 0.72 },
-        { rotOffset: (Math.PI * 2) / 3, tilt: 0.2, scaleX: 0.95, scaleY: 0.64 },
-      ];
-
-      ribbons.forEach((ribbon, idx) => {
-        const theta = angle + ribbon.rotOffset;
-        const currentR = baseR * (1 + 0.08 * Math.sin(theta * 1.5));
-
-        ctx.save();
-        ctx.translate(cx, cy);
-        ctx.rotate(theta * 0.6);
-        ctx.scale(ribbon.scaleX, ribbon.scaleY);
-
-        // Path of smooth Möbius-like elliptic curve
-        ctx.beginPath();
-        const steps = 72;
-        for (let i = 0; i <= steps; i++) {
-          const t = (i / steps) * Math.PI * 2;
-          const r = currentR * (1 + 0.18 * Math.cos(t * 3 + theta));
-          const px = r * Math.cos(t);
-          const py = r * Math.sin(t);
-          if (i === 0) ctx.moveTo(px, py);
-          else ctx.lineTo(px, py);
-        }
-        ctx.closePath();
-
-        // Chrome gradient with soft acid-lime catch reflection
-        const grad = ctx.createLinearGradient(
-          -currentR * Math.cos(theta),
-          -currentR * Math.sin(theta),
-          currentR * Math.cos(theta),
-          currentR * Math.sin(theta)
-        );
-
-        grad.addColorStop(0, "rgba(255, 255, 255, 0.75)");
-        grad.addColorStop(0.2, "rgba(180, 190, 205, 0.45)");
-        grad.addColorStop(0.45, "rgba(212, 255, 58, 0.55)"); // Acid-lime reflection
-        grad.addColorStop(0.7, "rgba(130, 145, 170, 0.35)");
-        grad.addColorStop(0.9, "rgba(255, 255, 255, 0.85)");
-        grad.addColorStop(1, "rgba(212, 255, 58, 0.4)"); // Soft lime catch
-
-        ctx.strokeStyle = grad;
-        ctx.lineWidth = 14 * (window.devicePixelRatio || 1);
-        ctx.lineCap = "round";
-        ctx.lineJoin = "round";
-        ctx.shadowColor = "rgba(212, 255, 58, 0.35)";
-        ctx.shadowBlur = 24 * (window.devicePixelRatio || 1);
-        ctx.stroke();
-
-        // Inner specular white glint
-        ctx.beginPath();
-        for (let i = 0; i <= steps; i += 2) {
-          const t = (i / steps) * Math.PI * 2;
-          const r = currentR * (1 + 0.18 * Math.cos(t * 3 + theta));
-          const px = r * Math.cos(t);
-          const py = r * Math.sin(t);
-          if (i === 0) ctx.moveTo(px, py);
-          else ctx.lineTo(px, py);
-        }
-        ctx.strokeStyle = "rgba(255, 255, 255, 0.6)";
-        ctx.lineWidth = 2.5 * (window.devicePixelRatio || 1);
-        ctx.shadowBlur = 0;
-        ctx.stroke();
-
-        ctx.restore();
-      });
-
-      if (shouldAnimate) {
-        angle += 0.0075;
-        animFrameRef.current = requestAnimationFrame(drawSculpture);
-      }
-    };
-
-    drawSculpture();
-
-    const handleResize = () => {
-      if (!canvas) return;
-      width = canvas.width = canvas.offsetWidth * (window.devicePixelRatio || 1);
-      height = canvas.height = canvas.offsetHeight * (window.devicePixelRatio || 1);
-      drawSculpture();
-    };
-
-    window.addEventListener("resize", handleResize);
-
-    return () => {
-      if (animFrameRef.current) cancelAnimationFrame(animFrameRef.current);
-      window.removeEventListener("resize", handleResize);
-    };
-  }, [isPaused, isOffscreen, isReducedMotion]);
-
-  const togglePause = () => {
-    setIsPaused((prev) => !prev);
-  };
-
   return (
     <section
       ref={heroRef}
@@ -187,15 +80,13 @@ export const StudioHero: React.FC = () => {
       <div className="absolute inset-0 overflow-hidden pointer-events-none -z-10">
         <div className="absolute inset-0 bg-grid opacity-70" />
         <div className="aurora absolute top-[10%] left-1/2 -translate-x-1/2 w-[720px] h-[400px] bg-brand-600/15 blur-[140px] rounded-full" />
-        <div className="absolute top-[25%] right-[10%] w-[380px] h-[380px] bg-[#D4FF3A]/8 blur-[130px] rounded-full" />
+        <div className="absolute top-[25%] right-[10%] w-[420px] h-[420px] bg-[#D4FF3A]/10 blur-[140px] rounded-full" />
       </div>
 
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-center">
-          
           {/* Left Column: Studio Headline, 3-Pillar First-Screen Value, Actions */}
           <div className="lg:col-span-7 text-left space-y-6 sm:space-y-7">
-            
             {/* Studio Badge */}
             <div className="inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-white/[0.04] border border-white/[0.1] backdrop-blur-md">
               <span className="w-2 h-2 rounded-full bg-[#D4FF3A] animate-pulse" />
@@ -223,7 +114,7 @@ export const StudioHero: React.FC = () => {
               </span>
             </h1>
 
-            {/* Supporting Line (Exact) */}
+            {/* Supporting Line */}
             <p className="text-base sm:text-xl text-[#E6E1D8] font-normal leading-relaxed max-w-2xl">
               Launch your software with a product film, show people how it works with clear tutorials, and get social cuts ready for every screen.
             </p>
@@ -264,15 +155,15 @@ export const StudioHero: React.FC = () => {
               {/* Secondary Action: Watch launch film */}
               <button
                 type="button"
-                onClick={() => setModalOpen(true)}
+                onClick={handlePlayVideo}
                 className="inline-flex items-center justify-center gap-2.5 text-sm font-semibold text-white bg-white/[0.06] hover:bg-white/[0.12] border border-white/[0.12] hover:border-white/25 px-6 py-3.5 rounded-full backdrop-blur-md transition-all duration-200 hover:-translate-y-0.5 group"
-                aria-label={`Watch launch film: ${launchFilm.title}`}
+                aria-label="Watch ExplainerAce launch film (0:38)"
               >
                 <span className="w-6 h-6 rounded-full bg-[#D4FF3A]/20 flex items-center justify-center text-[#D4FF3A] group-hover:scale-110 transition-transform">
                   <Play className="w-3 h-3 fill-current ml-0.5" />
                 </span>
                 <span>Watch launch film</span>
-                <span className="text-xs text-slate-400 font-mono">({launchFilm.duration})</span>
+                <span className="text-xs text-slate-400 font-mono">(0:38)</span>
               </button>
             </div>
 
@@ -282,82 +173,100 @@ export const StudioHero: React.FC = () => {
             </p>
           </div>
 
-          {/* Right Column: Sculptural Chrome Loop with Soft Lime Reflection */}
-          <div className="lg:col-span-5 relative flex flex-col items-center justify-center mt-6 lg:mt-0">
-            {/* The Sculptural Loop Container */}
-            <div className="relative w-full max-w-[460px] aspect-square rounded-3xl p-2 bg-gradient-to-b from-white/10 via-transparent to-white/5 border border-white/[0.08] shadow-2xl overflow-hidden flex items-center justify-center">
-              
-              {/* Ambient lime glow catch behind sculpture */}
-              <div className="absolute inset-8 rounded-full bg-gradient-to-tr from-brand-600/20 via-[#D4FF3A]/15 to-transparent blur-3xl pointer-events-none" />
+          {/* Right Column: Main Website Hero Video Player */}
+          <div
+            ref={playerContainerRef}
+            className="lg:col-span-5 relative flex flex-col items-center justify-center mt-6 lg:mt-0"
+          >
+            {/* Ambient lime glow catch behind video frame */}
+            <div className="absolute -inset-3 rounded-3xl bg-gradient-to-tr from-brand-600/25 via-[#D4FF3A]/20 to-transparent blur-3xl pointer-events-none" />
 
-              {/* HTML5 Canvas Sculptural Chrome Loop */}
-              <canvas
-                ref={canvasRef}
-                className={`w-full h-full object-contain relative z-10 transition-opacity duration-500 ${
-                  isPaused ? "opacity-90" : "opacity-100"
-                }`}
-                aria-label="Sculptural chrome loop catching soft lime reflections"
-              />
-
-              {/* Still Fallback Graphic (rendered behind/for non-JS or reduced motion) */}
-              <noscript>
-                <div className="absolute inset-4 rounded-2xl bg-[#0F1118] border border-white/10 flex items-center justify-center text-center p-6 text-slate-300">
-                  <p className="text-sm">Studio Chrome Visual · ExplainerAce</p>
-                </div>
-              </noscript>
-
-              {/* In-Frame Motion HUD Controls */}
-              <div className="absolute bottom-4 left-4 right-4 z-20 flex items-center justify-between pointer-events-auto">
-                <div className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-black/75 backdrop-blur-md border border-white/[0.1] text-[11px] text-slate-300">
-                  <span className={`w-1.5 h-1.5 rounded-full ${isPaused ? "bg-amber-400" : "bg-[#D4FF3A] animate-pulse"}`} />
-                  <span>{isPaused ? "Loop Paused" : "Sculptural Chrome Loop"}</span>
-                </div>
-
-                <button
-                  type="button"
-                  onClick={togglePause}
-                  className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-black/80 hover:bg-white/[0.15] backdrop-blur-md border border-white/[0.15] text-[11px] font-medium text-slate-200 transition-colors"
-                  aria-label={isPaused ? "Resume chrome animation" : "Pause chrome animation"}
-                >
-                  {isPaused ? (
-                    <>
-                      <RotateCw className="w-3 h-3 text-[#D4FF3A]" />
-                      <span>Resume</span>
-                    </>
-                  ) : (
-                    <>
-                      <Pause className="w-3 h-3 text-slate-400" />
-                      <span>Pause</span>
-                    </>
-                  )}
-                </button>
-              </div>
-
-              {/* Click to Preview Film Badge */}
-              <button
-                type="button"
-                onClick={() => setModalOpen(true)}
-                className="absolute top-4 right-4 z-20 inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-black/80 hover:bg-black text-[11px] font-semibold text-[#D4FF3A] border border-[#D4FF3A]/30 backdrop-blur-md shadow-md transition-transform hover:scale-105"
+            {/* 16:9 Video Player Frame */}
+            <div className="relative w-full max-w-[560px] aspect-video rounded-2xl sm:rounded-3xl border border-white/[0.12] bg-[#0E1015] shadow-2xl overflow-hidden group">
+              {/* HTML5 Native Video Tag */}
+              <video
+                ref={videoRef}
+                controls={isPlaying}
+                playsInline
+                preload="metadata"
+                poster="/hero/explainerace-saas-product-video-studio-hero-poster-play.webp"
+                src="/hero/explainerace-saas-product-video-studio-hero-1080p-web.mp4"
+                className="w-full h-full object-cover relative z-10"
+                onPlay={() => setIsPlaying(true)}
+                onPause={() => setIsPlaying(false)}
+                onEnded={() => setIsPlaying(false)}
               >
+                Your browser does not support the video tag.
+              </video>
+
+              {/* Click-to-Play Facade (visible before playing) */}
+              {!isPlaying && (
+                <div
+                  onClick={handlePlayVideo}
+                  className="absolute inset-0 z-20 flex flex-col items-center justify-center cursor-pointer transition-all duration-300 bg-black/20 hover:bg-black/10 group"
+                  role="button"
+                  tabIndex={0}
+                  onKeyDown={(e) => {
+                    if (e.key === "Enter" || e.key === " ") {
+                      e.preventDefault();
+                      handlePlayVideo();
+                    }
+                  }}
+                  aria-label="Click to play ExplainerAce hero video with sound"
+                >
+                  {/* Poster Image */}
+                  <div className="absolute inset-0 -z-10">
+                    <Image
+                      src="/hero/explainerace-saas-product-video-studio-hero-poster-play.webp"
+                      alt="Need a VIDEO? ExplainerAce Hero Film"
+                      fill
+                      className="object-cover"
+                      priority
+                      sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 560px"
+                    />
+                    <div className="absolute inset-0 bg-gradient-to-t from-black/60 via-transparent to-black/30" />
+                  </div>
+
+                  {/* Top Header Pill */}
+                  <div className="absolute top-3.5 left-3.5 right-3.5 flex items-center justify-between pointer-events-none">
+                    <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-black/75 backdrop-blur-md border border-white/[0.1] text-[11px] text-warm-200 font-mono">
+                      <span className="w-2 h-2 rounded-full bg-[#D4FF3A] animate-pulse" />
+                      <span>ExplainerAce Studio Film</span>
+                    </div>
+
+                    <div className="px-2.5 py-1 rounded-full bg-black/75 backdrop-blur-md border border-[#D4FF3A]/30 text-[11px] font-mono font-semibold text-[#D4FF3A]">
+                      1080p · 0:38
+                    </div>
+                  </div>
+
+                  {/* Center Glowing Play Button */}
+                  <div className="relative z-10 w-16 h-16 sm:w-20 sm:h-20 rounded-full bg-[#D4FF3A] text-black flex items-center justify-center shadow-lime-glow-lg group-hover:scale-110 group-active:scale-95 transition-all duration-300">
+                    <Play className="w-7 h-7 sm:w-8 sm:h-8 fill-black text-black ml-1" />
+                  </div>
+
+                  {/* Bottom Audio Cue Pill */}
+                  <div className="absolute bottom-3.5 left-3.5 right-3.5 flex items-center justify-between px-3.5 py-1.5 rounded-xl bg-black/80 backdrop-blur-md border border-white/[0.12] text-xs text-warm-200">
+                    <div className="flex items-center gap-1.5 font-medium">
+                      <Volume2 className="w-3.5 h-3.5 text-[#D4FF3A]" />
+                      <span>Click to watch with sound</span>
+                    </div>
+                    <span className="text-[11px] font-mono text-warm-400">38.3s</span>
+                  </div>
+                </div>
+              )}
+            </div>
+
+            {/* Video Footer Caption */}
+            <div className="mt-3 flex items-center justify-between w-full max-w-[560px] px-2 text-[11px] text-slate-400 font-mono">
+              <span className="flex items-center gap-1.5">
                 <Film className="w-3.5 h-3.5 text-[#D4FF3A]" />
-                <span>Orbitra One (4K)</span>
-              </button>
+                <span>ExplainerAce Official Studio Reel</span>
+              </span>
+              <span>1920×1080 · 30fps</span>
             </div>
           </div>
-
         </div>
       </div>
-
-      {/* On-Demand Video Modal for Launch Film */}
-      <VideoModal
-        isOpen={modalOpen}
-        onClose={() => setModalOpen(false)}
-        videoId={launchFilm.videoId}
-        videoUrl={launchFilm.videoUrl}
-        title={launchFilm.title}
-        category={launchFilm.category}
-        projectId={launchFilm.id}
-      />
     </section>
   );
 };
