@@ -23,14 +23,14 @@ import PublishingOptions from "@/components/studio/PublishingOptions";
 export const metadata: Metadata = {
   title: "Explainer Video Cost & Pricing from $249 | ExplainerAce",
   description:
-    "How much does an explainer video cost? Campaign packages from $249, single 60s videos from $120 — transparent rates, 4–15 day turnaround, commercial rights included.",
+    "How much does an explainer video cost? Campaign packages from $249, single 60s videos from $120 — transparent rates, 2–5 day turnaround, commercial rights included.",
   alternates: {
     canonical: "https://explainerace.com/pricing",
   },
   openGraph: {
     title: "Explainer Video Cost & Pricing from $249 | ExplainerAce",
     description:
-      "How much does an explainer video cost? Campaign packages from $249, single 60s videos from $120 — transparent rates, 4–15 day turnaround, commercial rights included.",
+      "How much does an explainer video cost? Campaign packages from $249, single 60s videos from $120 — transparent rates, 2–5 day turnaround, commercial rights included.",
     url: "https://explainerace.com/pricing",
     type: "website",
     images: [
@@ -46,7 +46,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "Explainer Video Cost & Pricing from $249 | ExplainerAce",
     description:
-      "How much does an explainer video cost? Campaign packages from $249, single 60s videos from $120 — transparent rates, 4–15 day turnaround, commercial rights included.",
+      "How much does an explainer video cost? Campaign packages from $249, single 60s videos from $120 — transparent rates, 2–5 day turnaround, commercial rights included.",
     images: ["https://img.youtube.com/vi/ruSnnvafJdc/maxresdefault.jpg"],
   },
 };
@@ -135,7 +135,7 @@ export default function PricingPage() {
                 <span>•</span>
                 <span className="flex items-center gap-1.5 text-warm-300">
                   <Zap className="w-3.5 h-3.5 text-amber-400" />
-                  Fast Turnarounds (2–4 Days)
+                  Fast Turnarounds (2–5 Days)
                 </span>
               </div>
             </div>

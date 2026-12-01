@@ -169,7 +169,7 @@ export const StudioHero: React.FC = () => {
 
             {/* Quick reassurance */}
             <p className="fade-up text-xs text-slate-400" style={{ "--d": "640ms" } as React.CSSProperties}>
-              Introductory campaign packages from $249 · Turnaround in 4–10 business days · 2 revision rounds
+              Introductory campaign packages from $249 · Turnaround in 2–5 business days · 2 revision rounds
             </p>
           </div>
 
