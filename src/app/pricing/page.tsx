@@ -21,16 +21,16 @@ import CampaignPackages from "@/components/studio/CampaignPackages";
 import PublishingOptions from "@/components/studio/PublishingOptions";
 
 export const metadata: Metadata = {
-  title: "SaaS Video Campaign Packages & Single-Video Pricing | ExplainerAce",
+  title: "Explainer Video Cost & Pricing from $249 | ExplainerAce",
   description:
-    "Complete video systems from $249: 1 landscape master + tailored social edits in 16:9, 1:1, and 9:16. Or single-video rates from $120. View transparent rates.",
+    "How much does an explainer video cost? Campaign packages from $249, single 60s videos from $120 — transparent rates, 4–15 day turnaround, commercial rights included.",
   alternates: {
     canonical: "https://explainerace.com/pricing",
   },
   openGraph: {
-    title: "SaaS Video Campaign Packages & Single-Video Pricing | ExplainerAce",
+    title: "Explainer Video Cost & Pricing from $249 | ExplainerAce",
     description:
-      "Complete video systems from $249: 1 landscape master + tailored social edits in 16:9, 1:1, and 9:16. Or single-video rates from $120. View transparent rates.",
+      "How much does an explainer video cost? Campaign packages from $249, single 60s videos from $120 — transparent rates, 4–15 day turnaround, commercial rights included.",
     url: "https://explainerace.com/pricing",
     type: "website",
     images: [
@@ -44,9 +44,9 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "SaaS Video Campaign Packages & Single-Video Pricing | ExplainerAce",
+    title: "Explainer Video Cost & Pricing from $249 | ExplainerAce",
     description:
-      "Complete video systems from $249: 1 landscape master + tailored social edits in 16:9, 1:1, and 9:16. Or single-video rates from $120. View transparent rates.",
+      "How much does an explainer video cost? Campaign packages from $249, single 60s videos from $120 — transparent rates, 4–15 day turnaround, commercial rights included.",
     images: ["https://img.youtube.com/vi/ruSnnvafJdc/maxresdefault.jpg"],
   },
 };
