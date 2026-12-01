@@ -3,6 +3,7 @@
 import React from "react";
 import { Check, Clock, Sparkles, ArrowRight, ShieldCheck, FileVideo, Layers } from "lucide-react";
 import { campaignPackages, CampaignPackage, packageInclusionsNote } from "@/data/packages";
+import { Reveal } from "@/components/motion/Reveal";
 
 interface CampaignPackagesProps {
   onSelectPackage?: (pkgId: CampaignPackage["id"]) => void;
@@ -35,6 +36,7 @@ export const CampaignPackages: React.FC<CampaignPackagesProps> = ({
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
         
         {/* Header */}
+        <Reveal>
         <div className="text-center max-w-3xl mx-auto mb-14 sm:mb-20">
           <div className="inline-flex items-center gap-2 px-3.5 py-1 rounded-full bg-white/[0.04] border border-white/[0.08] text-xs font-semibold text-[#D4FF3A] uppercase tracking-wider mb-4">
             <Sparkles className="w-3.5 h-3.5" />
@@ -69,17 +71,18 @@ export const CampaignPackages: React.FC<CampaignPackagesProps> = ({
             </span>
           </div>
         </div>
+        </Reveal>
 
         {/* 3 Pricing Cards Grid */}
         <div className="grid grid-cols-1 md:grid-cols-3 gap-6 lg:gap-8 items-stretch">
-          {campaignPackages.map((pkg) => {
+          {campaignPackages.map((pkg, idx) => {
             const isFeatured = Boolean(pkg.featured);
             const isChosen = selectedPackageId === pkg.id;
 
             return (
+              <Reveal key={pkg.id} delay={idx * 120} variant="scale" className="h-full">
               <div
-                key={pkg.id}
-                className={`relative rounded-3xl p-6 sm:p-8 flex flex-col justify-between transition-all duration-300 ${
+                className={`relative h-full rounded-3xl p-6 sm:p-8 flex flex-col justify-between transition-all duration-300 ${
                   isFeatured
                     ? "bg-gradient-to-b from-[#131724] to-[#0D101A] border-2 border-[#D4FF3A] shadow-lime-glow -translate-y-1.5 z-20"
                     : "bg-[#0E111A] border border-white/[0.08] hover:border-white/20 shadow-card"
@@ -190,6 +193,7 @@ export const CampaignPackages: React.FC<CampaignPackagesProps> = ({
                   </p>
                 </div>
               </div>
+              </Reveal>
             );
           })}
         </div>

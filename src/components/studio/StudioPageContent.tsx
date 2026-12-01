@@ -11,6 +11,8 @@ import { TrustBlock } from "@/components/TrustBlock";
 import { ProcessTimeline } from "@/components/ProcessTimeline";
 import { HomeFaq } from "@/components/HomeFaq";
 import { CampaignPackage, PublishingOption } from "@/data/packages";
+import { Reveal } from "@/components/motion/Reveal";
+import { Marquee } from "@/components/motion/Marquee";
 
 export default function StudioPageContent() {
   const [selectedPackage, setSelectedPackage] =
@@ -35,11 +37,27 @@ export default function StudioPageContent() {
       {/* 1. Studio Hero */}
       <StudioHero />
 
+      {/* 1b. Services marquee */}
+      <Marquee
+        className="py-5 border-b border-white/[0.06] bg-[#08090E]"
+        items={[
+          "SaaS Launch Films",
+          "Product Walkthroughs",
+          "App Store Previews",
+          "AI UGC Ads",
+          "Screencast Tutorials",
+          "Onboarding Videos",
+          "Custom UI Motion",
+        ]}
+      />
+
       {/* 2. Selected Films (Orbitra One, Bloom, Bybit) */}
       <SelectedFilms />
 
       {/* 3. Signature Showcase: One feature. Three frames. */}
-      <CampaignShowcase />
+      <Reveal>
+        <CampaignShowcase />
+      </Reveal>
 
       {/* 4. Campaign Packages ($249, $499 Featured, $899) */}
       <CampaignPackages
@@ -48,28 +66,38 @@ export default function StudioPageContent() {
       />
 
       {/* 5. Who hits publish? Optional publishing + Sample $598 Runway Calendar */}
-      <PublishingOptions
-        selectedPublishingId={selectedPublishing}
-        onSelectPublishing={handleSelectPublishing}
-        selectedPackageId={selectedPackage}
-      />
+      <Reveal>
+        <PublishingOptions
+          selectedPublishingId={selectedPublishing}
+          onSelectPublishing={handleSelectPublishing}
+          selectedPackageId={selectedPackage}
+        />
+      </Reveal>
 
       {/* 6. Project Inquiry Form with Live Quote Estimate */}
-      <StudioInquiry
-        initialPackage={selectedPackage}
-        initialPublishing={selectedPublishing}
-        onPackageChange={setSelectedPackage}
-        onPublishingChange={setSelectedPublishing}
-      />
+      <Reveal>
+        <StudioInquiry
+          initialPackage={selectedPackage}
+          initialPublishing={selectedPublishing}
+          onPackageChange={setSelectedPackage}
+          onPublishingChange={setSelectedPublishing}
+        />
+      </Reveal>
 
       {/* 7. Verified Social Proof & Track Record */}
-      <TrustBlock />
+      <Reveal>
+        <TrustBlock />
+      </Reveal>
 
       {/* 8. 4-Step Production Process */}
-      <ProcessTimeline />
+      <Reveal>
+        <ProcessTimeline />
+      </Reveal>
 
       {/* 9. Frequently Asked Questions */}
-      <HomeFaq />
+      <Reveal>
+        <HomeFaq />
+      </Reveal>
     </>
   );
 }

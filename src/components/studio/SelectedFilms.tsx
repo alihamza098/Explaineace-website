@@ -6,6 +6,7 @@ import Link from "next/link";
 import { Play, ArrowRight, Sparkles, Clock, ExternalLink } from "lucide-react";
 import { projects } from "@/data/projects";
 import { VideoModal } from "@/components/VideoModal";
+import { Reveal } from "@/components/motion/Reveal";
 
 export const SelectedFilms: React.FC = () => {
   const [activeModalProject, setActiveModalProject] = useState<typeof projects[0] | null>(null);
@@ -44,6 +45,7 @@ export const SelectedFilms: React.FC = () => {
 
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
         {/* Section Header */}
+        <Reveal>
         <div className="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-12 sm:mb-16">
           <div className="max-w-2xl">
             <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-white/[0.04] border border-white/[0.08] text-xs font-semibold text-[#D4FF3A] uppercase tracking-wider mb-3">
@@ -66,14 +68,15 @@ export const SelectedFilms: React.FC = () => {
             <ArrowRight className="w-4 h-4 group-hover:translate-x-1 transition-transform" />
           </Link>
         </div>
+        </Reveal>
 
         {/* 3 Featured Films Grid */}
         <div className="grid grid-cols-1 md:grid-cols-3 gap-6 lg:gap-8">
-          {selectedFilms.map(({ project, buyerLabel, highlight }) => {
+          {selectedFilms.map(({ project, buyerLabel, highlight }, idx) => {
             return (
+              <Reveal key={project.id} delay={idx * 120} variant="scale" className="h-full">
               <div
-                key={project.id}
-                className="group relative rounded-2xl sm:rounded-3xl bg-[#0F121C] border border-white/[0.08] hover:border-[#D4FF3A]/30 overflow-hidden transition-all duration-300 flex flex-col justify-between hover:-translate-y-1 shadow-card"
+                className="group relative rounded-2xl sm:rounded-3xl bg-[#0F121C] border border-white/[0.08] hover:border-[#D4FF3A]/30 overflow-hidden transition-all duration-300 flex flex-col justify-between hover:-translate-y-1 shadow-card h-full"
               >
                 <div>
                   {/* Video Poster Thumbnail & Play Trigger */}
@@ -155,6 +158,7 @@ export const SelectedFilms: React.FC = () => {
                   </Link>
                 </div>
               </div>
+              </Reveal>
             );
           })}
         </div>

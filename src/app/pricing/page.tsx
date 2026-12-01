@@ -78,6 +78,22 @@ export default function PricingPage() {
           <div className="absolute top-1/6 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[800px] h-[400px] bg-accent-lime/[0.04] blur-[150px] rounded-full" />
         </div>
 
+        {/* Page header */}
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+          <div className="text-center max-w-3xl mx-auto mb-14 sm:mb-20">
+            <div className="inline-flex items-center gap-2 px-3.5 py-1 rounded-full bg-white/[0.04] border border-white/[0.1] text-accent-lime text-xs font-mono uppercase tracking-wider mb-4">
+              <Sparkles className="w-3.5 h-3.5 text-accent-lime" />
+              <span>Pricing</span>
+            </div>
+            <h1 className="text-4xl sm:text-5xl lg:text-6xl font-extrabold tracking-tight text-warm-50 font-display">
+              Campaign packages &amp; single-video rates
+            </h1>
+            <p className="mt-4 text-base sm:text-lg text-warm-300 leading-relaxed max-w-2xl mx-auto">
+              Complete video systems from $249 — or a single video from $120. Every price includes 100% commercial broadcast rights.
+            </p>
+          </div>
+        </div>
+
         {/* 1. Featured Campaign Packages */}
         <CampaignPackages />
 

@@ -80,7 +80,7 @@ export const StudioHero: React.FC = () => {
       <div className="absolute inset-0 overflow-hidden pointer-events-none -z-10">
         <div className="absolute inset-0 bg-grid opacity-70" />
         <div className="aurora absolute top-[10%] left-1/2 -translate-x-1/2 w-[720px] h-[400px] bg-brand-600/15 blur-[140px] rounded-full" />
-        <div className="absolute top-[25%] right-[10%] w-[420px] h-[420px] bg-[#D4FF3A]/10 blur-[140px] rounded-full" />
+        <div className="aurora-slow absolute top-[25%] right-[10%] w-[420px] h-[420px] bg-[#D4FF3A]/10 blur-[140px] rounded-full" />
       </div>
 
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
@@ -88,7 +88,7 @@ export const StudioHero: React.FC = () => {
           {/* Left Column: Studio Headline, 3-Pillar First-Screen Value, Actions */}
           <div className="lg:col-span-7 text-left space-y-6 sm:space-y-7">
             {/* Studio Badge */}
-            <div className="inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-white/[0.04] border border-white/[0.1] backdrop-blur-md">
+            <div className="fade-up inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-white/[0.04] border border-white/[0.1] backdrop-blur-md" style={{ "--d": "0ms" } as React.CSSProperties}>
               <span className="w-2 h-2 rounded-full bg-[#D4FF3A] animate-pulse" />
               <span className="text-xs font-semibold tracking-wider uppercase text-slate-300">
                 Animated Product Video Studio
@@ -106,7 +106,7 @@ export const StudioHero: React.FC = () => {
               </span>
               <span className="line-mask">
                 <span
-                  className="line-rise bg-gradient-to-r from-[#FAF8F5] via-slate-100 to-[#D4FF3A] bg-clip-text text-transparent"
+                  className="line-rise text-shimmer bg-gradient-to-r from-[#FAF8F5] via-slate-100 to-[#D4FF3A] bg-clip-text text-transparent"
                   style={{ "--d": "180ms" } as React.CSSProperties}
                 >
                   in motion.
@@ -115,12 +115,12 @@ export const StudioHero: React.FC = () => {
             </h1>
 
             {/* Supporting Line */}
-            <p className="text-base sm:text-xl text-[#E6E1D8] font-normal leading-relaxed max-w-2xl">
+            <p className="fade-up text-base sm:text-xl text-[#E6E1D8] font-normal leading-relaxed max-w-2xl" style={{ "--d": "300ms" } as React.CSSProperties}>
               Launch your software with a product film, show people how it works with clear tutorials, and get social cuts ready for every screen.
             </p>
 
             {/* First-Screen Buyer Proof: 3 Core Truths */}
-            <div className="pt-1 pb-1 grid grid-cols-1 sm:grid-cols-3 gap-3 border-y border-white/[0.08] text-xs">
+            <div className="fade-up pt-1 pb-1 grid grid-cols-1 sm:grid-cols-3 gap-3 border-y border-white/[0.08] text-xs" style={{ "--d": "420ms" } as React.CSSProperties}>
               <div className="flex items-start gap-2 py-2">
                 <CheckCircle2 className="w-4 h-4 text-[#D4FF3A] shrink-0 mt-0.5" />
                 <span className="text-slate-200 font-medium leading-snug">
@@ -142,7 +142,7 @@ export const StudioHero: React.FC = () => {
             </div>
 
             {/* Primary & Secondary Actions */}
-            <div className="pt-2 flex flex-col sm:flex-row items-stretch sm:items-center gap-3.5 sm:gap-4">
+            <div className="fade-up pt-2 flex flex-col sm:flex-row items-stretch sm:items-center gap-3.5 sm:gap-4" style={{ "--d": "540ms" } as React.CSSProperties}>
               {/* Primary Action: Explore packages */}
               <a
                 href="#packages"
@@ -168,7 +168,7 @@ export const StudioHero: React.FC = () => {
             </div>
 
             {/* Quick reassurance */}
-            <p className="text-xs text-slate-400">
+            <p className="fade-up text-xs text-slate-400" style={{ "--d": "640ms" } as React.CSSProperties}>
               Introductory campaign packages from $249 · Turnaround in 4–10 business days · 2 revision rounds
             </p>
           </div>
@@ -182,7 +182,7 @@ export const StudioHero: React.FC = () => {
             <div className="absolute -inset-3 rounded-3xl bg-gradient-to-tr from-brand-600/25 via-[#D4FF3A]/20 to-transparent blur-3xl pointer-events-none" />
 
             {/* 16:9 Video Player Frame */}
-            <div className="relative w-full max-w-[560px] aspect-video rounded-2xl sm:rounded-3xl border border-white/[0.12] bg-[#0E1015] shadow-2xl overflow-hidden group">
+            <div className="stage-enter relative w-full max-w-[560px] aspect-video rounded-2xl sm:rounded-3xl border border-white/[0.12] bg-[#0E1015] shadow-2xl overflow-hidden group">
               {/* HTML5 Native Video Tag */}
               <video
                 ref={videoRef}
