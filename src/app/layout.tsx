@@ -18,7 +18,7 @@ export const metadata: Metadata = {
     template: "%s | EXPLAINERACE",
   },
   description:
-    "Hire Ali for screencast video production and SaaS explainer videos. Crystal-clear product demos and software walkthroughs from $120/60s. Get a quote today.",
+    "Hire Ali for screencast video production and SaaS explainer videos. Crystal-clear product demos and software walkthroughs — campaign packages from $249. Get a quote today.",
   keywords: [
     "software tutorial video creator",
     "SaaS tutorial video",

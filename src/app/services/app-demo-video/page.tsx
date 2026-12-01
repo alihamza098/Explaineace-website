@@ -19,14 +19,14 @@ import { siteConfig } from "@/data/siteConfig";
 export const metadata: Metadata = {
   title: "App Demo Video Service",
   description:
-    "Professional app demo video service & mobile app promo videos for iOS & Android. Touch gestures, 3D device frames, onboarding walkthroughs from $220.",
+    "Professional app demo video service & mobile app promo videos for iOS & Android. Touch gestures, 3D device frames, onboarding walkthroughs. Campaign packages from $249; single app demo from $220.",
   alternates: {
     canonical: "https://explainerace.com/services/app-demo-video",
   },
   openGraph: {
     title: "App Demo Video Service | EXPLAINERACE",
     description:
-      "Professional app demo video service & mobile app promo videos for iOS & Android. Touch gestures, 3D device frames, onboarding walkthroughs from $220.",
+      "Professional app demo video service & mobile app promo videos for iOS & Android. Touch gestures, 3D device frames, onboarding walkthroughs. Campaign packages from $249; single app demo from $220.",
     url: "https://explainerace.com/services/app-demo-video",
     type: "website",
     images: [
@@ -42,7 +42,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "App Demo Video Service | EXPLAINERACE",
     description:
-      "Professional app demo video service & mobile app promo videos for iOS & Android. Touch gestures, 3D device frames, onboarding walkthroughs from $220.",
+      "Professional app demo video service & mobile app promo videos for iOS & Android. Touch gestures, 3D device frames, onboarding walkthroughs. Campaign packages from $249; single app demo from $220.",
     images: ["https://img.youtube.com/vi/kqmPTZOBv9k/maxresdefault.jpg"],
   },
 };
@@ -66,7 +66,7 @@ const faqs = [
   },
   {
     q: "How much does a mobile app demo video cost?",
-    a: "App demo and mobile walkthrough videos start at $220 for a 60-second walkthrough. High-energy 3D exploded mobile promos (like our Bloom App Store preview showcase) range between $300 and $600 depending on 3D motion requirements.",
+    a: "Most clients launch with a campaign package from $249, which includes the demo plus social edits in 16:9, 1:1 and 9:16. A single app demo or mobile walkthrough on its own starts at $220 for a 60-second walkthrough. High-energy 3D exploded mobile promos (like our Bloom App Store preview showcase) range between $300 and $600 depending on 3D motion requirements.",
   },
   {
     q: "What assets do I need to supply to begin?",
@@ -199,14 +199,14 @@ export default function AppDemoVideoPage() {
             <div className="lg:col-span-4 space-y-6">
               <div className="p-7 rounded-3xl bg-surface-card border border-brand-500/30 shadow-glow space-y-5">
                 <span className="text-xs font-bold uppercase tracking-wider text-accent-cyan">
-                  App Demo Production Rate
+                  Single Video · App Demo
                 </span>
                 <div className="space-y-1">
                   <div className="text-4xl font-extrabold text-white">From $220</div>
-                  <div className="text-xs text-slate-400">per finished video package</div>
+                  <div className="text-xs text-slate-400">single video · per finished video</div>
                 </div>
                 <p className="text-xs text-slate-300 leading-relaxed">
-                  Professional mobile app walkthrough or promo with 3D device framing, gesture animations, and vertical/landscape sizing.
+                  Professional mobile app walkthrough or promo with 3D device framing, gesture animations, and vertical/landscape sizing. Campaign packages from $249 include it plus social edits for every screen.
                 </p>
 
                 <div className="space-y-2 pt-2 border-t border-white/[0.06]">

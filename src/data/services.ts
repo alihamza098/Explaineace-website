@@ -31,7 +31,7 @@ export const services: ServiceItem[] = [
     iconName: "MonitorPlay",
     category: "Software & SaaS",
     features: [
-      "SaaS Product Demos & Feature Highlights ($220 / 60s)",
+      "SaaS Product Demos & Feature Highlights (single video $220 / 60s)",
       "Dynamic Focal Zooms & Precision Camera Pan",
       "Smooth Cursor Tracking & Click Ripple Highlighting",
       "Sleek UI Framing, Depth & Spotlight Accents",
@@ -53,7 +53,7 @@ export const services: ServiceItem[] = [
     iconName: "Video",
     category: "Software & SaaS",
     features: [
-      "Pure Instructional Screencasts ($120 / 60s)",
+      "Pure Instructional Screencasts (single video $120 / 60s)",
       "Native 1080p or 4K Crisp Screen Recording",
       "Clear, Clean Pacing with Zero Visual Distractions",
       "Synchronized Studio Voiceover Narration",

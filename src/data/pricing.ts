@@ -118,7 +118,7 @@ export const pricingTiers: PricingTier[] = [
 export const pricingFaqs = [
   {
     q: "How does your pricing work?",
-    a: "We offer transparent, upfront rates: $120 per 60s for simple screencasts, $220 per 60s for fancy SaaS walkthroughs with dynamic zooms, $200–$300 per short AI product/UGC ad, and $800–$1,200 for custom UI motion graphics explainers. Longer projects and batch orders qualify for special volume discounts—simply inbox us to discuss!",
+    a: "We offer transparent, upfront pricing: campaign packages from $249, which bundle your launch film with social edits for every screen. Single-video rates are $120 per 60s for simple screencasts, $220 per 60s for fancy SaaS walkthroughs with dynamic zooms, $200–$300 per short AI product/UGC ad, and $800–$1,200 for custom UI motion graphics explainers. Longer projects and batch orders qualify for special volume discounts—simply inbox us to discuss!",
   },
   {
     q: "Can I get a discount on longer or multi-video projects?",

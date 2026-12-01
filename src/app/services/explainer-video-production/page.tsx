@@ -18,14 +18,14 @@ import { siteConfig } from "@/data/siteConfig";
 export const metadata: Metadata = {
   title: "Explainer Video Production Service",
   description:
-    "Explainer video production for SaaS teams. Fixed $220 for 60 seconds, delivered in 48 to 72 hours with studio voiceover, captions, and full rights.",
+    "Explainer video production for SaaS teams. Campaign packages from $249. Single 60-second explainer $220, delivered in 48 to 72 hours with studio voiceover, captions, and full rights.",
   alternates: {
     canonical: "https://explainerace.com/services/explainer-video-production",
   },
   openGraph: {
     title: "Explainer Video Production Service | EXPLAINERACE",
     description:
-      "Explainer video production for SaaS teams. Fixed $220 for 60 seconds, delivered in 48 to 72 hours with studio voiceover, captions, and full rights.",
+      "Explainer video production for SaaS teams. Campaign packages from $249. Single 60-second explainer $220, delivered in 48 to 72 hours with studio voiceover, captions, and full rights.",
     url: "https://explainerace.com/services/explainer-video-production",
     type: "website",
     images: [
@@ -41,14 +41,14 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "Explainer Video Production Service | EXPLAINERACE",
     description:
-      "Explainer video production for SaaS teams. Fixed $220 for 60 seconds, delivered in 48 to 72 hours with studio voiceover, captions, and full rights.",
+      "Explainer video production for SaaS teams. Campaign packages from $249. Single 60-second explainer $220, delivered in 48 to 72 hours with studio voiceover, captions, and full rights.",
     images: ["https://img.youtube.com/vi/M5CJdH4k8wU/maxresdefault.jpg"],
   },
 };
 
 const faqs = [
   {
-    q: "What is included in the $220 explainer video price?",
+    q: "What is included in the single-video explainer price?",
     a: "Everything from script to finished file: narration drafting, storyboard, motion graphics or 4K screen capture, studio voiceover, captions, sound design, two revision rounds, and 4K and 1080p master files with full commercial broadcast rights. There are no separate charges for the script, the voiceover, or the revisions.",
   },
   {
@@ -153,7 +153,7 @@ export default function ExplainerVideoProductionPage() {
               Explainer Video Production Service
             </h1>
             <p className="mt-5 text-base sm:text-lg text-slate-300 leading-relaxed max-w-3xl">
-              Your product is hard to explain in words. A 60-second explainer video makes it obvious: one problem, one solution, three proof moments, one next step. Fixed at $220 for 60 seconds, delivered in 48 to 72 hours, with studio voiceover, captions, two revision rounds, and full commercial rights.
+              Your product is hard to explain in words. A 60-second explainer video makes it obvious: one problem, one solution, three proof moments, one next step. Campaign packages from $249 bundle it with social edits for every screen; a single 60-second explainer is $220, delivered in 48 to 72 hours, with studio voiceover, captions, two revision rounds, and full commercial rights.
             </p>
             <div className="mt-6 flex flex-wrap items-center gap-x-5 gap-y-2 text-xs sm:text-sm text-slate-300">
               <span className="inline-flex items-center gap-1.5">
@@ -189,7 +189,7 @@ export default function ExplainerVideoProductionPage() {
                   The format works because it respects the viewer&apos;s time. Sixty seconds, one message, one next step. The viewer finishes knowing what the product does, who it is for, and what to do next, which is exactly what a homepage has to achieve before any demo or sales call can do its work.
                 </p>
                 <p>
-                  Our <strong>explainer video production service</strong> is built for software and SaaS teams that need that clarity fast. We produce the video from script to finished file: narration drafted from your product, motion graphics or 4K screen capture, studio voiceover, and captions, delivered in 48 to 72 hours at a fixed $220 for 60 seconds.
+                  Our <strong>explainer video production service</strong> is built for software and SaaS teams that need that clarity fast. We produce the video from script to finished file: narration drafted from your product, motion graphics or 4K screen capture, studio voiceover, and captions, delivered in 48 to 72 hours — $220 as a single video, or from $249 as part of a campaign package.
                 </p>
                 <p>
                   If you are still deciding on format, our guide to{" "}
@@ -279,14 +279,14 @@ export default function ExplainerVideoProductionPage() {
             <div className="lg:col-span-4 space-y-6">
               <div className="p-7 rounded-3xl bg-surface-card border border-brand-500/30 shadow-glow space-y-5">
                 <span className="text-xs font-bold uppercase tracking-wider text-accent-cyan">
-                  Explainer Video Rate
+                  Single Video · Explainer
                 </span>
                 <div className="space-y-1">
                   <div className="text-4xl font-extrabold text-white">$220</div>
-                  <div className="text-xs text-slate-400">per 60 seconds finished runtime</div>
+                  <div className="text-xs text-slate-400">single video · per 60 seconds</div>
                 </div>
                 <p className="text-xs text-slate-300 leading-relaxed">
-                  A complete 60-second explainer video: script, storyboard, motion graphics or 4K capture, studio voiceover, captions, and full commercial rights. This is our walkthrough-style tier — screen capture with dynamic zooms and studio voiceover. Bespoke custom UI-motion explainers with vector UI reconstruction are a separate tier at $800–$1,200.
+                  A complete 60-second explainer video: script, storyboard, motion graphics or 4K capture, studio voiceover, captions, and full commercial rights. As a single video this is our walkthrough-style tier — screen capture with dynamic zooms and studio voiceover. Campaign packages from $249 include it plus social edits for every screen. Bespoke custom UI-motion explainers with vector UI reconstruction are a separate tier at $800–$1,200.
                 </p>
 
                 <div className="space-y-2 pt-2 border-t border-white/[0.06]">

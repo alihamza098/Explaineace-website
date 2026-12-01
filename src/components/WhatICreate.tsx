@@ -35,7 +35,7 @@ const CARDS: CategoryCard[] = [
     title: "Fancy SaaS Walkthroughs",
     description:
       "Polished platform tours with dynamic 3D focal zooms, cursor smoothing, click ripples, and spotlight UI framing.",
-    priceTag: "$220 / 60 seconds",
+    priceTag: "Single video · $220 / 60s",
     icon: Layers,
     filterSlug: "SaaS",
   },
@@ -43,7 +43,7 @@ const CARDS: CategoryCard[] = [
     title: "Simple Screencast Tutorials",
     description:
       "Clean, high-definition screen recording tutorials without fancy animations. Focused on pure instruction and fast delivery.",
-    priceTag: "$120 / 60 seconds",
+    priceTag: "Single video · $120 / 60s",
     icon: Video,
     filterSlug: "Tutorials",
   },

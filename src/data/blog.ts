@@ -165,7 +165,7 @@ export const blogPosts: BlogPost[] = [
             "List your top 3 'Aha!' moments: Don't try to cover every settings page. Highlight the single problem your software solves better than anyone else.",
             "Work directly with a specialist: Avoid middlemen agencies. Working directly with a video specialist who understands software UX ensures instant turnaround and zero miscommunication.",
             "Ready to see real examples and rates? Explore our dedicated [SaaS Walkthrough Video Service](/services/saas-walkthrough-video), check our transparent [SaaS Video Production Pricing](/pricing), or inspect the [Prim Automation Case Study](/work/prim-automation) to see exact production specs.",
-            "New to the format? Start with our [What Is an Explainer Video? guide](/blog/what-is-an-explainer-video) — definition, six types, length and 2026 costs — or go straight to our [Explainer Video Production Service](/services/explainer-video-production), fixed $220 for 60 seconds.",
+            "New to the format? Start with our [What Is an Explainer Video? guide](/blog/what-is-an-explainer-video) — definition, six types, length and 2026 costs — or go straight to our [Explainer Video Production Service](/services/explainer-video-production), from $220 for a single 60-second video (campaign packages from $249).",
           ],
         },
       ],
@@ -476,7 +476,7 @@ export const blogPosts: BlogPost[] = [
       intro: [
         "One of the most expensive mistakes SaaS founders and product marketers make is ordering the wrong type of video for the job.",
         "We regularly see seed-stage startups burn $10,000 on a cartoon motion graphics video that looks cute but never shows the real product—leaving homepage visitors wondering what the software actually does. On the flip side, we see enterprise SaaS platforms post dry, 15-minute raw Zoom recordings on their landing pages that put potential buyers to sleep within 20 seconds.",
-        "Every video format has a specific psychological purpose, placement, and cost profile. In this guide, we break down the three primary software video formats—Simple Screencast Tutorials ($120/60s), Fancy SaaS Walkthroughs ($220/60s), and Custom UI Motion Explainers ($800–$1,200)—so you can allocate your budget for maximum ROI.",
+        "Every video format has a specific psychological purpose, placement, and cost profile. Most launches start with a campaign package from $249, which bundles the walkthrough with social edits for every screen. In this guide, we break down the three primary single-video formats—Simple Screencast Tutorials ($120/60s), Fancy SaaS Walkthroughs ($220/60s), and Custom UI Motion Explainers ($800–$1,200)—so you can allocate your budget for maximum ROI.",
       ],
       summaryBox: {
         headline: "The Quick Decision Framework",
@@ -555,7 +555,7 @@ export const blogPosts: BlogPost[] = [
       faqs: [
         {
           q: "Can I start with a simple screencast and upgrade it later?",
-          a: "Yes! Many startups begin with a focused $120 screencast to document their initial MVP, then upgrade to a fancy $220/60s walkthrough with custom zooms and branding as their product UI matures.",
+          a: "Yes! Many startups begin with a focused $120 screencast to document their initial MVP, then upgrade to a fancy $220/60s walkthrough with custom zooms and branding as their product UI matures — or start with a campaign package from $249 that bundles the walkthrough with social edits.",
         },
         {
           q: "What do I need to supply for a $120 simple screencast vs $220 fancy walkthrough?",
@@ -784,7 +784,7 @@ export const blogPosts: BlogPost[] = [
               ["Main question answered", "How does it work?", "Why does it matter?"],
               ["Visual style", "Real interface, zooms, cursor guidance", "Animation, motion graphics, storytelling"],
               ["Best funnel stage", "Evaluation, onboarding, sales follow-up", "Awareness, launch, pitch"],
-              ["Typical cost at EXPLAINERACE", "From $120-$220 per 60 seconds", "Custom UI motion from $800-$1,200"],
+              ["Typical cost at EXPLAINERACE", "Campaigns from $249; single videos $120-$220 per 60 seconds", "Custom UI motion from $800-$1,200"],
               ["Ideal for", "Concrete software and workflows", "Abstract ideas and brand stories"],
             ],
           },
@@ -823,7 +823,7 @@ export const blogPosts: BlogPost[] = [
         },
         {
           q: "How much does each format cost?",
-          a: "At EXPLAINERACE, screencast tutorials start at $120 per 60 seconds, SaaS walkthroughs at $220 per 60 seconds, and custom UI motion explainers range from $800 to $1,200. See the pricing page for details.",
+          a: "At EXPLAINERACE, campaign packages start at $249. Single videos: screencast tutorials from $120 per 60 seconds, SaaS walkthroughs from $220 per 60 seconds, and custom UI motion explainers from $800 to $1,200. See the pricing page for details.",
         },
         {
           q: "Can I get both from one provider?",
@@ -1195,7 +1195,7 @@ export const blogPosts: BlogPost[] = [
           id: "comparison",
           heading: "Side-by-Side: Matching Style to Goal",
           body: [
-            "Start from the job the video must do, not from the style you personally like. Emotional persuasion points to characters. Feature clarity points to motion graphics or a hybrid. Teaching points to whiteboard. Premium launch impressions point to 3D. System explanation points to isometric. Brand personality on a budget points to collage. Once the style is picked, our [Explainer Video Production Service](/services/explainer-video-production) produces a 60-second explainer for a fixed $220 in 48 to 72 hours.",
+            "Start from the job the video must do, not from the style you personally like. Emotional persuasion points to characters. Feature clarity points to motion graphics or a hybrid. Teaching points to whiteboard. Premium launch impressions point to 3D. System explanation points to isometric. Brand personality on a budget points to collage. Once the style is picked, our [Explainer Video Production Service](/services/explainer-video-production) produces a 60-second explainer from $220 as a single video (campaign packages from $249) in 48 to 72 hours.",
           ],
           table: {
             headers: ["Style", "Best for", "Budget level"],
@@ -1858,7 +1858,7 @@ export const blogPosts: BlogPost[] = [
           "Definition: a 60 to 90 second video that explains one product or idea in plain language and ends with one next step",
           "Six types: 2D animation, motion graphics, whiteboard, live-action, screencast, and hybrid. Pick by what you are explaining, not by what looks fashionable",
           "Length: 60 seconds is about 140 to 150 spoken words; 90 seconds is about 225",
-          "Cost: studios that publish prices charge around $2,000 for 60 seconds; our fixed rate is $220 for 60 seconds",
+          "Cost: studios that publish prices charge around $2,000 for 60 seconds; our campaign packages start at $249, and a single 60-second explainer is $220",
           "One video, one message: explainers sell the outcome, demos show the interface. Do not mix the two jobs",
         ],
       },
@@ -1941,7 +1941,7 @@ export const blogPosts: BlogPost[] = [
           id: "how-they-are-made",
           heading: "How an Explainer Video Gets Made",
           body: [
-            "Every explainer follows the same chain, whether it costs $220 or $20,000. The difference between providers is how much care each step gets, not which steps exist.",
+            "Every explainer follows the same chain, whether it costs $220 for a single video or $20,000. The difference between providers is how much care each step gets, not which steps exist.",
             "The script carries most of the result. A weak script with beautiful animation is still a weak video, which is why the script stage deserves more of your attention than any other step. If you would rather hand the whole chain over, our [Explainer Video Production Service](/services/explainer-video-production) runs from script to finished video in 48 to 72 hours.",
           ],
           listItems: [
@@ -1957,7 +1957,7 @@ export const blogPosts: BlogPost[] = [
           heading: "What Does an Explainer Video Cost in 2026?",
           body: [
             "Prices vary widely because providers vary widely. Studios that publish fixed prices give the clearest picture: ExplainerCue, a studio that lists its rates openly, charges $1,000 for 30 seconds, $2,000 for 60 seconds, and $3,000 for 90 seconds. Wyzowl reports an industry average near $10,983, with a median near $5,400. Full-service agencies typically quote $5,000 to $25,000 for a 60 to 90 second animated explainer, and take four to eight weeks.",
-            "Our rate is $220 fixed for a 60-second explainer, delivered in 48 to 72 hours, with studio voiceover, captions, two revision rounds, and full commercial rights. The difference is overhead: no account managers, no creative directors, no six-week pipeline. One specialist, direct, from script to finished video. This is our walkthrough-style explainer — screen capture with dynamic zooms and studio voiceover. Bespoke custom UI-motion explainers with vector UI reconstruction are a separate tier at $800–$1,200; see the [Pricing Page](/pricing) for all four tiers.",
+            "Our campaign packages start at $249. A single 60-second explainer is $220 fixed, delivered in 48 to 72 hours, with studio voiceover, captions, two revision rounds, and full commercial rights. The difference is overhead: no account managers, no creative directors, no six-week pipeline. One specialist, direct, from script to finished video. This is our walkthrough-style explainer — screen capture with dynamic zooms and studio voiceover. Bespoke custom UI-motion explainers with vector UI reconstruction are a separate tier at $800–$1,200; see the [Pricing Page](/pricing) for all four tiers.",
             "What moves the price up anywhere is length, custom illustration, 3D work, and revision rounds. What moves it down is a clear script, a single decision-maker, and realistic expectations about revisions. Our full breakdown of [SaaS explainer video costs](/blog/saas-explainer-video-cost-2026) compares agency, marketplace, and specialist rates in detail, and every format we offer is listed on the [Pricing Page](/pricing).",
           ],
         },
@@ -1997,7 +1997,7 @@ export const blogPosts: BlogPost[] = [
           heading: "Getting an Explainer Video Made",
           body: [
             "Before you commission one, have three things ready: access to the product (a staging account or a recorded walkthrough you can share), one sentence describing who the video is for, and the single action it should produce. The script, storyboard, and production can all be handled for you; those three inputs cannot be guessed.",
-            "Our [Explainer Video Production Service](/services/explainer-video-production) produces 60-second explainers for a fixed $220, delivered in 48 to 72 hours with studio voiceover, captions, two revision rounds, and full commercial rights. Rates for every format are on the [Pricing Page](/pricing).",
+            "Our [Explainer Video Production Service](/services/explainer-video-production) produces 60-second explainers from $220 as a single video (campaign packages from $249), delivered in 48 to 72 hours with studio voiceover, captions, two revision rounds, and full commercial rights. Rates for every format are on the [Pricing Page](/pricing).",
           ],
         },
       ],
@@ -2008,7 +2008,7 @@ export const blogPosts: BlogPost[] = [
         },
         {
           q: "How much does an explainer video cost?",
-          a: "It depends on the provider. Studios that publish fixed prices, such as ExplainerCue at $2,000 for 60 seconds, sit in the middle of the market; full-service agencies typically quote $5,000 to $25,000. Our fixed rate is $220 for a 60-second explainer, delivered in 48 to 72 hours with studio voiceover, captions, two revision rounds, and full commercial rights.",
+          a: "It depends on the provider. Studios that publish fixed prices, such as ExplainerCue at $2,000 for 60 seconds, sit in the middle of the market; full-service agencies typically quote $5,000 to $25,000. Our campaign packages start at $249; a single 60-second explainer is $220, delivered in 48 to 72 hours with studio voiceover, captions, two revision rounds, and full commercial rights.",
         },
         {
           q: "What is the difference between an explainer video and a product demo?",
