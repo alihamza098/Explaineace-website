@@ -126,7 +126,7 @@ export const PricingCalculator: React.FC = () => {
       : activeService.turnaroundDays;
 
   return (
-    <div className="relative rounded-3xl bg-gradient-to-b from-[#121626] to-[#0A0D16] border border-brand-500/30 p-6 sm:p-10 shadow-glow-lg overflow-hidden">
+    <div className="relative rounded-3xl bg-gradient-to-b from-[#121626] to-[#0A0D16] border border-brand-500/30 p-6 sm:p-10 shadow-glow-lg overflow-clip">
       {/* Decorative ambient glow */}
       <div className="absolute -top-24 -right-24 w-80 h-80 bg-brand-500/15 blur-3xl rounded-full pointer-events-none" />
       <div className="absolute -bottom-24 -left-24 w-80 h-80 bg-accent-cyan/15 blur-3xl rounded-full pointer-events-none" />
@@ -278,7 +278,7 @@ export const PricingCalculator: React.FC = () => {
 
         {/* Calculation Result Card */}
         <div className="lg:col-span-5 relative">
-          <div className="rounded-2xl p-6 sm:p-7 bg-[#0E121E] border border-brand-500/40 shadow-2xl space-y-6">
+          <div className="lg:sticky lg:top-28 rounded-2xl p-6 sm:p-7 bg-[#0E121E] border border-brand-500/40 shadow-2xl space-y-6">
             {/* Price Display */}
             <div>
               <span className="text-[11px] font-bold uppercase tracking-wider text-slate-400 block mb-1">

@@ -520,7 +520,7 @@ Inclusions:
 
             {/* Live Quote & Estimate Column (5 cols) */}
             <div className="lg:col-span-5">
-              <div className="sticky top-28 rounded-3xl bg-[#0E1015] border border-white/[0.1] p-6 sm:p-8 space-y-6">
+              <div className="lg:sticky lg:top-28 rounded-3xl bg-[#0E1015] border border-white/[0.1] p-6 sm:p-8 space-y-6">
                 <div>
                   <div className="text-xs font-mono uppercase tracking-wider text-accent-lime mb-1">
                     Live Transparent Estimate

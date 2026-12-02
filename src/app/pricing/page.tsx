@@ -74,7 +74,7 @@ export default function PricingPage() {
         dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }}
       />
 
-      <div className="pt-24 sm:pt-32 pb-24 relative overflow-hidden bg-[#07080B]">
+      <div className="pt-24 sm:pt-32 pb-24 relative overflow-clip bg-[#07080B]">
         {/* Background ambient lighting */}
         <div className="absolute inset-0 overflow-hidden pointer-events-none">
           <div className="absolute top-1/6 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[800px] h-[400px] bg-accent-lime/[0.04] blur-[150px] rounded-full" />

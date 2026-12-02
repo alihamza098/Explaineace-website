@@ -83,7 +83,7 @@ export const StudioHero: React.FC = () => {
       aria-label="Studio Hero"
     >
       {/* Background ambient lighting */}
-      <div className="absolute inset-0 overflow-hidden pointer-events-none -z-10">
+      <div className="absolute inset-0 overflow-hidden pointer-events-none">
         <div className="absolute inset-0 bg-grid opacity-70" />
         <div className="aurora absolute top-[10%] left-1/2 -translate-x-1/2 w-[720px] h-[400px] bg-brand-600/25 blur-[140px] rounded-full" />
         <div className="aurora-slow absolute top-[25%] right-[10%] w-[420px] h-[420px] bg-[#D4FF3A]/20 blur-[140px] rounded-full" />

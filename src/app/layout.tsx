@@ -157,7 +157,7 @@ export default function RootLayout({
           dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
         />
       </head>
-      <body className="min-h-screen flex flex-col bg-[#08090E] text-slate-100 antialiased selection:bg-accent-lime selection:text-black overflow-x-hidden">
+      <body className="min-h-screen flex flex-col bg-[#08090E] text-slate-100 antialiased selection:bg-accent-lime selection:text-black overflow-x-clip">
         <ScrollProgress />
         <Navbar />
         <main className="flex-1">{children}</main>
