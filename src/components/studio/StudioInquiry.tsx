@@ -304,7 +304,7 @@ Inclusions:
                           <div className="text-xs font-bold">{pkg.name}</div>
                           <div className="font-mono text-xs text-accent-lime mt-1">
                             ${pkg.salePrice}{" "}
-                            <span className="text-warm-500 line-through">${pkg.price}</span>
+                            <span className="text-warm-500 line-through">${pkg.price.toLocaleString("en-US")}</span>
                           </div>
                         </button>
                       ))}
@@ -550,7 +550,7 @@ Inclusions:
                     </div>
                     <div className="font-mono font-bold text-warm-100 text-right">
                       ${estimate.pkg.salePrice}{" "}
-                      <span className="text-warm-500 line-through">${estimate.pkg.price}</span>
+                      <span className="text-warm-500 line-through">${estimate.pkg.price.toLocaleString("en-US")}</span>
                     </div>
                   </div>
 

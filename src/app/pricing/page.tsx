@@ -103,7 +103,7 @@ export default function PricingPage() {
               <a href="#faq" className="px-3 py-1.5 rounded-full bg-white/[0.05] hover:bg-white/[0.1] text-warm-200 hover:text-white border border-white/[0.08] transition-colors">FAQ</a>
             </nav>
             <p className="mt-4 text-base sm:text-lg text-warm-300 leading-relaxed max-w-2xl mx-auto">
-              30% off everything: complete video systems from $314 (was $314) — or a single video from $137 (was $137). Every price includes 100% commercial broadcast rights.
+              30% off everything: complete video systems from $314 (was $449) — or a single video from $137 (was $195). Every price includes 100% commercial broadcast rights.
             </p>
           </div>
         </div>
@@ -172,7 +172,7 @@ export default function PricingPage() {
                     {tier.badge && (
                       <div className="absolute -top-3.5 left-1/2 -translate-x-1/2">
                         <span
-                          className={`px-3.5 py-1 rounded-full text-[11px] font-bold tracking-wider uppercase shadow-md ${
+                          className={`px-3.5 py-1 rounded-full text-[11px] font-bold tracking-wider uppercase shadow-md whitespace-nowrap ${
                             isPopular
                               ? "bg-accent-lime text-black"
                               : "bg-surface-hover text-warm-200 border border-white/20"

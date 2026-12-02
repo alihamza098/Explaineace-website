@@ -122,7 +122,7 @@ export const CampaignPackages: React.FC<CampaignPackagesProps> = ({
                       <span className="text-4xl sm:text-5xl font-black text-white tracking-tight">
                         ${pkg.salePrice}
                       </span>
-                      <span className="text-lg font-bold text-slate-500 line-through">${pkg.price}</span>
+                      <span className="text-lg font-bold text-slate-500 line-through">${pkg.price.toLocaleString("en-US")}</span>
                       <SaleBadge />
                     </div>
                     <div className="text-xs text-slate-400 font-medium">USD one time · 30% off</div>
