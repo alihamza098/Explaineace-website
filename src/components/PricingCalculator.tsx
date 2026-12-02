@@ -278,7 +278,7 @@ export const PricingCalculator: React.FC = () => {
 
         {/* Calculation Result Card */}
         <div className="lg:col-span-5 relative lg:self-stretch">
-          <div className="lg:sticky lg:top-32 rounded-2xl p-6 sm:p-7 bg-[#0E121E] border border-brand-500/40 shadow-2xl space-y-6">
+          <div className="lg:sticky lg:top-32 rounded-2xl p-6 bg-[#0E121E] border border-brand-500/40 shadow-2xl space-y-4">
             {/* Price Display */}
             <div>
               <span className="text-[11px] font-bold uppercase tracking-wider text-slate-400 block mb-1">
@@ -326,7 +326,7 @@ export const PricingCalculator: React.FC = () => {
               <span className="block font-bold text-white uppercase tracking-wider text-[11px]">
                 Included with this estimate:
               </span>
-              <ul className="space-y-2 text-slate-300">
+              <ul className="space-y-1.5 text-slate-300">
                 {activeService.features.map((feat, i) => (
                   <li key={i} className="flex items-start gap-2">
                     <CheckCircle2 className="w-3.5 h-3.5 text-emerald-400 shrink-0 mt-0.5" />
@@ -337,7 +337,7 @@ export const PricingCalculator: React.FC = () => {
             </div>
 
             {/* CTAs */}
-            <div className="space-y-3 pt-2">
+            <div className="space-y-2.5 pt-1">
               <Link
                 href={`/contact?package=${activeService.id}&duration=${durationSec}&qty=${batchCount}&quote=${finalPrice}`}
                 className="w-full py-3.5 px-5 rounded-full bg-gradient-to-r from-brand-600 to-indigo-600 hover:from-brand-500 hover:to-indigo-500 text-white text-xs font-semibold shadow-glow hover:shadow-glow-lg flex items-center justify-center gap-2 transition-all duration-200"

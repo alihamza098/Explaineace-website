@@ -520,7 +520,7 @@ Inclusions:
 
             {/* Live Quote & Estimate Column (5 cols) */}
             <div className="lg:col-span-5 lg:self-stretch">
-              <div className="lg:sticky lg:top-32 rounded-3xl bg-[#0E1015] border border-white/[0.1] p-6 sm:p-8 space-y-6">
+              <div className="lg:sticky lg:top-32 rounded-3xl bg-[#0E1015] border border-white/[0.1] p-6 sm:p-7 space-y-5">
                 <div>
                   <div className="text-xs font-mono uppercase tracking-wider text-accent-lime mb-1">
                     Live Transparent Estimate
@@ -531,7 +531,7 @@ Inclusions:
                 </div>
 
                 {/* Breakdown List */}
-                <div className="space-y-4 py-4 border-y border-white/[0.08] text-sm">
+                <div className="space-y-3 py-4 border-y border-white/[0.08] text-sm">
                   {/* Selected Package */}
                   <div className="flex items-start justify-between gap-4">
                     <div>
