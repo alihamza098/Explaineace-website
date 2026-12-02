@@ -118,7 +118,7 @@ export const SelectedFilms: React.FC = () => {
                     </div>
 
                     <div className="absolute bottom-3 left-3 right-3 text-xs text-white/90 font-medium truncate">
-                      Click to watch in 4K
+                      Click to watch
                     </div>
                   </div>
 
@@ -161,6 +161,17 @@ export const SelectedFilms: React.FC = () => {
               </Reveal>
             );
           })}
+        </div>
+
+        {/* Package CTA (D-2) */}
+        <div className="mt-10 text-center">
+          <Link
+            href="/#packages"
+            className="inline-flex items-center gap-2 text-sm font-semibold text-[#D4FF3A] hover:text-[#C2F028] transition-colors group"
+          >
+            <span>See it as a package — from $449</span>
+            <ArrowRight className="w-4 h-4 group-hover:translate-x-1 transition-transform" />
+          </Link>
         </div>
       </div>
 

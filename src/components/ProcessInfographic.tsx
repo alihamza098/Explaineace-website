@@ -81,7 +81,13 @@ const PIPELINE_STEPS: PipelineStep[] = [
 
 export const ProcessInfographic: React.FC = () => {
   const [activeStep, setActiveStep] = useState(0);
-  const [isPlaying, setIsPlaying] = useState(true);
+  // Default off when the visitor prefers reduced motion (F14 / D-8).
+  const [isPlaying, setIsPlaying] = useState(() =>
+    typeof window !== "undefined" &&
+    typeof window.matchMedia === "function"
+      ? !window.matchMedia("(prefers-reduced-motion: reduce)").matches
+      : true
+  );
   const [progress, setProgress] = useState(0);
 
   // Auto-cycle through the pipeline
@@ -136,6 +142,7 @@ export const ProcessInfographic: React.FC = () => {
               <button
                 type="button"
                 onClick={() => setIsPlaying(!isPlaying)}
+                aria-pressed={isPlaying}
                 className="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-lg bg-white/[0.06] hover:bg-white/[0.1] text-xs font-medium text-slate-300 transition-colors"
                 title={isPlaying ? "Pause auto-rotation" : "Play auto-rotation"}
               >
@@ -191,7 +198,7 @@ export const ProcessInfographic: React.FC = () => {
                         <Icon className="w-3.5 h-3.5" />
                       )}
                     </div>
-                    <span className="text-[10px] font-bold uppercase tracking-wider text-slate-500 font-mono">
+                    <span className="text-[10px] font-bold uppercase tracking-wider text-slate-400 font-mono">
                       0{step.id}
                     </span>
                   </div>
@@ -215,7 +222,10 @@ export const ProcessInfographic: React.FC = () => {
           </div>
 
           {/* Interactive Infographic Stage Viewport */}
-          <div className="p-6 sm:p-10 relative min-h-[380px] sm:min-h-[440px] flex flex-col justify-between">
+          <div
+            className="p-6 sm:p-10 relative min-h-[380px] sm:min-h-[440px] flex flex-col justify-between"
+            aria-live="polite"
+          >
             {/* STAGE 1: Intake & Interface Access */}
             {activeStep === 0 && (
               <div className="space-y-6 animate-fade-in">

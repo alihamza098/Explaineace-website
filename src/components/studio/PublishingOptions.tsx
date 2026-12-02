@@ -30,7 +30,7 @@ export default function PublishingOptions({
     }
   };
 
-  // Sample calendar data for the $598 combination (Product Launch $499 + Launch Publishing $99)
+  // Sample calendar data for the $848 combination (Product Launch $749 + Launch Publishing $99)
   const calendarSchedule = [
     {
       period: "T-3 Days",
@@ -76,8 +76,6 @@ export default function PublishingOptions({
         {/* Section Header */}
         <div className="max-w-3xl mb-14 sm:mb-20">
           <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full text-xs font-mono uppercase tracking-widest bg-white/[0.04] border border-white/[0.1] text-accent-lime mb-5">
-            <span>Step 02</span>
-            <span className="text-white/30">•</span>
             <span>Optional Distribution</span>
           </div>
 
@@ -225,17 +223,17 @@ export default function PublishingOptions({
           </a>
         </div>
 
-        {/* Sample Launch Calendar for the $598 Combination */}
+        {/* Sample Launch Calendar for the $848 Combination */}
         <div className="rounded-3xl border border-white/[0.1] bg-[#0E1015] p-6 sm:p-10 relative overflow-hidden">
           <div className="flex flex-col lg:flex-row lg:items-center justify-between gap-6 pb-8 border-b border-white/[0.08]">
             <div>
               <div className="inline-flex items-center gap-2 text-xs font-mono uppercase tracking-wider text-accent-lime mb-2">
                 <span>Sample Launch Runway</span>
                 <span>•</span>
-                <span>The $598 Package in Practice</span>
+                <span>The $848 Package in Practice</span>
               </div>
               <h3 className="text-2xl sm:text-3xl font-bold text-warm-50 font-display">
-                Product Launch ($499) + Launch Publishing ($99)
+                Product Launch ($749) + Launch Publishing ($99)
               </h3>
               <p className="mt-2 text-sm sm:text-base text-warm-300 max-w-2xl">
                 3 distinct edits distributed across 2 channels (e.g. X &
@@ -419,10 +417,10 @@ export default function PublishingOptions({
                   3. Total Investment
                 </div>
                 <div className="text-2xl font-bold text-accent-lime mb-1">
-                  $598 USD
+                  $848 USD
                 </div>
                 <p className="text-xs text-warm-300 leading-relaxed">
-                  $499 Product Launch production + $99 launch publishing. No
+                  $749 Product Launch production + $99 launch publishing. No
                   hidden platform fees or setup surprise.
                 </p>
               </div>

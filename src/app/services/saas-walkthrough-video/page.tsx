@@ -21,14 +21,14 @@ import { siteConfig } from "@/data/siteConfig";
 export const metadata: Metadata = {
   title: "SaaS Walkthrough Video Service",
   description:
-    "Expert SaaS walkthrough video service and product demo videos. 4K screen recording, 3D dynamic zooms, cursor smoothing & studio voiceover. Campaign packages from $249; single 60s walkthrough $220.",
+    "SaaS walkthrough video service & product demos. 4K recording, 3D zooms, cursor smoothing & studio voiceover. Packages from $449; single 60s walkthrough $349.",
   alternates: {
     canonical: "https://explainerace.com/services/saas-walkthrough-video",
   },
   openGraph: {
     title: "SaaS Walkthrough Video Service | EXPLAINERACE",
     description:
-      "Expert SaaS walkthrough video service and product demo videos. 4K screen recording, 3D dynamic zooms, cursor smoothing & studio voiceover. Campaign packages from $249; single 60s walkthrough $220.",
+      "SaaS walkthrough video service & product demos. 4K recording, 3D zooms, cursor smoothing & studio voiceover. Packages from $449; single 60s walkthrough $349.",
     url: "https://explainerace.com/services/saas-walkthrough-video",
     type: "website",
     images: [
@@ -44,7 +44,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "SaaS Walkthrough Video Service | EXPLAINERACE",
     description:
-      "Expert SaaS walkthrough video service and product demo videos. 4K screen recording, 3D dynamic zooms, cursor smoothing & studio voiceover. Campaign packages from $249; single 60s walkthrough $220.",
+      "SaaS walkthrough video service & product demos. 4K recording, 3D zooms, cursor smoothing & studio voiceover. Packages from $449; single 60s walkthrough $349.",
     images: ["https://img.youtube.com/vi/M5CJdH4k8wU/maxresdefault.jpg"],
   },
 };
@@ -56,7 +56,7 @@ const faqs = [
   },
   {
     q: "How much does a SaaS product demo video cost?",
-    a: "Most clients launch with a campaign package from $249, which includes the walkthrough plus social edits in 16:9, 1:1 and 9:16. A single 60-second walkthrough on its own is $220, including 4K screen recording, dynamic 3D focal zooms, cursor smoothing and studio voiceover. For longer product tours (such as 2 to 3 minute in-depth admin overviews), we provide discounted bundle rates upon inquiry.",
+    a: "Most clients launch with a campaign package from $449, which includes the walkthrough plus social edits in 16:9, 1:1 and 9:16. A single 60-second walkthrough on its own is $349, including 4K screen recording, dynamic 3D focal zooms, cursor smoothing and studio voiceover. For longer product tours (such as 2 to 3 minute in-depth admin overviews), we provide discounted bundle rates upon inquiry.",
   },
   {
     q: "Do I need to supply a finished script before commissioning a SaaS walkthrough?",
@@ -103,7 +103,7 @@ export default function SaasWalkthroughVideoPage() {
       <div className="pt-28 sm:pt-36 pb-24 relative overflow-hidden">
         {/* Ambient lighting */}
         <div className="absolute inset-0 overflow-hidden pointer-events-none">
-          <div className="absolute top-1/4 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[700px] h-[350px] bg-brand-600/10 blur-[140px] rounded-full" />
+          <div className="absolute top-1/4 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[700px] h-[350px] bg-accent-lime/10 blur-[140px] rounded-full" />
         </div>
 
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
@@ -117,12 +117,12 @@ export default function SaasWalkthroughVideoPage() {
               Services
             </Link>
             <span>/</span>
-            <span className="text-brand-300 font-medium">SaaS Walkthrough Video</span>
+            <span className="text-accent-lime font-medium">SaaS Walkthrough Video</span>
           </nav>
 
           {/* Hero Section */}
           <div className="max-w-4xl mb-16">
-            <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-brand-500/10 border border-brand-500/20 text-brand-300 text-xs font-semibold uppercase tracking-wider mb-4">
+            <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-accent-lime/10 border border-accent-lime/25 text-accent-lime text-xs font-semibold uppercase tracking-wider mb-4">
               <MonitorPlay className="w-3.5 h-3.5 text-accent-cyan" />
               <span>SaaS Walkthrough Video Service & Product Demos</span>
             </div>
@@ -177,7 +177,7 @@ export default function SaasWalkthroughVideoPage() {
                   </div>
                   <div className="p-5 rounded-2xl bg-surface-card border border-white/[0.06] space-y-2">
                     <h3 className="font-semibold text-white flex items-center gap-2">
-                      <Layers className="w-4 h-4 text-brand-400" />
+                      <Layers className="w-4 h-4 text-accent-lime" />
                       Sleek UI Framing & Depth
                     </h3>
                     <p className="text-xs text-slate-300">
@@ -199,16 +199,16 @@ export default function SaasWalkthroughVideoPage() {
 
             {/* Sidebar Pricing & CTA Box */}
             <div className="lg:col-span-4 space-y-6">
-              <div className="p-7 rounded-3xl bg-surface-card border border-brand-500/30 shadow-glow space-y-5">
+              <div className="p-7 rounded-3xl bg-surface-card border border-accent-lime/30 shadow-glow space-y-5">
                 <span className="text-xs font-bold uppercase tracking-wider text-accent-cyan">
                   Single Video · SaaS Walkthrough
                 </span>
                 <div className="space-y-1">
-                  <div className="text-4xl font-extrabold text-white">$220</div>
+                  <div className="text-4xl font-extrabold text-white">$349</div>
                   <div className="text-xs text-slate-400">single video · per 60 seconds</div>
                 </div>
                 <p className="text-xs text-slate-300 leading-relaxed">
-                  High-production SaaS product demo & walkthrough video featuring dynamic zooms, cursor smoothing, UI framing, and studio narration. Campaign packages from $249 include this walkthrough plus social edits in 16:9, 1:1 and 9:16.
+                  High-production SaaS product demo & walkthrough video featuring dynamic zooms, cursor smoothing, UI framing, and studio narration. Campaign packages from $449 include this walkthrough plus social edits in 16:9, 1:1 and 9:16.
                 </p>
 
                 <div className="space-y-2 pt-2 border-t border-white/[0.06]">
@@ -237,7 +237,7 @@ export default function SaasWalkthroughVideoPage() {
                 <div className="pt-3 space-y-2.5">
                   <Link
                     href="/contact?package=SaaS%20Walkthrough%20Video"
-                    className="w-full py-3 px-4 rounded-xl bg-gradient-to-r from-brand-600 to-indigo-600 hover:from-brand-500 hover:to-indigo-500 text-xs font-semibold text-white flex items-center justify-center gap-2 shadow-glow transition-all"
+                    className="w-full py-3 px-4 rounded-xl bg-accent-lime hover:bg-accent-limeHover text-xs font-semibold text-black flex items-center justify-center gap-2 shadow-glow transition-all"
                   >
                     <span>Request Walkthrough Quote</span>
                     <ArrowRight className="w-4 h-4" />
@@ -271,7 +271,7 @@ export default function SaasWalkthroughVideoPage() {
           <div className="mb-20">
             <div className="flex items-center justify-between mb-8">
               <div>
-                <span className="text-xs font-bold uppercase tracking-wider text-brand-400">
+                <span className="text-xs font-bold uppercase tracking-wider text-accent-lime">
                   Featured Demos
                 </span>
                 <h2 className="text-2xl sm:text-3xl font-bold text-white mt-1">
@@ -280,7 +280,7 @@ export default function SaasWalkthroughVideoPage() {
               </div>
               <Link
                 href="/work"
-                className="text-xs sm:text-sm font-semibold text-brand-400 hover:text-brand-300 transition-colors"
+                className="text-xs sm:text-sm font-semibold text-accent-lime hover:text-accent-lime transition-colors"
               >
                 View all 33 portfolio videos &rarr;
               </Link>
@@ -291,20 +291,20 @@ export default function SaasWalkthroughVideoPage() {
                 <Link
                   key={p.id}
                   href={`/work/${p.id}`}
-                  className="group p-5 rounded-2xl bg-surface-card border border-white/[0.06] hover:border-brand-500/40 transition-all duration-200 flex flex-col justify-between"
+                  className="group p-5 rounded-2xl bg-surface-card border border-white/[0.06] hover:border-accent-lime/40 transition-all duration-200 flex flex-col justify-between"
                 >
                   <div>
-                    <span className="text-[10px] font-semibold uppercase tracking-wider px-2 py-0.5 rounded-full bg-brand-500/20 text-brand-300">
+                    <span className="text-[10px] font-semibold uppercase tracking-wider px-2 py-0.5 rounded-full bg-accent-lime/15 text-accent-lime">
                       {p.category}
                     </span>
-                    <h3 className="font-semibold text-base text-white group-hover:text-brand-300 transition-colors mt-2.5 line-clamp-1">
+                    <h3 className="font-semibold text-base text-white group-hover:text-accent-lime transition-colors mt-2.5 line-clamp-1">
                       {p.title}
                     </h3>
                     <p className="text-xs text-slate-400 mt-2 line-clamp-2 leading-relaxed">
                       {p.description}
                     </p>
                   </div>
-                  <span className="mt-4 text-[11px] text-brand-400 font-medium inline-flex items-center gap-1">
+                  <span className="mt-4 text-[11px] text-accent-lime font-medium inline-flex items-center gap-1">
                     <span>View Case Study</span>
                     <ArrowRight className="w-3.5 h-3.5 group-hover:translate-x-1 transition-transform" />
                   </span>
@@ -316,7 +316,7 @@ export default function SaasWalkthroughVideoPage() {
           {/* FAQ Section */}
           <div className="max-w-4xl mx-auto mb-20">
             <div className="text-center mb-12">
-              <span className="text-xs font-semibold uppercase tracking-wider text-brand-400">
+              <span className="text-xs font-semibold uppercase tracking-wider text-accent-lime">
                 Frequently Asked Questions
               </span>
               <h2 className="text-2xl sm:text-3xl font-bold text-white mt-1">
@@ -331,7 +331,7 @@ export default function SaasWalkthroughVideoPage() {
                   className="p-6 rounded-2xl bg-surface-card border border-white/[0.06] space-y-2"
                 >
                   <h3 className="text-base font-semibold text-white flex items-start gap-2.5">
-                    <HelpCircle className="w-4 h-4 text-brand-400 shrink-0 mt-0.5" />
+                    <HelpCircle className="w-4 h-4 text-accent-lime shrink-0 mt-0.5" />
                     <span>{f.q}</span>
                   </h3>
                   <p className="text-xs sm:text-sm text-slate-300 leading-relaxed pl-6.5">
@@ -346,16 +346,16 @@ export default function SaasWalkthroughVideoPage() {
           <div className="p-6 rounded-2xl bg-surface-card border border-white/[0.06] flex flex-wrap items-center justify-between gap-4 text-xs text-slate-400">
             <span>Also explore other services:</span>
             <div className="flex flex-wrap gap-3">
-              <Link href="/services/screencast-tutorials" className="text-brand-300 hover:text-white underline">
+              <Link href="/services/screencast-tutorials" className="text-accent-lime hover:text-white underline">
                 Screencast Video Production Service &rarr;
               </Link>
-              <Link href="/services/app-demo-video" className="text-brand-300 hover:text-white underline">
+              <Link href="/services/app-demo-video" className="text-accent-lime hover:text-white underline">
                 App Demo Video Service &rarr;
               </Link>
-              <Link href="/services/ai-ugc-ads" className="text-brand-300 hover:text-white underline">
+              <Link href="/services/ai-ugc-ads" className="text-accent-lime hover:text-white underline">
                 AI UGC & Product Ads &rarr;
               </Link>
-              <Link href="/services/explainer-video-production" className="text-brand-300 hover:text-white underline">
+              <Link href="/services/explainer-video-production" className="text-accent-lime hover:text-white underline">
                 Explainer Video Production Service &rarr;
               </Link>
             </div>

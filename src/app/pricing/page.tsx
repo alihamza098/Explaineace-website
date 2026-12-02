@@ -21,32 +21,34 @@ import CampaignPackages from "@/components/studio/CampaignPackages";
 import PublishingOptions from "@/components/studio/PublishingOptions";
 
 export const metadata: Metadata = {
-  title: "Explainer Video Cost & Pricing from $249 | ExplainerAce",
+  title: {
+    absolute: "Explainer Video Cost & Pricing from $449 | ExplainerAce",
+  },
   description:
-    "How much does an explainer video cost? Campaign packages from $249, single 60s videos from $120 — transparent rates, 2–5 day turnaround, commercial rights included.",
+    "How much does an explainer video cost? Campaign packages from $449, single 60s videos from $195 — transparent rates, 2–5 day turnaround.",
   alternates: {
     canonical: "https://explainerace.com/pricing",
   },
   openGraph: {
-    title: "Explainer Video Cost & Pricing from $249 | ExplainerAce",
+    title: "Explainer Video Cost & Pricing from $449 | ExplainerAce",
     description:
-      "How much does an explainer video cost? Campaign packages from $249, single 60s videos from $120 — transparent rates, 2–5 day turnaround, commercial rights included.",
+      "How much does an explainer video cost? Campaign packages from $449, single 60s videos from $195 — transparent rates, 2–5 day turnaround.",
     url: "https://explainerace.com/pricing",
     type: "website",
     images: [
       {
         url: "https://img.youtube.com/vi/ruSnnvafJdc/maxresdefault.jpg",
-        width: 1280,
-        height: 720,
+        width: 1200,
+        height: 630,
         alt: "ExplainerAce Campaign Packages & Pricing",
       },
     ],
   },
   twitter: {
     card: "summary_large_image",
-    title: "Explainer Video Cost & Pricing from $249 | ExplainerAce",
+    title: "Explainer Video Cost & Pricing from $449 | ExplainerAce",
     description:
-      "How much does an explainer video cost? Campaign packages from $249, single 60s videos from $120 — transparent rates, 2–5 day turnaround, commercial rights included.",
+      "How much does an explainer video cost? Campaign packages from $449, single 60s videos from $195 — transparent rates, 2–5 day turnaround.",
     images: ["https://img.youtube.com/vi/ruSnnvafJdc/maxresdefault.jpg"],
   },
 };
@@ -86,10 +88,20 @@ export default function PricingPage() {
               <span>Pricing</span>
             </div>
             <h1 className="text-4xl sm:text-5xl lg:text-6xl font-extrabold tracking-tight text-warm-50 font-display">
-              Campaign packages &amp; single-video rates
+              Explainer video pricing: campaign packages &amp; single-video rates
             </h1>
+            {/* Pricing jump-nav */}
+            <nav aria-label="Pricing sections" className="mt-6 flex flex-wrap items-center justify-center gap-x-2 gap-y-2 text-sm font-medium">
+              <a href="#packages" className="px-3 py-1.5 rounded-full bg-white/[0.05] hover:bg-white/[0.1] text-warm-200 hover:text-white border border-white/[0.08] transition-colors">Packages</a>
+              <span className="text-warm-400" aria-hidden="true">·</span>
+              <a href="#single-videos" className="px-3 py-1.5 rounded-full bg-white/[0.05] hover:bg-white/[0.1] text-warm-200 hover:text-white border border-white/[0.08] transition-colors">Single videos</a>
+              <span className="text-warm-400" aria-hidden="true">·</span>
+              <a href="#calculator" className="px-3 py-1.5 rounded-full bg-white/[0.05] hover:bg-white/[0.1] text-warm-200 hover:text-white border border-white/[0.08] transition-colors">Calculator</a>
+              <span className="text-warm-400" aria-hidden="true">·</span>
+              <a href="#faq" className="px-3 py-1.5 rounded-full bg-white/[0.05] hover:bg-white/[0.1] text-warm-200 hover:text-white border border-white/[0.08] transition-colors">FAQ</a>
+            </nav>
             <p className="mt-4 text-base sm:text-lg text-warm-300 leading-relaxed max-w-2xl mx-auto">
-              Complete video systems from $249 — or a single video from $120. Every price includes 100% commercial broadcast rights.
+              Complete video systems from $449 — or a single video from $195. Every price includes 100% commercial broadcast rights.
             </p>
           </div>
         </div>
@@ -271,12 +283,15 @@ export default function PricingPage() {
                 );
               })}
             </div>
+            <p className="mt-8 text-center text-sm text-warm-300">
+              If you need the social cuts too, the $449 package is $100 more.
+            </p>
           </div>
         </section>
 
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
           {/* Interactive Pricing & ROI Calculator */}
-          <div className="mt-16 sm:mt-24">
+          <div id="calculator" className="mt-16 sm:mt-24 scroll-mt-24">
             <PricingCalculator />
           </div>
 
@@ -361,8 +376,56 @@ export default function PricingPage() {
             </div>
           </div>
 
+          {/* What clients say */}
+          <div className="mt-16 sm:mt-24 max-w-5xl mx-auto">
+            <h2 className="text-3xl sm:text-5xl font-display font-bold text-white text-center">
+              What clients say
+            </h2>
+            <div className="mt-8 grid grid-cols-1 md:grid-cols-3 gap-6">
+              <figure className="rounded-2xl border border-white/[0.08] bg-white/[0.03] p-6">
+                <blockquote className="text-warm-200 leading-relaxed">
+                  &ldquo;Orbitra One needed to look authoritative and premium from
+                  day one. Ali delivered an immaculate dark-mode
+                  showpiece.&rdquo;
+                </blockquote>
+                <figcaption className="mt-4 text-sm text-white font-semibold">
+                  David Sterling
+                  <span className="block text-xs text-slate-400 font-normal">
+                    Co-Founder &amp; CEO, Orbitra One
+                  </span>
+                </figcaption>
+              </figure>
+              <figure className="rounded-2xl border border-white/[0.08] bg-white/[0.03] p-6">
+                <blockquote className="text-warm-200 leading-relaxed">
+                  &ldquo;The 3D exploded layers made our app look like a Silicon
+                  Valley flagship release. Incredible motion craft and
+                  turnaround.&rdquo;
+                </blockquote>
+                <figcaption className="mt-4 text-sm text-white font-semibold">
+                  Marcus Vance
+                  <span className="block text-xs text-slate-400 font-normal">
+                    Lead Product Designer, Bloom
+                  </span>
+                </figcaption>
+              </figure>
+              <figure className="rounded-2xl border border-white/[0.08] bg-white/[0.03] p-6">
+                <blockquote className="text-warm-200 leading-relaxed">
+                  &ldquo;Rapid delivery, perfectly synced audio transients, and
+                  bold typographic timing. Ali nailed the exact modern fintech
+                  vibe.&rdquo;
+                </blockquote>
+                <figcaption className="mt-4 text-sm text-white font-semibold">
+                  Elena Rostova
+                  <span className="block text-xs text-slate-400 font-normal">
+                    Head of Growth, Penny
+                  </span>
+                </figcaption>
+              </figure>
+            </div>
+          </div>
+
           {/* Pricing FAQs */}
-          <div className="mt-16 sm:mt-24 max-w-4xl mx-auto">
+          <div id="faq" className="mt-16 sm:mt-24 max-w-4xl mx-auto scroll-mt-24">
             <div className="text-center mb-12">
               <span className="text-xs font-mono uppercase tracking-wider text-accent-lime">
                 Frequently Asked Questions

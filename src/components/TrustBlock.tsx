@@ -1,9 +1,31 @@
 import React from "react";
-import { Star, ShieldCheck, Award, ExternalLink, Users, CreditCard, CheckCircle2 } from "lucide-react";
+import { Star, ShieldCheck, Award, ExternalLink, Users, CreditCard, CheckCircle2, Quote } from "lucide-react";
 import { siteConfig } from "@/data/siteConfig";
 import { Reveal } from "@/components/motion/Reveal";
 import { CountUp } from "@/components/motion/CountUp";
-import { Marquee } from "@/components/motion/Marquee";
+
+// Client quotes reused verbatim from the case pages (src/data/projects.ts
+// "testimonial" fields) — quote + author + role exactly as published.
+const HOMEPAGE_TESTIMONIALS = [
+  {
+    quote:
+      "Orbitra One needed to look authoritative and premium from day one. Ali delivered an immaculate dark-mode showpiece.",
+    author: "David Sterling",
+    role: "Co-Founder & CEO, Orbitra One",
+  },
+  {
+    quote:
+      "The 3D exploded layers made our app look like a Silicon Valley flagship release. Incredible motion craft and turnaround.",
+    author: "Marcus Vance",
+    role: "Lead Product Designer, Bloom",
+  },
+  {
+    quote:
+      "Rapid delivery, perfectly synced audio transients, and bold typographic timing. Ali nailed the exact modern fintech vibe.",
+    author: "Elena Rostova",
+    role: "Head of Growth, Penny",
+  },
+];
 
 export const TrustBlock: React.FC = () => {
   return (
@@ -21,7 +43,7 @@ export const TrustBlock: React.FC = () => {
                 <span>Verified Platform Track Record</span>
               </div>
 
-              <h2 className="text-3xl sm:text-4xl font-bold tracking-tight text-white leading-tight">
+              <h2 className="text-3xl sm:text-5xl font-bold tracking-tight text-white leading-tight">
                 Trusted by clients who need clarity.
               </h2>
 
@@ -89,7 +111,7 @@ export const TrustBlock: React.FC = () => {
                   <p className="text-xs font-semibold text-slate-300 uppercase tracking-wider">
                     Client Rating
                   </p>
-                  <p className="text-xs text-slate-500 mt-0.5">
+                  <p className="text-xs text-slate-400 mt-0.5">
                     Verified average buyer satisfaction
                   </p>
                 </div>
@@ -109,7 +131,7 @@ export const TrustBlock: React.FC = () => {
                   <p className="text-xs font-semibold text-slate-300 uppercase tracking-wider">
                     Fiverr Reviews
                   </p>
-                  <p className="text-xs text-slate-500 mt-0.5">
+                  <p className="text-xs text-slate-400 mt-0.5">
                     100% authentic international clients
                   </p>
                 </div>
@@ -135,12 +157,44 @@ export const TrustBlock: React.FC = () => {
             </div>
           </div>
 
-          {/* Target Audience Pills */}
-          <div className="mt-12 pt-8 border-t border-white/[0.06] flex flex-col sm:flex-row sm:items-center justify-between gap-4">
-            <span className="text-xs uppercase font-semibold tracking-wider text-slate-500">
-              Trusted by teams at:
+          {/* Client testimonials (verbatim from case pages) */}
+          <div className="mt-12 pt-8 border-t border-white/[0.06]">
+            <div className="grid grid-cols-1 md:grid-cols-3 gap-4">
+              {HOMEPAGE_TESTIMONIALS.map((t) => (
+                <Reveal key={t.author} delay={HOMEPAGE_TESTIMONIALS.indexOf(t) * 120} variant="scale" className="h-full">
+                  <blockquote className="h-full p-5 rounded-2xl bg-surface/90 border border-white/[0.08] flex flex-col justify-between gap-4">
+                    <div>
+                      <Quote className="w-5 h-5 text-[#D4FF3A] mb-3" aria-hidden="true" />
+                      <p className="text-sm text-slate-200 leading-relaxed">
+                        &ldquo;{t.quote}&rdquo;
+                      </p>
+                    </div>
+                    <footer className="text-xs">
+                      <span className="block font-semibold text-white">{t.author}</span>
+                      <span className="block text-slate-400 mt-0.5">{t.role}</span>
+                    </footer>
+                  </blockquote>
+                </Reveal>
+              ))}
+            </div>
+          </div>
+
+          {/* Target Audience Pills (static — the homepage keeps only the
+              services marquee above; this strip is not a second ticker) */}
+          <div className="mt-10 pt-8 border-t border-white/[0.06] flex flex-col sm:flex-row sm:items-center gap-4">
+            <span className="text-xs uppercase font-semibold tracking-wider text-slate-400 shrink-0">
+              Built for teams like:
             </span>
-            <Marquee items={siteConfig.targetAudiences} className="flex-1 min-w-0" />
+            <div className="flex flex-wrap gap-2">
+              {siteConfig.targetAudiences.map((audience) => (
+                <span
+                  key={audience}
+                  className="text-xs font-medium text-slate-300 bg-white/[0.04] border border-white/[0.08] px-3 py-1.5 rounded-full"
+                >
+                  {audience}
+                </span>
+              ))}
+            </div>
           </div>
         </Reveal>
       </div>

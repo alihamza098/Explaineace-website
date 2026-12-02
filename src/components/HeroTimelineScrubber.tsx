@@ -95,7 +95,7 @@ export const HeroTimelineScrubber: React.FC<HeroTimelineScrubberProps> = ({
             <span>{timecode}</span>
           </div>
 
-          <span className="hidden sm:inline-block text-[10px] font-mono text-slate-500 uppercase tracking-wider">
+          <span className="hidden sm:inline-block text-[10px] font-mono text-slate-400 uppercase tracking-wider">
             REC 4K·60fps
           </span>
         </div>
@@ -200,7 +200,7 @@ export const HeroTimelineScrubber: React.FC<HeroTimelineScrubberProps> = ({
       {/* Bottom track markers metadata */}
       <div className="flex items-center justify-between mt-1 text-[10px] font-mono text-slate-400">
         <span className="hover:text-slate-200 transition-colors">00:00:00</span>
-        <div className="hidden sm:flex items-center gap-6 text-[9px] uppercase tracking-wider text-slate-500">
+        <div className="hidden sm:flex items-center gap-6 text-[9px] uppercase tracking-wider text-slate-400">
           <span>Track 1: 4K Screen Flow</span>
           <span>Track 2: Studio Audio Bed</span>
           <span>Track 3: UI Callout Motion</span>

@@ -49,7 +49,7 @@ export const Footer: React.FC = () => {
                 <li key={link.name}>
                   <Link
                     href={link.href}
-                    className="text-slate-400 hover:text-white transition-colors text-sm"
+                    className="inline-flex items-center min-h-11 py-1.5 text-slate-400 hover:text-white transition-colors text-sm"
                   >
                     {link.name}
                   </Link>
@@ -58,7 +58,7 @@ export const Footer: React.FC = () => {
               <li>
                 <Link
                   href="/contact"
-                  className="text-brand-400 hover:text-brand-300 transition-colors text-sm font-medium"
+                  className="inline-flex items-center min-h-11 py-1.5 text-brand-400 hover:text-brand-300 transition-colors text-sm font-medium"
                 >
                   Start a Project &rarr;
                 </Link>
@@ -78,7 +78,7 @@ export const Footer: React.FC = () => {
                   href={siteConfig.whatsapp.url}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="inline-flex items-center gap-2 text-emerald-400 hover:text-emerald-300 transition-colors group text-sm font-medium"
+                  className="inline-flex items-center min-h-11 py-1.5 gap-2 text-emerald-400 hover:text-emerald-300 transition-colors group text-sm font-medium"
                 >
                   <WhatsAppIcon className="w-4 h-4 text-emerald-400" />
                   <span>WhatsApp: {siteConfig.whatsapp.display}</span>
@@ -92,7 +92,7 @@ export const Footer: React.FC = () => {
                   href={siteConfig.fiverr.gigUrl}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="inline-flex items-center gap-2 text-slate-300 hover:text-white transition-colors group text-sm"
+                  className="inline-flex items-center min-h-11 py-1.5 gap-2 text-slate-300 hover:text-white transition-colors group text-sm"
                 >
                   <span className="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span>
                   <span className="font-medium text-emerald-300 group-hover:text-emerald-200">Order Fiverr Gig (4.8★)</span>
@@ -106,7 +106,7 @@ export const Footer: React.FC = () => {
                   href={siteConfig.fiverrProfiles[0].url}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="inline-flex items-center gap-2 text-slate-300 hover:text-white transition-colors group text-sm"
+                  className="inline-flex items-center min-h-11 py-1.5 gap-2 text-slate-300 hover:text-white transition-colors group text-sm"
                 >
                   <span className="w-2 h-2 rounded-full bg-slate-400"></span>
                   <span>Fiverr: @{siteConfig.fiverrProfiles[0].username} (Level 2)</span>
@@ -120,7 +120,7 @@ export const Footer: React.FC = () => {
                   href={siteConfig.fiverrProfiles[1].url}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="inline-flex items-center gap-2 text-slate-300 hover:text-white transition-colors group text-sm"
+                  className="inline-flex items-center min-h-11 py-1.5 gap-2 text-slate-300 hover:text-white transition-colors group text-sm"
                 >
                   <span className="w-2 h-2 rounded-full bg-indigo-400"></span>
                   <span>Fiverr: @{siteConfig.fiverrProfiles[1].username}</span>
@@ -132,7 +132,7 @@ export const Footer: React.FC = () => {
               <li>
                 <a
                   href={`mailto:${siteConfig.contactEmail}`}
-                  className="inline-flex items-center gap-2 text-slate-300 hover:text-white transition-colors group text-sm"
+                  className="inline-flex items-center min-h-11 py-1.5 gap-2 text-slate-300 hover:text-white transition-colors group text-sm"
                 >
                   <Mail className="w-4 h-4 text-accent-cyan shrink-0" />
                   <span className="truncate">{siteConfig.contactEmail}</span>
@@ -145,7 +145,7 @@ export const Footer: React.FC = () => {
                   href={siteConfig.youtube.channelUrl}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="inline-flex items-center gap-2 text-slate-300 hover:text-white transition-colors group text-sm"
+                  className="inline-flex items-center min-h-11 py-1.5 gap-2 text-slate-300 hover:text-white transition-colors group text-sm"
                 >
                   <YoutubeIcon className="w-4 h-4 text-red-500 shrink-0" />
                   <span>YouTube: @Explainerace</span>
@@ -157,14 +157,14 @@ export const Footer: React.FC = () => {
         </div>
 
         {/* Bottom bar */}
-        <div className="mt-12 pt-8 border-t border-white/[0.06] flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-slate-500">
+        <div className="mt-12 pt-8 border-t border-white/[0.06] flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-slate-400">
           <p>
             &copy; {currentYear} EXPLAINERACE by Ali. All rights reserved.
           </p>
           <div className="flex items-center gap-6">
             <Link
               href="/privacy"
-              className="text-slate-400 hover:text-white transition-colors underline"
+              className="inline-flex items-center min-h-11 py-1.5 text-slate-400 hover:text-white transition-colors underline"
             >
               Privacy Policy
             </Link>

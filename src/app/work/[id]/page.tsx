@@ -25,6 +25,16 @@ interface ProjectPageProps {
   };
 }
 
+// F2: the project title already names the video type (e.g. "... Trailer",
+// "... Promo", "... Walkthrough"); just append "Case Study" so the suffix
+// matches the actual format instead of mislabelling every case page as a
+// walkthrough. Titles with no type word get the neutral "— Video Case Study".
+function caseStudyTitleFor(title: string): string {
+  return /\b(trailer|promo|walkthrough|demo|tutorial|explainer|showcase|tour|guide)\b/i.test(title)
+    ? `${title} Case Study`
+    : `${title} — Video Case Study`;
+}
+
 export async function generateStaticParams() {
   return projects.map((p) => ({
     id: p.id,
@@ -39,20 +49,17 @@ export async function generateMetadata({
 
   const canonicalUrl = `${siteConfig.siteUrl}/work/${project.id}`;
 
-  // Avoid doubling "SaaS"/"Walkthrough" when the project title already ends with them.
-  const caseStudyTitle = /walkthrough|saas/i.test(project.title)
-    ? `${project.title} — Video Case Study`
-    : `${project.title} SaaS Walkthrough Video Case Study`;
+  const caseStudyTitle = caseStudyTitleFor(project.title);
 
   return {
     title: caseStudyTitle,
-    description: `Watch the ${project.title} video case study produced by Ali. Specs, UI zooms, client outcome, and full production breakdown. Request your quote today.`,
+    description: `Watch the ${project.title} video case study by Ali — specs, UI zooms, client outcome, full breakdown.`,
     alternates: {
       canonical: canonicalUrl,
     },
     openGraph: {
       title: `${caseStudyTitle} | EXPLAINERACE`,
-      description: `Watch the ${project.title} video case study produced by Ali. Specs, UI zooms, client outcome, and full production breakdown. Request your quote today.`,
+      description: `Watch the ${project.title} video case study by Ali — specs, UI zooms, client outcome, full breakdown.`,
       url: canonicalUrl,
       type: "video.other",
       images: [
@@ -67,7 +74,7 @@ export async function generateMetadata({
     twitter: {
       card: "summary_large_image",
       title: `${caseStudyTitle} | EXPLAINERACE`,
-      description: `Watch the ${project.title} video case study produced by Ali. Specs, UI zooms, client outcome, and full production breakdown. Request your quote today.`,
+      description: `Watch the ${project.title} video case study by Ali — specs, UI zooms, client outcome, full breakdown.`,
       images: [project.thumbnail],
     },
   };
@@ -101,7 +108,7 @@ export default function ProjectDetailPage({ params }: ProjectPageProps) {
   const videoSchema = {
     "@context": "https://schema.org",
     "@type": "VideoObject",
-    name: `${project.title} SaaS Walkthrough Video Case Study`,
+    name: caseStudyTitleFor(project.title),
     description: project.description,
     thumbnailUrl: [project.thumbnail],
     uploadDate: "2026-01-15T08:00:00+00:00",
@@ -150,8 +157,16 @@ export default function ProjectDetailPage({ params }: ProjectPageProps) {
     ],
   };
 
-  // Matching Service page link based on category
+  // Matching Service page link based on category (F23: explainer-type projects
+  // link to the explainer service page, the way walkthrough case pages link to
+  // the walkthrough service).
   const getMatchingService = () => {
+    if (/explainer/i.test(project.title) || project.id.includes("explainer")) {
+      return {
+        href: "/services/explainer-video-production",
+        label: "SaaS Explainer Video Production Service",
+      };
+    }
     switch (project.category) {
       case "Promo":
       case "SaaS":
@@ -209,7 +224,7 @@ export default function ProjectDetailPage({ params }: ProjectPageProps) {
               Work
             </Link>
             <span>/</span>
-            <span className="text-brand-300 font-medium truncate max-w-[200px] sm:max-w-none">
+            <span className="text-accent-lime font-medium truncate max-w-[200px] sm:max-w-none">
               {project.title}
             </span>
           </nav>
@@ -217,7 +232,7 @@ export default function ProjectDetailPage({ params }: ProjectPageProps) {
           {/* Project Header Meta */}
           <div className="max-w-4xl mb-8">
             <div className="flex flex-wrap items-center gap-2.5 mb-3">
-              <span className="text-xs font-semibold uppercase tracking-wider px-3 py-1 rounded-full bg-brand-500/20 text-brand-300 border border-brand-500/30">
+              <span className="text-xs font-semibold uppercase tracking-wider px-3 py-1 rounded-full bg-accent-lime/15 text-accent-lime border border-accent-lime/30">
                 {project.category}
               </span>
               <span className="text-xs text-slate-400 bg-white/[0.05] px-2.5 py-1 rounded-full border border-white/[0.05]">
@@ -259,7 +274,7 @@ export default function ProjectDetailPage({ params }: ProjectPageProps) {
               {/* Overview */}
               <section className="p-7 sm:p-8 rounded-2xl bg-surface-card border border-white/[0.06] space-y-3">
                 <h2 className="text-xl font-bold text-white flex items-center gap-2">
-                  <Sparkles className="w-5 h-5 text-brand-400" />
+                  <Sparkles className="w-5 h-5 text-accent-lime" />
                   <span>Project Overview & Core Mission</span>
                 </h2>
                 <p className="text-slate-300 text-sm sm:text-base leading-relaxed">
@@ -279,7 +294,7 @@ export default function ProjectDetailPage({ params }: ProjectPageProps) {
                 </section>
 
                 <section className="p-7 rounded-2xl bg-surface-card border border-white/[0.06] space-y-2.5">
-                  <h3 className="text-base font-semibold text-brand-300">
+                  <h3 className="text-base font-semibold text-accent-lime">
                     The Production Approach
                   </h3>
                   <p className="text-slate-400 text-sm leading-relaxed">
@@ -308,7 +323,7 @@ export default function ProjectDetailPage({ params }: ProjectPageProps) {
               </section>
 
               {/* Client Outcome & User Experience */}
-              <section className="p-7 sm:p-8 rounded-2xl bg-gradient-to-br from-surface-card via-surface-card to-brand-950/40 border border-brand-500/20 space-y-3">
+              <section className="p-7 sm:p-8 rounded-2xl bg-gradient-to-br from-surface-card via-surface-card to-accent-lime/[0.07] border border-accent-lime/20 space-y-3">
                 <h2 className="text-xl font-bold text-white flex items-center gap-2">
                   <TrendingUp className="w-5 h-5 text-emerald-400" />
                   <span>Client Outcome & Conversion Lift</span>
@@ -346,9 +361,9 @@ export default function ProjectDetailPage({ params }: ProjectPageProps) {
               )}
 
               {/* Service Mapping Internal Link */}
-              <div className="p-6 rounded-2xl bg-brand-500/10 border border-brand-500/20 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+              <div className="p-6 rounded-2xl bg-accent-lime/10 border border-accent-lime/25 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
                 <div>
-                  <span className="text-[11px] font-bold uppercase tracking-wider text-brand-300 block">
+                  <span className="text-[11px] font-bold uppercase tracking-wider text-accent-lime block">
                     Interested in this video format?
                   </span>
                   <p className="text-sm font-semibold text-white mt-0.5">
@@ -357,7 +372,7 @@ export default function ProjectDetailPage({ params }: ProjectPageProps) {
                 </div>
                 <Link
                   href={matchingService.href}
-                  className="inline-flex items-center gap-1.5 text-xs font-bold text-white bg-brand-600 hover:bg-brand-500 px-4 py-2.5 rounded-full shrink-0 transition-colors shadow-glow"
+                  className="inline-flex items-center gap-1.5 text-xs font-bold text-black bg-accent-lime hover:bg-accent-limeHover px-4 py-2.5 rounded-full shrink-0 transition-colors shadow-glow"
                 >
                   <span>Explore Service Page</span>
                   <ArrowRight className="w-3.5 h-3.5" />
@@ -373,12 +388,12 @@ export default function ProjectDetailPage({ params }: ProjectPageProps) {
                 </h3>
 
                 <div>
-                  <p className="text-xs text-slate-500">Client / Product</p>
+                  <p className="text-xs text-slate-400">Client / Product</p>
                   <p className="text-sm font-semibold text-white mt-0.5">{project.client}</p>
                 </div>
 
                 <div>
-                  <p className="text-xs text-slate-500">Industry</p>
+                  <p className="text-xs text-slate-400">Industry</p>
                   <p className="text-sm font-semibold text-white mt-0.5">{project.industry}</p>
                 </div>
 
@@ -386,24 +401,24 @@ export default function ProjectDetailPage({ params }: ProjectPageProps) {
                 {project.caseStudy.videoSpecs && (
                   <div className="pt-2 border-t border-white/[0.06] space-y-3">
                     <p className="text-xs font-semibold uppercase tracking-wider text-slate-400 flex items-center gap-1.5">
-                      <Sliders className="w-3.5 h-3.5 text-brand-300" />
+                      <Sliders className="w-3.5 h-3.5 text-accent-lime" />
                       <span>Production Specs</span>
                     </p>
                     <div className="space-y-2 text-xs">
                       <div>
-                        <span className="text-slate-500 block">Resolution</span>
+                        <span className="text-slate-400 block">Resolution</span>
                         <span className="text-slate-200 font-medium">{project.caseStudy.videoSpecs.resolution}</span>
                       </div>
                       <div>
-                        <span className="text-slate-500 block">Frame Rate</span>
+                        <span className="text-slate-400 block">Frame Rate</span>
                         <span className="text-slate-200 font-medium">{project.caseStudy.videoSpecs.fps}</span>
                       </div>
                       <div>
-                        <span className="text-slate-500 block">Audio Engineering</span>
+                        <span className="text-slate-400 block">Audio Engineering</span>
                         <span className="text-slate-200 font-medium">{project.caseStudy.videoSpecs.audio}</span>
                       </div>
                       <div>
-                        <span className="text-slate-500 block">Turnaround</span>
+                        <span className="text-slate-400 block">Turnaround</span>
                         <span className="text-emerald-400 font-medium">{project.caseStudy.videoSpecs.turnaround}</span>
                       </div>
                     </div>
@@ -411,12 +426,12 @@ export default function ProjectDetailPage({ params }: ProjectPageProps) {
                 )}
 
                 <div>
-                  <p className="text-xs text-slate-500">Services Delivered</p>
+                  <p className="text-xs text-slate-400">Services Delivered</p>
                   <div className="flex flex-wrap gap-1.5 mt-1.5">
                     {project.services.map((s) => (
                       <span
                         key={s}
-                        className="text-xs text-brand-300 bg-brand-500/10 border border-brand-500/20 px-2.5 py-0.5 rounded-md"
+                        className="text-xs text-accent-lime bg-accent-lime/10 border border-accent-lime/25 px-2.5 py-0.5 rounded-md"
                       >
                         {s}
                       </span>
@@ -425,7 +440,7 @@ export default function ProjectDetailPage({ params }: ProjectPageProps) {
                 </div>
 
                 <div>
-                  <p className="text-xs text-slate-500">Tags</p>
+                  <p className="text-xs text-slate-400">Tags</p>
                   <div className="flex flex-wrap gap-1.5 mt-1.5">
                     {project.tags.map((t) => (
                       <span
@@ -451,34 +466,18 @@ export default function ProjectDetailPage({ params }: ProjectPageProps) {
 
                   <Link
                     href={`/contact?package=${encodeURIComponent(project.title)}`}
-                    className="w-full py-3 px-4 rounded-xl bg-gradient-to-r from-brand-600 to-indigo-600 hover:from-brand-500 hover:to-indigo-500 text-xs font-semibold text-white flex items-center justify-center gap-1.5 shadow-glow transition-all"
+                    className="w-full py-3 px-4 rounded-xl bg-accent-lime hover:bg-accent-limeHover text-xs font-semibold text-black flex items-center justify-center gap-1.5 shadow-glow transition-all"
                   >
                     <span>Request Similar Video</span>
                     <ArrowRight className="w-3.5 h-3.5" />
                   </Link>
 
                   <Link
-                    href={
-                      project.category === "Mobile Apps" || project.id.includes("bloom")
-                        ? "/services/app-demo-video"
-                        : project.category === "Tutorials" || project.category === "Training"
-                        ? "/services/screencast-tutorials"
-                        : project.category === "AI UGC & Product Ads" || project.id.includes("ai")
-                        ? "/services/ai-ugc-ads"
-                        : "/services/saas-walkthrough-video"
-                    }
-                    className="w-full py-2.5 px-4 rounded-xl bg-brand-500/10 hover:bg-brand-500/20 text-xs font-semibold text-brand-300 flex items-center justify-center gap-1.5 border border-brand-500/30 transition-colors"
+                    href={matchingService.href}
+                    className="w-full py-2.5 px-4 rounded-xl bg-accent-lime/10 hover:bg-accent-lime/15 text-xs font-semibold text-accent-lime flex items-center justify-center gap-1.5 border border-accent-lime/30 transition-colors"
                   >
                     <span>
-                      Explore {
-                        project.category === "Mobile Apps" || project.id.includes("bloom")
-                          ? "App Demo Video Service"
-                          : project.category === "Tutorials" || project.category === "Training"
-                          ? "Screencast Production Service"
-                          : project.category === "AI UGC & Product Ads" || project.id.includes("ai")
-                          ? "AI UGC & Ad Service"
-                          : "SaaS Walkthrough Video Service"
-                      }
+                      Explore {matchingService.label}
                     </span>
                     <ArrowRight className="w-3.5 h-3.5" />
                   </Link>
@@ -505,7 +504,7 @@ export default function ProjectDetailPage({ params }: ProjectPageProps) {
                   href={siteConfig.fiverr.profileUrl}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="text-brand-300 hover:text-white underline text-xs font-medium inline-block pt-1"
+                  className="text-accent-lime hover:text-white underline text-xs font-medium inline-block pt-1"
                 >
                   Verify Reviews on Fiverr Profile &rarr;
                 </a>
@@ -526,7 +525,7 @@ export default function ProjectDetailPage({ params }: ProjectPageProps) {
               </div>
               <Link
                 href="/work"
-                className="text-xs sm:text-sm font-semibold text-brand-400 hover:text-brand-300 transition-colors flex items-center gap-1"
+                className="text-xs sm:text-sm font-semibold text-accent-lime hover:text-accent-lime transition-colors flex items-center gap-1"
               >
                 <span>View All {projects.length}</span>
                 <span>&rarr;</span>
@@ -538,20 +537,20 @@ export default function ProjectDetailPage({ params }: ProjectPageProps) {
                 <Link
                   key={rp.id}
                   href={`/work/${rp.id}`}
-                  className="group p-5 rounded-2xl bg-surface-card border border-white/[0.06] hover:border-brand-500/40 transition-all duration-200 hover:-translate-y-1 flex flex-col justify-between"
+                  className="group p-5 rounded-2xl bg-surface-card border border-white/[0.06] hover:border-accent-lime/40 transition-all duration-200 hover:-translate-y-1 flex flex-col justify-between"
                 >
                   <div>
-                    <span className="text-[10px] font-semibold uppercase tracking-wider px-2 py-0.5 rounded-full bg-brand-500/20 text-brand-300">
+                    <span className="text-[10px] font-semibold uppercase tracking-wider px-2 py-0.5 rounded-full bg-accent-lime/15 text-accent-lime">
                       {rp.category}
                     </span>
-                    <h3 className="font-semibold text-base text-white group-hover:text-brand-300 transition-colors mt-2.5 line-clamp-1">
+                    <h3 className="font-semibold text-base text-white group-hover:text-accent-lime transition-colors mt-2.5 line-clamp-1">
                       {rp.title}
                     </h3>
                     <p className="text-xs text-slate-400 mt-2 line-clamp-2 leading-relaxed">
                       {rp.description}
                     </p>
                   </div>
-                  <span className="mt-4 text-[11px] text-brand-400 font-medium inline-flex items-center gap-1">
+                  <span className="mt-4 text-[11px] text-accent-lime font-medium inline-flex items-center gap-1">
                     <span>View Case Study</span>
                     <ArrowRight className="w-3.5 h-3.5 group-hover:translate-x-1 transition-transform" />
                   </span>

@@ -20,14 +20,14 @@ import { ContactForm } from "@/components/ContactForm";
 export const metadata: Metadata = {
   title: "Contact Ali — SaaS Video Specialist",
   description:
-    "Get in touch with Ali for SaaS walkthroughs, screencast tutorials, and video pricing. Reach out directly on WhatsApp (+92 313 9110721) or email for a fast quote.",
+    "Contact Ali for SaaS walkthroughs, screencast tutorials & video pricing. WhatsApp (+92 313 9110721) or email for a fast quote.",
   alternates: {
     canonical: "https://explainerace.com/contact",
   },
   openGraph: {
     title: "Contact Ali — SaaS Video Specialist | EXPLAINERACE",
     description:
-      "Get in touch with Ali for SaaS walkthroughs, screencast tutorials, and video pricing. Reach out directly on WhatsApp (+92 313 9110721) or email for a fast quote.",
+      "Contact Ali for SaaS walkthroughs, screencast tutorials & video pricing. WhatsApp (+92 313 9110721) or email for a fast quote.",
     url: "https://explainerace.com/contact",
     type: "website",
     images: [
@@ -43,7 +43,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "Contact Ali — SaaS Video Specialist | EXPLAINERACE",
     description:
-      "Get in touch with Ali for SaaS walkthroughs, screencast tutorials, and video pricing. Reach out directly on WhatsApp (+92 313 9110721) or email for a fast quote.",
+      "Contact Ali for SaaS walkthroughs, screencast tutorials & video pricing. WhatsApp (+92 313 9110721) or email for a fast quote.",
     images: ["https://img.youtube.com/vi/M5CJdH4k8wU/maxresdefault.jpg"],
   },
 };
@@ -58,7 +58,7 @@ export default function ContactPage() {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         {/* Header */}
         <div className="max-w-3xl mb-12 sm:mb-14">
-          <span className="text-xs font-semibold uppercase tracking-wider text-brand-400">
+          <span className="text-xs font-semibold uppercase tracking-wider text-accent-lime">
             Direct Contact & Project Inquiries
           </span>
           <h1 className="mt-2 text-4xl sm:text-5xl font-extrabold tracking-tight text-white leading-tight">
@@ -66,6 +66,13 @@ export default function ContactPage() {
           </h1>
           <p className="mt-4 text-base sm:text-lg text-slate-300 leading-relaxed">
             Reach out directly through WhatsApp for instant replies, send the quick form below, email for briefs and proposals, or hire safely through Upwork and Fiverr.
+          </p>
+          <p className="mt-4 text-sm sm:text-base text-slate-200 leading-relaxed rounded-2xl bg-accent-lime/10 border border-accent-lime/25 px-4 py-3">
+            <strong className="text-accent-lime">Fastest reply:</strong> start with the 60-second brief on the{" "}
+            <Link href="/#inquiry" className="text-accent-lime hover:text-white underline underline-offset-2">
+              homepage inquiry form
+            </Link>{" "}
+            — the routes below are alternatives if you prefer email, WhatsApp, or a marketplace contract.
           </p>
         </div>
 
@@ -123,9 +130,9 @@ export default function ContactPage() {
             </div>
 
             {/* Primary Channel 2: Direct Email */}
-            <div className="p-7 sm:p-9 rounded-3xl bg-surface-card border border-white/[0.08] hover:border-brand-500/30 transition-all shadow-card space-y-4">
+            <div className="p-7 sm:p-9 rounded-3xl bg-surface-card border border-white/[0.08] hover:border-accent-lime/30 transition-all shadow-card space-y-4">
               <div className="flex items-center justify-between">
-                <span className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-brand-500/10 border border-brand-500/20 text-brand-300 text-xs font-bold uppercase tracking-wider">
+                <span className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-accent-lime/10 border border-accent-lime/25 text-accent-lime text-xs font-bold uppercase tracking-wider">
                   <Mail className="w-3.5 h-3.5" />
                   Direct Email Inbox
                 </span>
@@ -164,19 +171,19 @@ export default function ContactPage() {
               </h4>
               <ul className="grid grid-cols-1 sm:grid-cols-2 gap-2 text-xs text-slate-400">
                 <li className="flex items-start gap-2">
-                  <span className="w-1.5 h-1.5 rounded-full bg-brand-400 shrink-0 mt-1.5" />
+                  <span className="w-1.5 h-1.5 rounded-full bg-accent-lime shrink-0 mt-1.5" />
                   <span>Your product or website URL</span>
                 </li>
                 <li className="flex items-start gap-2">
-                  <span className="w-1.5 h-1.5 rounded-full bg-brand-400 shrink-0 mt-1.5" />
+                  <span className="w-1.5 h-1.5 rounded-full bg-accent-lime shrink-0 mt-1.5" />
                   <span>Target video duration (60s, 2m, or ads)</span>
                 </li>
                 <li className="flex items-start gap-2">
-                  <span className="w-1.5 h-1.5 rounded-full bg-brand-400 shrink-0 mt-1.5" />
+                  <span className="w-1.5 h-1.5 rounded-full bg-accent-lime shrink-0 mt-1.5" />
                   <span>Core user flow or features to show</span>
                 </li>
                 <li className="flex items-start gap-2">
-                  <span className="w-1.5 h-1.5 rounded-full bg-brand-400 shrink-0 mt-1.5" />
+                  <span className="w-1.5 h-1.5 rounded-full bg-accent-lime shrink-0 mt-1.5" />
                   <span>Target completion deadline</span>
                 </li>
               </ul>
@@ -216,10 +223,10 @@ export default function ContactPage() {
             {/* Payoneer Business Invoicing */}
             <div className="p-6 sm:p-7 rounded-3xl bg-surface-card border border-white/[0.08] shadow-card space-y-3.5">
               <div className="flex items-center justify-between">
-                <span className="text-xs font-bold uppercase tracking-wider text-brand-300 bg-brand-500/10 px-2.5 py-0.5 rounded-full border border-brand-500/20">
+                <span className="text-xs font-bold uppercase tracking-wider text-accent-lime bg-accent-lime/10 px-2.5 py-0.5 rounded-full border border-accent-lime/25">
                   Official Invoicing
                 </span>
-                <Building className="w-5 h-5 text-brand-400" />
+                <Building className="w-5 h-5 text-accent-lime" />
               </div>
 
               <h3 className="text-lg font-bold text-white">
@@ -231,7 +238,7 @@ export default function ContactPage() {
               </p>
 
               <div className="p-3 rounded-xl bg-surface-subtle text-[11px] text-slate-400 flex items-center gap-2 border border-white/[0.04]">
-                <CreditCard className="w-4 h-4 text-brand-300 shrink-0" />
+                <CreditCard className="w-4 h-4 text-accent-lime shrink-0" />
                 <span>USD, EUR, GBP & CAD bank wire or card supported.</span>
               </div>
             </div>
@@ -281,7 +288,7 @@ export default function ContactPage() {
                     <span className="text-[10px] text-emerald-400 font-semibold block uppercase">
                       {p.sellerLevel}
                     </span>
-                    <span className="text-xs font-bold text-white hover:text-brand-300 transition-colors flex items-center justify-between mt-0.5">
+                    <span className="text-xs font-bold text-white hover:text-accent-lime transition-colors flex items-center justify-between mt-0.5">
                       <span>fiverr.com/{p.username}</span>
                       <ExternalLink className="w-3 h-3 text-slate-500" />
                     </span>

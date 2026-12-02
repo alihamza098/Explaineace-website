@@ -3,6 +3,7 @@
 import React, { useState } from "react";
 import Link from "next/link";
 import { HelpCircle, ArrowRight, ChevronDown } from "lucide-react";
+import { Reveal } from "@/components/motion/Reveal";
 
 export const homeFaqs = [
   {
@@ -11,11 +12,11 @@ export const homeFaqs = [
   },
   {
     q: "What does a SaaS walkthrough video cost?",
-    a: "Most clients launch with a campaign package from $249 — the walkthrough plus matching social edits in 16:9, 1:1 and 9:16. A single 60-second walkthrough on its own is $220, including 4K screen recording, dynamic 3D focal zooms on key UI actions, stabilized bezier cursor tracking, click ripple highlights, sleek device framing, professional studio voiceover narration, and 2 revision rounds with 100% full commercial broadcast rights. For larger projects or multi-minute walkthroughs, inbox us for custom bundle discounts.",
+    a: "Most clients launch with a campaign package from $449 — the walkthrough plus matching social edits in 16:9, 1:1 and 9:16. A single 60-second walkthrough on its own is $349, including 4K screen recording, dynamic 3D focal zooms on key UI actions, stabilized bezier cursor tracking, click ripple highlights, sleek device framing, professional studio voiceover narration, and 2 revision rounds with 100% full commercial broadcast rights. If you need the social cuts too, the $449 package is $100 more. For larger projects or multi-minute walkthroughs, inbox us for custom bundle discounts.",
   },
   {
     q: "How long does a 60-second screencast tutorial take?",
-    a: "A 60-second simple screencast tutorial is typically delivered within 24 to 48 hours. As a single video it is $120 per 60 seconds — our fastest turnaround service, focused on pure instructional clarity, crisp 1080p/4K screen recording, synchronized studio voiceover narration, and clean pacing with zero visual distractions. It's ideal for customer support centers, knowledge base tutorials, and quick feature updates. For a full launch, campaign packages start at $249.",
+    a: "A 60-second simple screencast tutorial is typically delivered within 24 to 48 hours. As a single video it is $195 per 60 seconds — our fastest turnaround service, focused on pure instructional clarity, crisp 1080p/4K screen recording, synchronized studio voiceover narration, and clean pacing with zero visual distractions. It's ideal for customer support centers, knowledge base tutorials, and quick feature updates. For a full launch, campaign packages start at $449.",
   },
 ];
 
@@ -63,8 +64,8 @@ export const HomeFaq: React.FC = () => {
             const isOpen = openIndex === i;
 
             return (
+              <Reveal key={i} delay={i * 120}>
               <div
-                key={i}
                 className={`rounded-2xl transition-all duration-300 overflow-hidden border ${
                   isOpen
                     ? "bg-[#101422]/90 border-brand-500/40 shadow-glow/10"
@@ -109,6 +110,7 @@ export const HomeFaq: React.FC = () => {
                   </div>
                 </div>
               </div>
+              </Reveal>
             );
           })}
         </div>

@@ -22,15 +22,24 @@ export const processSteps: ProcessStep[] = [
   {
     step: "Step 03",
     number: "03",
-    title: "Produce the Video",
+    title: "Capture the Video",
     description:
-      "High-definition screen capture, studio voice recording, dynamic zooms, cursor smoothing, callout badges, and motion polish.",
-    deliverable: "Rough cut for review & feedback",
+      "High-definition 4K screen capture with studio voice recording, dynamic zooms, and cursor smoothing — the raw footage for your final video.",
+    deliverable: "Captured footage with studio voiceover",
     icon: "Video",
   },
   {
     step: "Step 04",
     number: "04",
+    title: "Post-Production & Polish",
+    description:
+      "Precision editing: focal zooms, callout badges, motion polish, sound mix, and captions — refined into a rough cut for your review.",
+    deliverable: "Rough cut for review & feedback",
+    icon: "Sparkles",
+  },
+  {
+    step: "Step 05",
+    number: "05",
     title: "Deliver the Final Cut",
     description:
       "We refine based on your notes and deliver final high-resolution MP4s (1080p/4K) along with captions (.SRT) and embed codes.",
@@ -53,7 +62,7 @@ export const processFaqs = [
   {
     question: "What is the typical turnaround time for a walkthrough video?",
     answer:
-      "Most standard software walkthroughs and tutorials (1 to 3 minutes) are completed within 3 to 5 business days, including script review and initial draft delivery. Rush delivery is also available.",
+      "Most standard software walkthroughs and tutorials (1 to 3 minutes) are completed within 2 to 5 business days, including script review and initial draft delivery. Rush delivery is also available.",
   },
   {
     question: "Can you provide both voiceover and captions?",

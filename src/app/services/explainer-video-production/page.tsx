@@ -16,16 +16,16 @@ import { projects } from "@/data/projects";
 import { siteConfig } from "@/data/siteConfig";
 
 export const metadata: Metadata = {
-  title: "Explainer Video Production Service",
+  title: "SaaS Explainer Video Production Service",
   description:
-    "Explainer video production for SaaS teams. Campaign packages from $249. Single 60-second explainer $220, delivered in 48 to 72 hours with studio voiceover, captions, and full rights.",
+    "SaaS explainer video production for SaaS teams. Packages from $449. Single 60s explainer $349, delivered in 48–72 hours with voiceover, captions & full rights.",
   alternates: {
     canonical: "https://explainerace.com/services/explainer-video-production",
   },
   openGraph: {
-    title: "Explainer Video Production Service | EXPLAINERACE",
+    title: "SaaS Explainer Video Production Service | EXPLAINERACE",
     description:
-      "Explainer video production for SaaS teams. Campaign packages from $249. Single 60-second explainer $220, delivered in 48 to 72 hours with studio voiceover, captions, and full rights.",
+      "SaaS explainer video production for SaaS teams. Packages from $449. Single 60s explainer $349, delivered in 48–72 hours with voiceover, captions & full rights.",
     url: "https://explainerace.com/services/explainer-video-production",
     type: "website",
     images: [
@@ -39,9 +39,9 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Explainer Video Production Service | EXPLAINERACE",
+    title: "SaaS Explainer Video Production Service | EXPLAINERACE",
     description:
-      "Explainer video production for SaaS teams. Campaign packages from $249. Single 60-second explainer $220, delivered in 48 to 72 hours with studio voiceover, captions, and full rights.",
+      "SaaS explainer video production for SaaS teams. Packages from $449. Single 60s explainer $349, delivered in 48–72 hours with voiceover, captions & full rights.",
     images: ["https://img.youtube.com/vi/M5CJdH4k8wU/maxresdefault.jpg"],
   },
 };
@@ -126,7 +126,7 @@ export default function ExplainerVideoProductionPage() {
       <div className="pt-28 sm:pt-36 pb-24 relative overflow-hidden">
         {/* Ambient lighting */}
         <div className="absolute inset-0 overflow-hidden pointer-events-none">
-          <div className="absolute top-1/4 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[700px] h-[350px] bg-brand-600/10 blur-[140px] rounded-full" />
+          <div className="absolute top-1/4 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[700px] h-[350px] bg-accent-lime/10 blur-[140px] rounded-full" />
         </div>
 
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
@@ -140,20 +140,20 @@ export default function ExplainerVideoProductionPage() {
               Services
             </Link>
             <span>/</span>
-            <span className="text-brand-300 font-medium">Explainer Video Production</span>
+            <span className="text-accent-lime font-medium">Explainer Video Production</span>
           </nav>
 
           {/* Hero Section */}
           <div className="max-w-4xl mb-16">
-            <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-brand-500/10 border border-brand-500/20 text-brand-300 text-xs font-semibold uppercase tracking-wider mb-4">
+            <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-accent-lime/10 border border-accent-lime/25 text-accent-lime text-xs font-semibold uppercase tracking-wider mb-4">
               <MonitorPlay className="w-3.5 h-3.5 text-accent-cyan" />
-              <span>Explainer Video Production Service</span>
+              <span>SaaS Explainer Video Production Service</span>
             </div>
             <h1 className="text-4xl sm:text-5xl lg:text-6xl font-extrabold tracking-tight text-white leading-tight">
-              Explainer Video Production Service
+              SaaS Explainer Video Production Service
             </h1>
             <p className="mt-5 text-base sm:text-lg text-slate-300 leading-relaxed max-w-3xl">
-              Your product is hard to explain in words. A 60-second explainer video makes it obvious: one problem, one solution, three proof moments, one next step. Campaign packages from $249 bundle it with social edits for every screen; a single 60-second explainer is $220, delivered in 48 to 72 hours, with studio voiceover, captions, two revision rounds, and full commercial rights.
+              Your product is hard to explain in words. A 60-second explainer video makes it obvious: one problem, one solution, three proof moments, one next step. Campaign packages from $449 bundle it with social edits for every screen; a single 60-second explainer is $349, delivered in 48 to 72 hours, with studio voiceover, captions, two revision rounds, and full commercial rights.
             </p>
             <div className="mt-6 flex flex-wrap items-center gap-x-5 gap-y-2 text-xs sm:text-sm text-slate-300">
               <span className="inline-flex items-center gap-1.5">
@@ -189,11 +189,11 @@ export default function ExplainerVideoProductionPage() {
                   The format works because it respects the viewer&apos;s time. Sixty seconds, one message, one next step. The viewer finishes knowing what the product does, who it is for, and what to do next, which is exactly what a homepage has to achieve before any demo or sales call can do its work.
                 </p>
                 <p>
-                  Our <strong>explainer video production service</strong> is built for software and SaaS teams that need that clarity fast. We produce the video from script to finished file: narration drafted from your product, motion graphics or 4K screen capture, studio voiceover, and captions, delivered in 48 to 72 hours — $220 as a single video, or from $249 as part of a campaign package.
+                  Our <strong>explainer video production service</strong> is built for software and SaaS teams that need that clarity fast. We produce the video from script to finished file: narration drafted from your product, motion graphics or 4K screen capture, studio voiceover, and captions, delivered in 48 to 72 hours — $349 as a single video, or from $449 as part of a campaign package.
                 </p>
                 <p>
                   If you are still deciding on format, our guide to{" "}
-                  <Link href="/blog/what-is-an-explainer-video" className="text-brand-300 hover:text-white underline">
+                  <Link href="/blog/what-is-an-explainer-video" className="text-accent-lime hover:text-white underline">
                     what an explainer video is
                   </Link>{" "}
                   covers the six types, ideal length, and real costs, with examples from our portfolio.
@@ -216,7 +216,7 @@ export default function ExplainerVideoProductionPage() {
                   </div>
                   <div className="p-5 rounded-2xl bg-surface-card border border-white/[0.06] space-y-2">
                     <h3 className="font-semibold text-white flex items-center gap-2">
-                      <Layers className="w-4 h-4 text-brand-400" />
+                      <Layers className="w-4 h-4 text-accent-lime" />
                       Motion Graphics &amp; UI Animation
                     </h3>
                     <p className="text-xs text-slate-300">
@@ -263,11 +263,11 @@ export default function ExplainerVideoProductionPage() {
                 </div>
                 <p>
                   The full production workflow, including revision stages and delivery formats, is documented on the{" "}
-                  <Link href="/process" className="text-brand-300 hover:text-white underline">
+                  <Link href="/process" className="text-accent-lime hover:text-white underline">
                     Process page
                   </Link>
                   . Rates for every format are on the{" "}
-                  <Link href="/pricing" className="text-brand-300 hover:text-white underline">
+                  <Link href="/pricing" className="text-accent-lime hover:text-white underline">
                     Pricing page
                   </Link>
                   .
@@ -277,16 +277,16 @@ export default function ExplainerVideoProductionPage() {
 
             {/* Sidebar Pricing & CTA Box */}
             <div className="lg:col-span-4 space-y-6">
-              <div className="p-7 rounded-3xl bg-surface-card border border-brand-500/30 shadow-glow space-y-5">
+              <div className="p-7 rounded-3xl bg-surface-card border border-accent-lime/30 shadow-glow space-y-5">
                 <span className="text-xs font-bold uppercase tracking-wider text-accent-cyan">
                   Single Video · Explainer
                 </span>
                 <div className="space-y-1">
-                  <div className="text-4xl font-extrabold text-white">$220</div>
+                  <div className="text-4xl font-extrabold text-white">$349</div>
                   <div className="text-xs text-slate-400">single video · per 60 seconds</div>
                 </div>
                 <p className="text-xs text-slate-300 leading-relaxed">
-                  A complete 60-second explainer video: script, storyboard, motion graphics or 4K capture, studio voiceover, captions, and full commercial rights. As a single video this is our walkthrough-style tier — screen capture with dynamic zooms and studio voiceover. Campaign packages from $249 include it plus social edits for every screen. Bespoke custom UI-motion explainers with vector UI reconstruction are a separate tier at $800–$1,200.
+                  A complete 60-second explainer video: script, storyboard, motion graphics or 4K capture, studio voiceover, captions, and full commercial rights. As a single video this is our walkthrough-style tier — screen capture with dynamic zooms and studio voiceover. Campaign packages from $449 include it plus social edits for every screen. Bespoke custom UI-motion explainers with vector UI reconstruction are a separate tier at $1,200–$1,800.
                 </p>
 
                 <div className="space-y-2 pt-2 border-t border-white/[0.06]">
@@ -315,7 +315,7 @@ export default function ExplainerVideoProductionPage() {
                 <div className="pt-3 space-y-2.5">
                   <Link
                     href="/contact?package=Explainer%20Video%20Production"
-                    className="w-full py-3 px-4 rounded-xl bg-gradient-to-r from-brand-600 to-indigo-600 hover:from-brand-500 hover:to-indigo-500 text-xs font-semibold text-white flex items-center justify-center gap-2 shadow-glow transition-all"
+                    className="w-full py-3 px-4 rounded-xl bg-accent-lime hover:bg-accent-limeHover text-xs font-semibold text-black flex items-center justify-center gap-2 shadow-glow transition-all"
                   >
                     <span>Request Explainer Quote</span>
                     <ArrowRight className="w-4 h-4" />
@@ -349,7 +349,7 @@ export default function ExplainerVideoProductionPage() {
           <div className="mb-20">
             <div className="flex items-center justify-between mb-8">
               <div>
-                <span className="text-xs font-bold uppercase tracking-wider text-brand-400">
+                <span className="text-xs font-bold uppercase tracking-wider text-accent-lime">
                   Featured Explainers
                 </span>
                 <h2 className="text-2xl sm:text-3xl font-bold text-white mt-1">
@@ -358,7 +358,7 @@ export default function ExplainerVideoProductionPage() {
               </div>
               <Link
                 href="/work"
-                className="text-xs sm:text-sm font-semibold text-brand-400 hover:text-brand-300 transition-colors"
+                className="text-xs sm:text-sm font-semibold text-accent-lime hover:text-accent-lime transition-colors"
               >
                 View all 33 portfolio videos &rarr;
               </Link>
@@ -369,20 +369,20 @@ export default function ExplainerVideoProductionPage() {
                 <Link
                   key={p.id}
                   href={`/work/${p.id}`}
-                  className="group p-5 rounded-2xl bg-surface-card border border-white/[0.06] hover:border-brand-500/40 transition-all duration-200 flex flex-col justify-between"
+                  className="group p-5 rounded-2xl bg-surface-card border border-white/[0.06] hover:border-accent-lime/40 transition-all duration-200 flex flex-col justify-between"
                 >
                   <div>
-                    <span className="text-[10px] font-semibold uppercase tracking-wider px-2 py-0.5 rounded-full bg-brand-500/20 text-brand-300">
+                    <span className="text-[10px] font-semibold uppercase tracking-wider px-2 py-0.5 rounded-full bg-accent-lime/15 text-accent-lime">
                       {p.category}
                     </span>
-                    <h3 className="font-semibold text-base text-white group-hover:text-brand-300 transition-colors mt-2.5 line-clamp-1">
+                    <h3 className="font-semibold text-base text-white group-hover:text-accent-lime transition-colors mt-2.5 line-clamp-1">
                       {p.title}
                     </h3>
                     <p className="text-xs text-slate-400 mt-2 line-clamp-2 leading-relaxed">
                       {p.description}
                     </p>
                   </div>
-                  <span className="mt-4 text-[11px] text-brand-400 font-medium inline-flex items-center gap-1">
+                  <span className="mt-4 text-[11px] text-accent-lime font-medium inline-flex items-center gap-1">
                     <span>View Case Study</span>
                     <ArrowRight className="w-3.5 h-3.5 group-hover:translate-x-1 transition-transform" />
                   </span>
@@ -394,7 +394,7 @@ export default function ExplainerVideoProductionPage() {
           {/* FAQ Section */}
           <div className="max-w-4xl mx-auto mb-20">
             <div className="text-center mb-12">
-              <span className="text-xs font-semibold uppercase tracking-wider text-brand-400">
+              <span className="text-xs font-semibold uppercase tracking-wider text-accent-lime">
                 Frequently Asked Questions
               </span>
               <h2 className="text-2xl sm:text-3xl font-bold text-white mt-1">
@@ -409,7 +409,7 @@ export default function ExplainerVideoProductionPage() {
                   className="p-6 rounded-2xl bg-surface-card border border-white/[0.06] space-y-2"
                 >
                   <h3 className="text-base font-semibold text-white flex items-start gap-2.5">
-                    <HelpCircle className="w-4 h-4 text-brand-400 shrink-0 mt-0.5" />
+                    <HelpCircle className="w-4 h-4 text-accent-lime shrink-0 mt-0.5" />
                     <span>{f.q}</span>
                   </h3>
                   <p className="text-xs sm:text-sm text-slate-300 leading-relaxed pl-6.5">
@@ -424,25 +424,25 @@ export default function ExplainerVideoProductionPage() {
           <div className="p-6 rounded-2xl bg-surface-card border border-white/[0.06] flex flex-wrap items-center justify-between gap-4 text-xs text-slate-400">
             <span>Start with the guide, or explore other services:</span>
             <div className="flex flex-wrap gap-3">
-              <Link href="/blog/what-is-an-explainer-video" className="text-brand-300 hover:text-white underline">
+              <Link href="/blog/what-is-an-explainer-video" className="text-accent-lime hover:text-white underline">
                 What Is an Explainer Video? &rarr;
               </Link>
-              <Link href="/services/saas-walkthrough-video" className="text-brand-300 hover:text-white underline">
+              <Link href="/services/saas-walkthrough-video" className="text-accent-lime hover:text-white underline">
                 SaaS Walkthrough Video Service &rarr;
               </Link>
-              <Link href="/services/screencast-tutorials" className="text-brand-300 hover:text-white underline">
+              <Link href="/services/screencast-tutorials" className="text-accent-lime hover:text-white underline">
                 Screencast Video Production Service &rarr;
               </Link>
-              <Link href="/services/app-demo-video" className="text-brand-300 hover:text-white underline">
+              <Link href="/services/app-demo-video" className="text-accent-lime hover:text-white underline">
                 App Demo Video Service &rarr;
               </Link>
-              <Link href="/services/ai-ugc-ads" className="text-brand-300 hover:text-white underline">
+              <Link href="/services/ai-ugc-ads" className="text-accent-lime hover:text-white underline">
                 AI UGC &amp; Product Ads &rarr;
               </Link>
-              <Link href="/pricing" className="text-brand-300 hover:text-white underline">
+              <Link href="/pricing" className="text-accent-lime hover:text-white underline">
                 Pricing &rarr;
               </Link>
-              <Link href="/process" className="text-brand-300 hover:text-white underline">
+              <Link href="/process" className="text-accent-lime hover:text-white underline">
                 Process &rarr;
               </Link>
             </div>

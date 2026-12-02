@@ -96,7 +96,7 @@ export const Navbar: React.FC = () => {
         {/* Mobile Menu Button */}
         <button
           onClick={() => setMobileMenuOpen(!mobileMenuOpen)}
-          className="md:hidden p-2 rounded-lg text-slate-300 hover:text-white hover:bg-white/[0.06] focus:outline-none focus-visible:ring-2 focus-visible:ring-brand-500"
+          className="md:hidden min-h-11 min-w-11 p-2.5 rounded-lg text-slate-300 hover:text-white hover:bg-white/[0.06] focus:outline-none focus-visible:ring-2 focus-visible:ring-brand-500 flex items-center justify-center"
           aria-label={mobileMenuOpen ? "Close menu" : "Open menu"}
           aria-expanded={mobileMenuOpen}
         >
@@ -104,9 +104,10 @@ export const Navbar: React.FC = () => {
         </button>
       </div>
 
-      {/* Mobile Menu Sheet */}
+      {/* Mobile Menu Sheet — anchored to the header's actual bottom (top-full
+          inside the header), not a hard-coded 60px offset (F31) */}
       {mobileMenuOpen && (
-        <div className="md:hidden fixed inset-x-0 top-[60px] bg-[#08090E]/98 backdrop-blur-xl border-b border-white/[0.08] p-6 shadow-2xl animate-fade-in">
+        <div className="md:hidden absolute inset-x-0 top-full bg-[#08090E]/98 backdrop-blur-xl border-b border-white/[0.08] p-6 shadow-2xl animate-fade-in">
           <nav className="flex flex-col gap-2">
             {siteConfig.navLinks.map((link) => {
               const isActive = pathname === link.href;

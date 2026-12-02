@@ -35,7 +35,7 @@ const CARDS: CategoryCard[] = [
     title: "Fancy SaaS Walkthroughs",
     description:
       "Polished platform tours with dynamic 3D focal zooms, cursor smoothing, click ripples, and spotlight UI framing.",
-    priceTag: "Single video · $220 / 60s",
+    priceTag: "Single video · $349 / 60s",
     icon: Layers,
     filterSlug: "SaaS",
   },
@@ -43,7 +43,7 @@ const CARDS: CategoryCard[] = [
     title: "Simple Screencast Tutorials",
     description:
       "Clean, high-definition screen recording tutorials without fancy animations. Focused on pure instruction and fast delivery.",
-    priceTag: "Single video · $120 / 60s",
+    priceTag: "Single video · $195 / 60s",
     icon: Video,
     filterSlug: "Tutorials",
   },
@@ -51,7 +51,7 @@ const CARDS: CategoryCard[] = [
     title: "Custom UI Motion Explainers",
     description:
       "Bespoke SaaS explainers featuring custom 2D/3D vector UI recreations, abstract flows, and cinematic animations.",
-    priceTag: "$800 – $1,200 / scope",
+    priceTag: "$1,200 – $1,800 / scope",
     icon: Sparkles,
     filterSlug: "Explainers",
   },

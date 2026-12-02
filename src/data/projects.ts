@@ -365,7 +365,7 @@ export const projects: Project[] = [
       "A technical walkthrough showcasing multi-step trigger automations, node connections, and execution logs in an enterprise automation tool.",
     videoUrl: "https://www.youtube.com/watch?v=2ZtQX_lXHOs",
     videoId: "2ZtQX_lXHOs",
-    thumbnail: "https://img.youtube.com/vi/2ZtQX_lXHOs/hqdefault.jpg",
+    thumbnail: "https://img.youtube.com/vi/2ZtQX_lXHOs/maxresdefault.jpg",
     duration: "2:10",
     services: [
       "SaaS Walkthrough",
@@ -418,7 +418,7 @@ export const projects: Project[] = [
       "A complete mobile app walkthrough guiding users through workout tracking, progress monitoring, and routine customization on iOS and Android.",
     videoUrl: "https://www.youtube.com/watch?v=W6-glP7Ct5o",
     videoId: "W6-glP7Ct5o",
-    thumbnail: "https://img.youtube.com/vi/W6-glP7Ct5o/hqdefault.jpg",
+    thumbnail: "https://img.youtube.com/vi/W6-glP7Ct5o/maxresdefault.jpg",
     duration: "2:45",
     services: [
       "Mobile App Demo",
@@ -472,7 +472,7 @@ export const projects: Project[] = [
       "An end-to-end SaaS walkthrough video and platform demo illustrating patient management, prescription tracking, and compliance workflows.",
     videoUrl: "https://www.youtube.com/watch?v=4E72rncOnBc",
     videoId: "4E72rncOnBc",
-    thumbnail: "https://img.youtube.com/vi/4E72rncOnBc/hqdefault.jpg",
+    thumbnail: "https://img.youtube.com/vi/4E72rncOnBc/maxresdefault.jpg",
     duration: "3:15",
     services: [
       "SaaS Walkthrough",
@@ -526,7 +526,7 @@ export const projects: Project[] = [
       "A dynamic product explainer showcasing real-time market data charting, order placement, and portfolio analytics for active traders.",
     videoUrl: "https://www.youtube.com/watch?v=AF_MrFEaAMU",
     videoId: "AF_MrFEaAMU",
-    thumbnail: "https://img.youtube.com/vi/AF_MrFEaAMU/hqdefault.jpg",
+    thumbnail: "https://img.youtube.com/vi/AF_MrFEaAMU/maxresdefault.jpg",
     duration: "1:50",
     services: [
       "Product Explainer",
@@ -578,7 +578,7 @@ export const projects: Project[] = [
       "A step-by-step instructional screencast tutorial guiding users through platform navigation, account funding, and trade execution.",
     videoUrl: "https://www.youtube.com/watch?v=0QOVOmNEFME",
     videoId: "0QOVOmNEFME",
-    thumbnail: "https://img.youtube.com/vi/0QOVOmNEFME/hqdefault.jpg",
+    thumbnail: "https://img.youtube.com/vi/0QOVOmNEFME/maxresdefault.jpg",
     duration: "4:15",
     services: [
       "Software Tutorial",
@@ -630,7 +630,7 @@ export const projects: Project[] = [
       "A product walkthrough illustrating how Painworth calculates injury claim settlements using case law analytics and automated intake forms.",
     videoUrl: "https://www.youtube.com/watch?v=gOwL0pCTMtU",
     videoId: "gOwL0pCTMtU",
-    thumbnail: "https://img.youtube.com/vi/gOwL0pCTMtU/hqdefault.jpg",
+    thumbnail: "https://img.youtube.com/vi/gOwL0pCTMtU/maxresdefault.jpg",
     duration: "2:50",
     services: [
       "SaaS Walkthrough",
@@ -682,7 +682,7 @@ export const projects: Project[] = [
       "A product walkthrough illustrating automated attendee engagement, catering coordination, and webinar attendance tracking.",
     videoUrl: "https://www.youtube.com/watch?v=Rp3mJA9otic",
     videoId: "Rp3mJA9otic",
-    thumbnail: "https://img.youtube.com/vi/Rp3mJA9otic/hqdefault.jpg",
+    thumbnail: "https://img.youtube.com/vi/Rp3mJA9otic/maxresdefault.jpg",
     duration: "2:30",
     services: [
       "SaaS Walkthrough",
@@ -734,7 +734,7 @@ export const projects: Project[] = [
       "Detailed demonstration of the client dashboard, showing personal fitness stats, active meal plans, and trainer messaging.",
     videoUrl: "https://www.youtube.com/watch?v=KQx4nA4VKuM",
     videoId: "KQx4nA4VKuM",
-    thumbnail: "https://img.youtube.com/vi/KQx4nA4VKuM/hqdefault.jpg",
+    thumbnail: "https://img.youtube.com/vi/KQx4nA4VKuM/maxresdefault.jpg",
     duration: "2:15",
     services: [
       "Web App Demo",
@@ -786,7 +786,7 @@ export const projects: Project[] = [
       "A quick start tutorial covering client registration, profile verification, and initial questionnaire completion.",
     videoUrl: "https://www.youtube.com/watch?v=fJmaVOtGzC8",
     videoId: "fJmaVOtGzC8",
-    thumbnail: "https://img.youtube.com/vi/fJmaVOtGzC8/hqdefault.jpg",
+    thumbnail: "https://img.youtube.com/vi/fJmaVOtGzC8/maxresdefault.jpg",
     duration: "1:45",
     services: [
       "Training Video",
@@ -838,7 +838,7 @@ export const projects: Project[] = [
       "Software training video and instructor walkthrough tutorial detailing client assignments, workout builder templates, and billing preferences.",
     videoUrl: "https://www.youtube.com/watch?v=TOpjEF06e2Y",
     videoId: "TOpjEF06e2Y",
-    thumbnail: "https://img.youtube.com/vi/TOpjEF06e2Y/hqdefault.jpg",
+    thumbnail: "https://img.youtube.com/vi/TOpjEF06e2Y/maxresdefault.jpg",
     duration: "3:40",
     services: [
       "Training Video",
@@ -890,7 +890,7 @@ export const projects: Project[] = [
       "A software demonstration showing search filters, company enrichment, and contact export tools for sales reps.",
     videoUrl: "https://www.youtube.com/watch?v=EEEN4coB83k",
     videoId: "EEEN4coB83k",
-    thumbnail: "https://img.youtube.com/vi/EEEN4coB83k/hqdefault.jpg",
+    thumbnail: "https://img.youtube.com/vi/EEEN4coB83k/maxresdefault.jpg",
     duration: "2:20",
     services: [
       "SaaS Walkthrough",
@@ -942,7 +942,7 @@ export const projects: Project[] = [
       "Interactive training video demonstrating graphing tools, equation solver inputs, and student worksheet grading.",
     videoUrl: "https://www.youtube.com/watch?v=XEpsdKosZbs",
     videoId: "XEpsdKosZbs",
-    thumbnail: "https://img.youtube.com/vi/XEpsdKosZbs/hqdefault.jpg",
+    thumbnail: "https://img.youtube.com/vi/XEpsdKosZbs/maxresdefault.jpg",
     duration: "2:40",
     services: [
       "Training Video",
@@ -994,7 +994,7 @@ export const projects: Project[] = [
       "A comprehensive screencast video production service showcase highlighting screen capture craft, zoom post-production, cursor tracking, and studio voiceovers.",
     videoUrl: "https://www.youtube.com/watch?v=fO7m1m7hpNA",
     videoId: "fO7m1m7hpNA",
-    thumbnail: "https://img.youtube.com/vi/fO7m1m7hpNA/hqdefault.jpg",
+    thumbnail: "https://img.youtube.com/vi/fO7m1m7hpNA/maxresdefault.jpg",
     duration: "1:30",
     services: [
       "Showreel",

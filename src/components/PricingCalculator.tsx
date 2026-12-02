@@ -30,7 +30,7 @@ const SERVICES: ServiceOption[] = [
     id: "screencast",
     name: "Simple Screencast",
     badge: "Fastest Turnaround",
-    baseRatePerMin: 120,
+    baseRatePerMin: 195,
     minDurationSec: 30,
     turnaroundDays: "24–48 Hours",
     bestFor: "Knowledge base guides, how-to tutorials, support docs",
@@ -45,7 +45,7 @@ const SERVICES: ServiceOption[] = [
     id: "saas-walkthrough",
     name: "Fancy SaaS Walkthrough",
     badge: "Most Popular",
-    baseRatePerMin: 220,
+    baseRatePerMin: 349,
     minDurationSec: 30,
     turnaroundDays: "48–72 Hours",
     bestFor: "Landing page hero demos, investor pitches, marketing walkthroughs",
@@ -76,7 +76,7 @@ const SERVICES: ServiceOption[] = [
     id: "custom-motion",
     name: "Custom UI Motion Graphics",
     badge: "Bespoke",
-    baseRatePerMin: 900,
+    baseRatePerMin: 1500,
     minDurationSec: 30,
     turnaroundDays: "4–7 Business Days",
     bestFor: "Major product reveals, brand launch films, tier-1 SaaS promo",
@@ -342,7 +342,7 @@ export const PricingCalculator: React.FC = () => {
                 href={`/contact?package=${activeService.id}&duration=${durationSec}&qty=${batchCount}&quote=${finalPrice}`}
                 className="w-full py-3.5 px-5 rounded-full bg-gradient-to-r from-brand-600 to-indigo-600 hover:from-brand-500 hover:to-indigo-500 text-white text-xs font-semibold shadow-glow hover:shadow-glow-lg flex items-center justify-center gap-2 transition-all duration-200"
               >
-                <span>Book This Video Estimate (${finalPrice})</span>
+                <span>Start my project at this estimate →</span>
                 <ArrowRight className="w-4 h-4" />
               </Link>
 

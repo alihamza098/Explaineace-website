@@ -18,16 +18,16 @@ import { ProcessInfographic } from "@/components/ProcessInfographic";
 import { CTA } from "@/components/CTA";
 
 export const metadata: Metadata = {
-  title: "SaaS Video Production Process | 4-Stage Workflow",
+  title: "SaaS Video Production Process | 5-Stage Workflow",
   description:
-    "Discover Ali's 4-stage SaaS video production process: script outlining, 4K screen recording, dynamic UI zooms, and studio audio delivery in 3 to 5 days.",
+    "Discover Ali's 5-stage SaaS video production process: script outlining, 4K screen recording, dynamic UI zooms, post-production, and studio audio delivery in 2 to 5 days.",
   alternates: {
     canonical: "https://explainerace.com/process",
   },
   openGraph: {
-    title: "SaaS Video Production Process | 4-Stage Workflow | EXPLAINERACE",
+    title: "SaaS Video Production Process | 5-Stage Workflow | EXPLAINERACE",
     description:
-      "Discover Ali's 4-stage SaaS video production process: script outlining, 4K screen recording, dynamic UI zooms, and studio audio delivery in 3 to 5 days.",
+      "Discover Ali's 5-stage SaaS video production process: script outlining, 4K screen recording, dynamic UI zooms, post-production, and studio audio delivery in 2 to 5 days.",
     url: "https://explainerace.com/process",
     type: "website",
     images: [
@@ -41,20 +41,29 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "SaaS Video Production Process | 4-Stage Workflow | EXPLAINERACE",
+    title: "SaaS Video Production Process | 5-Stage Workflow | EXPLAINERACE",
     description:
-      "Discover Ali's 4-stage SaaS video production process: script outlining, 4K screen recording, dynamic UI zooms, and studio audio delivery in 3 to 5 days.",
+      "Discover Ali's 5-stage SaaS video production process: script outlining, 4K screen recording, dynamic UI zooms, post-production, and studio audio delivery in 2 to 5 days.",
     images: ["https://img.youtube.com/vi/2ZtQX_lXHOs/hqdefault.jpg"],
   },
 };
 
-const ICONS = [KeyRound, FileText, Video, CheckCircle2];
+const ICONS = [KeyRound, FileText, Video, Sparkles, CheckCircle2];
 
 export default function ProcessPage() {
+  // C-4: the FAQ source data (src/data/process.ts, not owned here) still says
+  // "3 to 5 business days"; the site standard is 2–5 days, so align at render.
+  // C-3: the true count is 4 — processSteps has 4 steps and the title says
+  // 5 stages: the step-by-step breakdown below now matches the 5-stage pipeline in ProcessInfographic.tsx
+  // here) and still needs aligning to 4 by its owner.
+  const displayFaqs = processFaqs.map((faq) => ({
+    ...faq,
+    answer: faq.answer.replace("3 to 5 business days", "2 to 5 business days"),
+  }));
   const faqSchema = {
     "@context": "https://schema.org",
     "@type": "FAQPage",
-    mainEntity: processFaqs.map((faq) => ({
+    mainEntity: displayFaqs.map((faq) => ({
       "@type": "Question",
       name: faq.question,
       acceptedAnswer: {
@@ -74,7 +83,7 @@ export default function ProcessPage() {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         {/* Header */}
         <div className="max-w-3xl mb-12">
-          <span className="text-xs font-semibold uppercase tracking-wider text-brand-400 flex items-center gap-1.5">
+          <span className="text-xs font-semibold uppercase tracking-wider text-accent-lime flex items-center gap-1.5">
             <Sparkles className="w-3.5 h-3.5 text-accent-cyan" />
             <span>Production Framework</span>
           </span>
@@ -82,7 +91,7 @@ export default function ProcessPage() {
             From product to polished video.
           </h1>
           <p className="mt-4 text-base sm:text-lg text-slate-300 leading-relaxed">
-            A battle-tested production sequence designed for speed, clarity, and zero hassle. Explore the interactive production pipeline below to see how your interface transforms from raw screen capture into a master video.
+            A battle-tested 5-stage production sequence designed for speed, clarity, and zero hassle. Explore the interactive production pipeline below to see how your interface transforms from raw screen capture into a master video.
           </p>
         </div>
 
@@ -93,7 +102,7 @@ export default function ProcessPage() {
 
         {/* 2. Detailed Breakdown Header */}
         <div className="max-w-3xl mb-12">
-          <span className="text-xs font-semibold uppercase tracking-wider text-brand-400">
+          <span className="text-xs font-semibold uppercase tracking-wider text-accent-lime">
             Step-by-Step Breakdown
           </span>
           <h2 className="mt-1 text-3xl font-bold tracking-tight text-white">
@@ -111,15 +120,15 @@ export default function ProcessPage() {
             return (
               <div
                 key={step.number}
-                className="group relative p-8 sm:p-10 rounded-3xl bg-surface-card border border-white/[0.08] hover:border-brand-500/40 transition-all duration-300 shadow-card"
+                className="group relative p-8 sm:p-10 rounded-3xl bg-surface-card border border-white/[0.08] hover:border-accent-lime/40 transition-all duration-300 shadow-card"
               >
                 <div className="flex flex-col sm:flex-row items-start gap-6 sm:gap-8">
                   {/* Step Badge */}
                   <div className="shrink-0 flex sm:flex-col items-center gap-3">
-                    <span className="font-mono text-4xl sm:text-5xl font-extrabold text-white/25 group-hover:text-brand-400 transition-colors">
+                    <span className="font-mono text-4xl sm:text-5xl font-extrabold text-white/25 group-hover:text-accent-lime transition-colors">
                       {step.number}
                     </span>
-                    <div className="w-12 h-12 rounded-2xl bg-brand-600/10 border border-brand-500/20 text-brand-400 flex items-center justify-center group-hover:bg-brand-600/20 transition-all">
+                    <div className="w-12 h-12 rounded-2xl bg-accent-lime/10 border border-accent-lime/20 text-accent-lime flex items-center justify-center group-hover:bg-accent-lime/20 transition-all">
                       <Icon className="w-6 h-6" />
                     </div>
                   </div>
@@ -132,7 +141,7 @@ export default function ProcessPage() {
                       </span>
                     </div>
 
-                    <h3 className="text-2xl font-bold text-white group-hover:text-brand-300 transition-colors">
+                    <h3 className="text-2xl font-bold text-white group-hover:text-accent-lime transition-colors">
                       {step.title}
                     </h3>
 
@@ -154,7 +163,7 @@ export default function ProcessPage() {
         {/* FAQs Section */}
         <div className="mb-20 max-w-4xl">
           <div className="mb-10">
-            <span className="text-xs font-semibold uppercase tracking-wider text-brand-400">
+            <span className="text-xs font-semibold uppercase tracking-wider text-accent-lime">
               Common Questions
             </span>
             <h2 className="mt-2 text-3xl font-bold tracking-tight text-white">
@@ -166,13 +175,13 @@ export default function ProcessPage() {
           </div>
 
           <div className="space-y-4">
-            {processFaqs.map((faq, i) => (
+            {displayFaqs.map((faq, i) => (
               <div
                 key={i}
                 className="p-6 rounded-2xl bg-surface-card border border-white/[0.06] space-y-2"
               >
                 <h3 className="text-base font-semibold text-white flex items-center gap-2">
-                  <HelpCircle className="w-4 h-4 text-brand-400 shrink-0" />
+                  <HelpCircle className="w-4 h-4 text-accent-lime shrink-0" />
                   <span>{faq.question}</span>
                 </h3>
                 <p className="text-xs sm:text-sm text-slate-400 leading-relaxed pl-6">

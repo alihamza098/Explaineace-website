@@ -31,7 +31,7 @@ export const services: ServiceItem[] = [
     iconName: "MonitorPlay",
     category: "Software & SaaS",
     features: [
-      "SaaS Product Demos & Feature Highlights (single video $220 / 60s)",
+      "SaaS Product Demos & Feature Highlights (single video $349 / 60s)",
       "Dynamic Focal Zooms & Precision Camera Pan",
       "Smooth Cursor Tracking & Click Ripple Highlighting",
       "Sleek UI Framing, Depth & Spotlight Accents",
@@ -53,7 +53,7 @@ export const services: ServiceItem[] = [
     iconName: "Video",
     category: "Software & SaaS",
     features: [
-      "Pure Instructional Screencasts (single video $120 / 60s)",
+      "Pure Instructional Screencasts (single video $195 / 60s)",
       "Native 1080p or 4K Crisp Screen Recording",
       "Clear, Clean Pacing with Zero Visual Distractions",
       "Synchronized Studio Voiceover Narration",
@@ -75,7 +75,7 @@ export const services: ServiceItem[] = [
     iconName: "Sparkles",
     category: "Custom UI Motion",
     features: [
-      "Custom 2D/3D Vector UI Motion Graphics ($800–$1,200)",
+      "Custom 2D/3D Vector UI Motion Graphics ($1,200–$1,800)",
       "Abstract Software Architecture & Workflow Animations",
       "Full Storyboard, Scripting & Creative Direction",
       "Premium Voiceover Artist Selection (Accents & Tone)",

@@ -165,7 +165,7 @@ export const blogPosts: BlogPost[] = [
             "List your top 3 'Aha!' moments: Don't try to cover every settings page. Highlight the single problem your software solves better than anyone else.",
             "Work directly with a specialist: Avoid middlemen agencies. Working directly with a video specialist who understands software UX ensures instant turnaround and zero miscommunication.",
             "Ready to see real examples and rates? Explore our dedicated [SaaS Walkthrough Video Service](/services/saas-walkthrough-video), check our transparent [SaaS Video Production Pricing](/pricing), or inspect the [Prim Automation Case Study](/work/prim-automation) to see exact production specs.",
-            "New to the format? Start with our [What Is an Explainer Video? guide](/blog/what-is-an-explainer-video) — definition, six types, length and 2026 costs — or go straight to our [Explainer Video Production Service](/services/explainer-video-production), from $220 for a single 60-second video (campaign packages from $249).",
+            "New to the format? Start with our [What Is an Explainer Video? guide](/blog/what-is-an-explainer-video) — definition, six types, length and 2026 costs — or go straight to our [Explainer Video Production Service](/services/explainer-video-production), from $349 for a single 60-second video (campaign packages from $449).",
           ],
         },
       ],
@@ -300,7 +300,7 @@ export const blogPosts: BlogPost[] = [
       faqs: [
         {
           q: "What is the ideal length for a SaaS product walkthrough video?",
-          a: "For top-of-funnel marketing pages, aim for 60 to 90 seconds. For in-app onboarding or customer support libraries, 2 to 3 minutes allows you to cover multi-step procedures without feeling rushed.",
+          a: "For top-of-funnel marketing pages, aim for 60 to 90 seconds. For in-app onboarding or customer support libraries, 2 to 3 minutes allows you to cover multi-step procedures without feeling rushed. Our [SaaS Onboarding Videos: 9 Best Practices](/blog/saas-onboarding-video-best-practices) guide covers length, placement, and keeping onboarding videos current after releases.",
         },
         {
           q: "Should I use 2D animation or real screen recording?",
@@ -407,7 +407,7 @@ export const blogPosts: BlogPost[] = [
           id: "3-second-hook-framework",
           heading: "The 3-Second Hook Framework: How to Make AI Ads Convert",
           body: [
-            "The first 3 seconds of a social video ad determine over 80% of its success on Meta (Reels/IG/FB), TikTok, and YouTube Shorts. When structuring AI UGC ads, we engineer three distinct opening hook variations for every campaign:",
+            "The first 3 seconds of a social video ad determine over 80% of its success on Meta (Reels/IG/FB), TikTok, and YouTube Shorts. When structuring AI UGC ads, we engineer three distinct opening hook variations for every campaign. Our guide to [AI UGC ad hooks for the first 3 seconds](/blog/ai-ugc-ad-hooks-first-3-seconds) breaks down the hook types that work and how to test them before scaling spend.",
           ],
           listItems: [
             "1. The Negative Pattern Interrupt: 'Stop wasting 4 hours a week doing [Painful Manual Task] in messy spreadsheets.' This immediately hooks viewers who suffer from the exact friction point your software solves.",
@@ -449,11 +449,11 @@ export const blogPosts: BlogPost[] = [
   {
     slug: "screencast-tutorial-vs-saas-walkthrough-guide",
     title: "Screencast Tutorials vs. SaaS Walkthroughs vs. Motion Explainers: Which Video Does Your Product Need?",
-    headline: "A practical decision framework for software teams choosing between $120 screencasts, $220 walkthroughs, and $1,000 motion explainers.",
+    headline: "A practical decision framework for software teams choosing between $195 screencasts, $349 walkthroughs, and $1,200 motion explainers.",
     excerpt:
       "Should you build a simple screencast, a fancy SaaS walkthrough with 3D zooms, or a full custom UI motion explainer? Compare pricing, production timelines, conversion goals, and viewer retention across all three formats.",
     metaDescription:
-      "Choosing between a simple screencast ($120/60s), a fancy SaaS walkthrough ($220/60s), and a custom UI motion explainer ($800–$1,200)? Compare cost, timeline, and conversion goals with our 2026 decision guide.",
+      "Screencast ($195/60s) vs walkthrough ($349/60s) vs custom UI motion explainer ($1,200–$1,800)? Compare cost, timeline, and conversion goals.",
     publishedAt: "2026-09-29",
     updatedAt: "2026-09-29",
     readingTime: "7 min read",
@@ -476,25 +476,25 @@ export const blogPosts: BlogPost[] = [
       intro: [
         "One of the most expensive mistakes SaaS founders and product marketers make is ordering the wrong type of video for the job.",
         "We regularly see seed-stage startups burn $10,000 on a cartoon motion graphics video that looks cute but never shows the real product—leaving homepage visitors wondering what the software actually does. On the flip side, we see enterprise SaaS platforms post dry, 15-minute raw Zoom recordings on their landing pages that put potential buyers to sleep within 20 seconds.",
-        "Every video format has a specific psychological purpose, placement, and cost profile. Most launches start with a campaign package from $249, which bundles the walkthrough with social edits for every screen. In this guide, we break down the three primary single-video formats—Simple Screencast Tutorials ($120/60s), Fancy SaaS Walkthroughs ($220/60s), and Custom UI Motion Explainers ($800–$1,200)—so you can allocate your budget for maximum ROI.",
+        "Every video format has a specific psychological purpose, placement, and cost profile. Most launches start with a campaign package from $449, which bundles the walkthrough with social edits for every screen. In this guide, we break down the three primary single-video formats—Simple Screencast Tutorials ($195/60s), Fancy SaaS Walkthroughs ($349/60s), and Custom UI Motion Explainers ($1,200–$1,800)—so you can allocate your budget for maximum ROI.",
       ],
       summaryBox: {
         headline: "The Quick Decision Framework",
         points: [
-          "Format 1: Simple Screencast ($120 / 60s) -> Best for Help Centers, Knowledge Bases, SOPs, and Feature Updates where fast execution and pure clarity are king.",
-          "Format 2: Fancy SaaS Walkthrough ($220 / 60s) -> The sweet spot for Homepage Heroes, Activation Flows, and Inbound Demos with 3D zooms, cursor smoothing, and spotlight framing.",
-          "Format 3: Custom UI Motion Explainer ($800 – $1,200) -> Best for Major Launches, Venture Pitch Decks, and Product Hunt #1 campaigns requiring bespoke vector animation and high-end visual storytelling.",
+          "Format 1: Simple Screencast ($195 / 60s) -> Best for Help Centers, Knowledge Bases, SOPs, and Feature Updates where fast execution and pure clarity are king.",
+          "Format 2: Fancy SaaS Walkthrough ($349 / 60s) -> The sweet spot for Homepage Heroes, Activation Flows, and Inbound Demos with 3D zooms, cursor smoothing, and spotlight framing.",
+          "Format 3: Custom UI Motion Explainer ($1,200 – $1,800) -> Best for Major Launches, Venture Pitch Decks, and Product Hunt #1 campaigns requiring bespoke vector animation and high-end visual storytelling.",
         ],
       },
       sections: [
         {
           id: "format-1-simple-screencast",
-          heading: "Format 1: Simple Screencast Tutorials ($120 / 60s)",
+          heading: "Format 1: Simple Screencast Tutorials ($195 / 60s)",
           body: [
             "What it is: A clean, distraction-free screen recording tutorial with native 1080p or 4K capture, synchronized studio voiceover, and essential focal zooms on key inputs. It intentionally omits fancy motion graphics, 3D camera sweeps, and elaborate sound effects.",
             "Primary Goal: Education, support ticket reduction, and immediate user comprehension.",
             "Why it works: When an existing customer searches your knowledge base for 'How to connect Stripe webhooks' or 'How to configure custom permissions,' they do not want to watch a 30-second cinematic intro with dramatic music. They want clear, rapid, step-by-step guidance.",
-            "At $120 per 60 seconds, this format is highly cost-effective for building out 10-to-20 video academy libraries without breaking your budget.",
+            "At $195 per 60 seconds, this format is highly cost-effective for building out 10-to-20 video academy libraries without breaking your budget.",
           ],
           callout: {
             type: "tip",
@@ -504,17 +504,17 @@ export const blogPosts: BlogPost[] = [
         },
         {
           id: "format-2-fancy-saas-walkthrough",
-          heading: "Format 2: Fancy SaaS Walkthroughs ($220 / 60s)",
+          heading: "Format 2: Fancy SaaS Walkthroughs ($349 / 60s)",
           body: [
             "What it is: The premier commercial format for software companies. A fancy SaaS walkthrough takes real screen recordings of your product and transforms them into an engaging visual story using dynamic 3D focal zooms, bezier-curved cursor smoothing, click ripple accents, sleek UI framing, and custom sound design.",
             "Primary Goal: Conversion, trial signup activation, and reducing bounce rates on marketing pages.",
             "Why it works: Modern software interfaces are dense. If you show a full 1440p dashboard on a small laptop screen or smartphone, small buttons and navigation menus become unreadable. A fancy walkthrough dynamically zooms in 150%–200% onto the specific action being discussed, keeping the viewer's eyes glued to the value moment.",
-            "At $220 per 60 seconds, this is the highest-ROI investment for SaaS landing pages, onboarding welcome tours, and investor decks.",
+            "At $349 per 60 seconds, this is the highest-ROI investment for SaaS landing pages, onboarding welcome tours, and investor decks.",
           ],
         },
         {
           id: "format-3-custom-ui-motion",
-          heading: "Format 3: Custom UI Motion Graphics Explainers ($800 – $1,200)",
+          heading: "Format 3: Custom UI Motion Graphics Explainers ($1,200 – $1,800)",
           body: [
             "What it is: A high-production bespoke video that reconstructs your software interface in vector 2D/3D motion graphics. It allows you to visualize abstract architecture, interconnected cloud systems, data pipelines, and future product states that cannot be captured in a simple screen recording.",
             "Primary Goal: Brand authority, enterprise repositioning, venture capital fundraising, and viral launch announcements (Product Hunt, Twitter/X, TechCrunch).",
@@ -528,9 +528,9 @@ export const blogPosts: BlogPost[] = [
             "Here is the side-by-side comparison to help you choose the ideal format for your current product milestone:",
           ],
           table: {
-            headers: ["Feature / Metric", "Simple Screencast ($120/60s)", "Fancy SaaS Walkthrough ($220/60s)", "Custom UI Motion ($800–$1,200)"],
+            headers: ["Feature / Metric", "Simple Screencast ($195/60s)", "Fancy SaaS Walkthrough ($349/60s)", "Custom UI Motion ($1,200–$1,800)"],
             rows: [
-              ["Price Range", "$120 / 60 seconds", "$220 / 60 seconds", "$800 – $1,200 (Project Scope)"],
+              ["Price Range", "$195 / 60 seconds", "$349 / 60 seconds", "$1,200 – $1,800 (Project Scope)"],
               ["Turnaround Time", "24 – 48 Hours", "48 – 72 Hours", "5 – 8 Days"],
               ["Animation Style", "Clean native capture, no fancy motion", "Dynamic 3D zooms, cursor smoothing, UI framing", "Custom 2D/3D vector UI recreation & motion"],
               ["Best Placement", "Help docs, onboarding SOPs, support center", "Homepage hero, pricing page, feature tours", "Product Hunt launch, VC pitch deck, keynotes"],
@@ -545,8 +545,8 @@ export const blogPosts: BlogPost[] = [
           body: [
             "High-growth software companies rarely rely on a single video. Instead, they structure a tiered video asset funnel:",
             "1. Top of Funnel (Awareness & Ads): AI UGC & Short Product Ads ($200–$300) running on TikTok, Meta Reels, and Shorts to drive cold traffic.",
-            "2. Middle of Funnel (Evaluation & Signup): A 90-second Fancy SaaS Walkthrough ($220/60s) sitting proudly on the homepage hero section to convert visitors into trial users.",
-            "3. Bottom of Funnel (Retention & Support): A series of Simple Screencast Tutorials ($120/60s) embedded directly inside the app's onboarding checklist and knowledge base to eliminate churn.",
+            "2. Middle of Funnel (Evaluation & Signup): A 90-second Fancy SaaS Walkthrough ($349/60s) sitting proudly on the homepage hero section to convert visitors into trial users.",
+            "3. Bottom of Funnel (Retention & Support): A series of Simple Screencast Tutorials ($195/60s) embedded directly inside the app's onboarding checklist and knowledge base to eliminate churn. Our [SaaS Onboarding Videos: 9 Best Practices](/blog/saas-onboarding-video-best-practices) guide shows how to plan that set.",
             "At EXPLAINERACE, we produce all three tiers under one roof, ensuring consistent visual branding, audio standards, and messaging across your entire growth funnel.",
             "Compare the formats in detail: see our [Screencast Video Production Service](/services/screencast-tutorials), our [SaaS Walkthrough Video Service](/services/saas-walkthrough-video), and our [Complete Rates & Packages](/pricing). You can also watch our [Bybit Platform Tutorial](/work/bybit-guide) and [Green Medicine SaaS Tour](/work/green-medicine).",
           ],
@@ -555,10 +555,10 @@ export const blogPosts: BlogPost[] = [
       faqs: [
         {
           q: "Can I start with a simple screencast and upgrade it later?",
-          a: "Yes! Many startups begin with a focused $120 screencast to document their initial MVP, then upgrade to a fancy $220/60s walkthrough with custom zooms and branding as their product UI matures — or start with a campaign package from $249 that bundles the walkthrough with social edits.",
+          a: "Yes! Many startups begin with a focused $195 screencast to document their initial MVP, then upgrade to a fancy $349/60s walkthrough with custom zooms and branding as their product UI matures — or start with a campaign package from $449 that bundles the walkthrough with social edits.",
         },
         {
-          q: "What do I need to supply for a $120 simple screencast vs $220 fancy walkthrough?",
+          q: "What do I need to supply for a $195 simple screencast vs $349 fancy walkthrough?",
           a: "For both formats, you only need to provide access to a demo/test environment of your software and a bulleted list of features or workflows you want shown. If you don't have a finished script, we can outline or polish one for you.",
         },
         {
@@ -577,9 +577,9 @@ export const blogPosts: BlogPost[] = [
     title: "The 2026 SaaS Motion Graphics Guide: Why High-Growth Software Uses UI Animation",
     headline: "How custom 2D/3D UI motion graphics, kinetic feature reveals, and dynamic device framing drive 40%+ higher conversion on SaaS landing pages.",
     excerpt:
-      "Planning a SaaS launch or homepage redesign? Discover why leading software platforms are replacing plain screen recordings with vector UI motion graphics, how to structure a 60-second explainer, and what agency-grade motion design costs in 2026 ($800–$1,200).",
+      "Planning a SaaS launch or homepage redesign? Discover why leading software platforms are replacing plain screen recordings with vector UI motion graphics, how to structure a 60-second explainer, and what agency-grade motion design costs in 2026 ($1,200–$1,800).",
     metaDescription:
-      "Learn how SaaS companies use custom 2D/3D UI motion graphics explainers to boost landing page conversions. Compare costs ($800–$1,200), production steps, and real examples.",
+      "Learn how SaaS companies use custom 2D/3D UI motion graphics explainers to boost landing page conversions. Compare costs ($1,200–$1,800), production steps, and real examples.",
     publishedAt: "2026-10-06",
     updatedAt: "2026-10-06",
     readingTime: "8 min read",
@@ -609,7 +609,7 @@ export const blogPosts: BlogPost[] = [
         points: [
           "Conversion Uplift: Software landing pages featuring fluid UI motion explainers report up to 41% higher trial and demo booking conversion rates.",
           "Zero Interface Clutter: Eliminate ugly scrollbars, browser address bars, and mock data errors by animating idealized vector components.",
-          "Transparent Production Rates: Agency-grade 2D/3D UI motion explainers cost $800 to $1,200 at EXPLAINERACE with 5 to 8-day turnaround, compared to $12,000–$25,000 at legacy animation agencies.",
+          "Transparent Production Rates: Agency-grade 2D/3D UI motion explainers cost $1,200 to $1,800 at EXPLAINERACE with 5 to 8-day turnaround, compared to $12,000–$25,000 at legacy animation agencies.",
           "Multi-Channel ROI: Easily repurpose a 60-second master into 9:16 mobile ads for TikTok/Meta, looping hero video backgrounds, and Product Hunt feature snippets.",
         ],
       },
@@ -665,7 +665,7 @@ export const blogPosts: BlogPost[] = [
               ],
               [
                 "EXPLAINERACE UI Motion",
-                "$800 – $1,200",
+                "$1,200 – $1,800",
                 "5 to 8 Days",
                 "Direct founder collaboration, bespoke vector animation, full IP rights",
               ],
@@ -692,7 +692,7 @@ export const blogPosts: BlogPost[] = [
             "2. Visual Styleframes & Storyboard: We construct key vector scenes to establish the exact color palette, typography, and 3D device framing.",
             "3. Animation & Choreography: We animate all components, camera moves, and kinetic typography in 4K 60FPS.",
             "4. Audio Design & Final Master: Studio voiceover narration is paired with bespoke sound effects and mixed to broadcast standards.",
-            "Transparent pricing ranges from $800 to $1,200 per project. Reach out via WhatsApp (+92 313 9110721) or email ali@explainerace.com to discuss your upcoming launch.",
+            "Transparent pricing ranges from $1,200 to $1,800 per project. Reach out via WhatsApp (+92 313 9110721) or email ali@explainerace.com to discuss your upcoming launch.",
             "Explore our full [SaaS Walkthrough Video Service](/services/saas-walkthrough-video), view all tiers on our [Pricing Page](/pricing), or inspect the [Framer SaaS Case Study](/work/framer-saas-explainer) and [Spec SaaS Explainer](/work/spec-saas-explainer).",
           ],
         },
@@ -700,7 +700,7 @@ export const blogPosts: BlogPost[] = [
       faqs: [
         {
           q: "How much does a custom SaaS motion graphics explainer cost?",
-          a: "At EXPLAINERACE, custom UI motion explainers range between $800 and $1,200 depending on total duration (typically 45 to 90 seconds), UI complexity, and sound design requirements. All projects include full commercial rights and milestone revision stages.",
+          a: "At EXPLAINERACE, custom UI motion explainers range between $1,200 and $1,800 depending on total duration (typically 45 to 90 seconds), UI complexity, and sound design requirements. All projects include full commercial rights and milestone revision stages.",
         },
         {
           q: "Do I need to supply Figma design files for my software?",
@@ -755,7 +755,7 @@ export const blogPosts: BlogPost[] = [
           heading: "What Is a Product Demo Video?",
           body: [
             "A product demo video shows your actual software in use. The viewer watches real screens, real clicks, and real results, often with zooms, cursor guidance, and voiceover that explain each step. It answers the question: how does this work?",
-            "Demos suit homepage walkthroughs, sales follow-ups, feature launches, and onboarding. See our [SaaS Walkthrough Video Service](/services/saas-walkthrough-video) and [App Demo Video Service](/services/app-demo-video).",
+            "Demos suit homepage walkthroughs, sales follow-ups, feature launches, and onboarding. See our [SaaS Walkthrough Video Service](/services/saas-walkthrough-video) and [App Demo Video Service](/services/app-demo-video). For mobile apps, our [App Store Preview Video Guide](/blog/app-store-preview-video-guide) covers what to put in the 30-second store preview.",
           ],
         },
         {
@@ -784,7 +784,7 @@ export const blogPosts: BlogPost[] = [
               ["Main question answered", "How does it work?", "Why does it matter?"],
               ["Visual style", "Real interface, zooms, cursor guidance", "Animation, motion graphics, storytelling"],
               ["Best funnel stage", "Evaluation, onboarding, sales follow-up", "Awareness, launch, pitch"],
-              ["Typical cost at EXPLAINERACE", "Campaigns from $249; single videos $120-$220 per 60 seconds", "Custom UI motion from $800-$1,200"],
+              ["Typical cost at EXPLAINERACE", "Campaigns from $449; single videos $195-$349 per 60 seconds", "Custom UI motion from $1,200-$1,800"],
               ["Ideal for", "Concrete software and workflows", "Abstract ideas and brand stories"],
             ],
           },
@@ -823,7 +823,7 @@ export const blogPosts: BlogPost[] = [
         },
         {
           q: "How much does each format cost?",
-          a: "At EXPLAINERACE, campaign packages start at $249. Single videos: screencast tutorials from $120 per 60 seconds, SaaS walkthroughs from $220 per 60 seconds, and custom UI motion explainers from $800 to $1,200. See the pricing page for details.",
+          a: "At EXPLAINERACE, campaign packages start at $449. Single videos: screencast tutorials from $195 per 60 seconds, SaaS walkthroughs from $349 per 60 seconds, and custom UI motion explainers from $1,200 to $1,800. See the pricing page for details.",
         },
         {
           q: "Can I get both from one provider?",
@@ -1003,7 +1003,7 @@ export const blogPosts: BlogPost[] = [
       intro: [
         "Most SaaS homepages lose visitors in the first ten seconds. The product is powerful, the feature list is long, and the visitor still cannot answer one simple question: what does this do for me? A SaaS animated explainer video exists to answer that question in about a minute.",
         "Unlike a screencast, which records the real interface, an animated explainer rebuilds your product's story with custom graphics, characters, and motion. It can show workflows that do not exist yet, simplify a dense dashboard into three clean scenes, and give your brand a voice that screenshots never will.",
-        "This guide walks through what a SaaS animated explainer video is, how one is produced step by step, what it should cost and how long it takes, and where to place it so it actually moves signups, demos, and upgrades.",
+        "This guide walks through what a SaaS animated explainer video is, how one is produced step by step, what it should cost and how long it takes, and where to place it so it actually moves signups, demos, and upgrades. If you need the basics first, our [What Is an Explainer Video? guide](/blog/what-is-an-explainer-video) covers the definition, the six types, and ideal length.",
       ],
       summaryBox: {
         headline: "Quick Summary: SaaS Animated Explainer Videos",
@@ -1195,7 +1195,7 @@ export const blogPosts: BlogPost[] = [
           id: "comparison",
           heading: "Side-by-Side: Matching Style to Goal",
           body: [
-            "Start from the job the video must do, not from the style you personally like. Emotional persuasion points to characters. Feature clarity points to motion graphics or a hybrid. Teaching points to whiteboard. Premium launch impressions point to 3D. System explanation points to isometric. Brand personality on a budget points to collage. Once the style is picked, our [Explainer Video Production Service](/services/explainer-video-production) produces a 60-second explainer from $220 as a single video (campaign packages from $249) in 48 to 72 hours.",
+            "Start from the job the video must do, not from the style you personally like. Emotional persuasion points to characters. Feature clarity points to motion graphics or a hybrid. Teaching points to whiteboard. Premium launch impressions point to 3D. System explanation points to isometric. Brand personality on a budget points to collage. Once the style is picked, our [Explainer Video Production Service](/services/explainer-video-production) produces a 60-second explainer from $349 as a single video (campaign packages from $449) in 48 to 72 hours.",
           ],
           table: {
             headers: ["Style", "Best for", "Budget level"],
@@ -1858,7 +1858,7 @@ export const blogPosts: BlogPost[] = [
           "Definition: a 60 to 90 second video that explains one product or idea in plain language and ends with one next step",
           "Six types: 2D animation, motion graphics, whiteboard, live-action, screencast, and hybrid. Pick by what you are explaining, not by what looks fashionable",
           "Length: 60 seconds is about 140 to 150 spoken words; 90 seconds is about 225",
-          "Cost: studios that publish prices charge around $2,000 for 60 seconds; our campaign packages start at $249, and a single 60-second explainer is $220",
+          "Cost: studios that publish prices charge around $2,000 for 60 seconds; our campaign packages start at $449, and a single 60-second explainer is $349",
           "One video, one message: explainers sell the outcome, demos show the interface. Do not mix the two jobs",
         ],
       },
@@ -1941,7 +1941,7 @@ export const blogPosts: BlogPost[] = [
           id: "how-they-are-made",
           heading: "How an Explainer Video Gets Made",
           body: [
-            "Every explainer follows the same chain, whether it costs $220 for a single video or $20,000. The difference between providers is how much care each step gets, not which steps exist.",
+            "Every explainer follows the same chain, whether it costs $349 for a single video or $20,000. The difference between providers is how much care each step gets, not which steps exist.",
             "The script carries most of the result. A weak script with beautiful animation is still a weak video, which is why the script stage deserves more of your attention than any other step. If you would rather hand the whole chain over, our [Explainer Video Production Service](/services/explainer-video-production) runs from script to finished video in 48 to 72 hours.",
           ],
           listItems: [
@@ -1957,7 +1957,7 @@ export const blogPosts: BlogPost[] = [
           heading: "What Does an Explainer Video Cost in 2026?",
           body: [
             "Prices vary widely because providers vary widely. Studios that publish fixed prices give the clearest picture: ExplainerCue, a studio that lists its rates openly, charges $1,000 for 30 seconds, $2,000 for 60 seconds, and $3,000 for 90 seconds. Wyzowl reports an industry average near $10,983, with a median near $5,400. Full-service agencies typically quote $5,000 to $25,000 for a 60 to 90 second animated explainer, and take four to eight weeks.",
-            "Our campaign packages start at $249. A single 60-second explainer is $220 fixed, delivered in 48 to 72 hours, with studio voiceover, captions, two revision rounds, and full commercial rights. The difference is overhead: no account managers, no creative directors, no six-week pipeline. One specialist, direct, from script to finished video. This is our walkthrough-style explainer — screen capture with dynamic zooms and studio voiceover. Bespoke custom UI-motion explainers with vector UI reconstruction are a separate tier at $800–$1,200; see the [Pricing Page](/pricing) for all four tiers.",
+            "Our campaign packages start at $449. A single 60-second explainer is $349 fixed, delivered in 48 to 72 hours, with studio voiceover, captions, two revision rounds, and full commercial rights. The difference is overhead: no account managers, no creative directors, no six-week pipeline. One specialist, direct, from script to finished video. This is our walkthrough-style explainer — screen capture with dynamic zooms and studio voiceover. Bespoke custom UI-motion explainers with vector UI reconstruction are a separate tier at $1,200–$1,800; see the [Pricing Page](/pricing) for all four tiers.",
             "What moves the price up anywhere is length, custom illustration, 3D work, and revision rounds. What moves it down is a clear script, a single decision-maker, and realistic expectations about revisions. Our full breakdown of [SaaS explainer video costs](/blog/saas-explainer-video-cost-2026) compares agency, marketplace, and specialist rates in detail, and every format we offer is listed on the [Pricing Page](/pricing).",
           ],
         },
@@ -1997,7 +1997,7 @@ export const blogPosts: BlogPost[] = [
           heading: "Getting an Explainer Video Made",
           body: [
             "Before you commission one, have three things ready: access to the product (a staging account or a recorded walkthrough you can share), one sentence describing who the video is for, and the single action it should produce. The script, storyboard, and production can all be handled for you; those three inputs cannot be guessed.",
-            "Our [Explainer Video Production Service](/services/explainer-video-production) produces 60-second explainers from $220 as a single video (campaign packages from $249), delivered in 48 to 72 hours with studio voiceover, captions, two revision rounds, and full commercial rights. Rates for every format are on the [Pricing Page](/pricing).",
+            "Our [Explainer Video Production Service](/services/explainer-video-production) produces 60-second explainers from $349 as a single video (campaign packages from $449), delivered in 48 to 72 hours with studio voiceover, captions, two revision rounds, and full commercial rights. Rates for every format are on the [Pricing Page](/pricing).",
           ],
         },
       ],
@@ -2008,7 +2008,7 @@ export const blogPosts: BlogPost[] = [
         },
         {
           q: "How much does an explainer video cost?",
-          a: "It depends on the provider. Studios that publish fixed prices, such as ExplainerCue at $2,000 for 60 seconds, sit in the middle of the market; full-service agencies typically quote $5,000 to $25,000. Our campaign packages start at $249; a single 60-second explainer is $220, delivered in 48 to 72 hours with studio voiceover, captions, two revision rounds, and full commercial rights.",
+          a: "It depends on the provider. Studios that publish fixed prices, such as ExplainerCue at $2,000 for 60 seconds, sit in the middle of the market; full-service agencies typically quote $5,000 to $25,000. Our campaign packages start at $449; a single 60-second explainer is $349, delivered in 48 to 72 hours with studio voiceover, captions, two revision rounds, and full commercial rights.",
         },
         {
           q: "What is the difference between an explainer video and a product demo?",
@@ -2017,6 +2017,291 @@ export const blogPosts: BlogPost[] = [
         {
           q: "What do I need before commissioning an explainer video?",
           a: "Three things: access to the product (a staging or demo account), one sentence saying who the video is for, and the single action it should produce. You do not need a finished script. We draft narration from your website, feature documentation, or a sandbox account.",
+        },
+      ],
+    },
+  },
+  {
+    slug: "60-second-product-demo-script-template",
+    title: "The 60-Second Product Demo Script Template (Shot-by-Shot, With Timings)",
+    headline:
+      "A 60-second demo is about 140 words in seven scenes. This template gives you the timing, the words per scene, and a copy-paste skeleton — plus a worked example and the mistakes that sink most demos before recording starts.",
+    excerpt:
+      "A demo video is made or lost at the script stage, and 60 seconds gives you roughly 140 words. This template breaks the minute into seven timed scenes — hook, problem, solution, two walkthrough beats, proof, call to action — with a fill-in skeleton and a worked example you can adapt today.",
+    metaDescription:
+      "A 60-second product demo script template with shot-by-shot timings: hook, problem, solution, walkthrough beats, proof, and CTA — plus word budgets, a fill-in skeleton, and a worked example.",
+    publishedAt: "2026-12-01",
+    updatedAt: "2026-12-01",
+    readingTime: "8 min read",
+    category: "Production Guides",
+    featuredImage: "https://img.youtube.com/vi/4XKq7qGnJus/maxresdefault.jpg",
+    author: {
+      name: "Ali",
+      role: "Software Video Specialist & Founder of EXPLAINERACE",
+      avatar: "https://img.youtube.com/vi/2ZtQX_lXHOs/hqdefault.jpg",
+    },
+    tags: [
+      "Product Demo Script",
+      "Demo Video Template",
+      "SaaS Walkthrough",
+      "Product Demo",
+      "Video Script",
+    ],
+    content: {
+      intro: [
+        "A demo video is made or lost at the script stage. A 60-second demo gives you about 140 spoken words, and the order of those words matters more than their polish — the same 140 words in the wrong order produce a tour, while in the right order they produce a reason to buy.",
+        "The structure below is the one used for short SaaS demos: seven scenes, each with a time slot, a word budget, and a single job. It is a template, not a formula — the specifics of your product fill the brackets, but the order stays the same.",
+        "Copy the template, fill it in for your product, read it aloud against a timer, and you will have a recordable script before the end of the hour.",
+      ],
+      summaryBox: {
+        headline: "Quick Summary: The 60-Second Demo Script",
+        points: [
+          "Budget: about 130–150 words for 60 seconds at a natural pace — write to the budget, then cut",
+          "Seven scenes: hook (0–5s), problem (5–15s), solution (15–25s), walkthrough beats (25–50s), proof (50–55s), call to action (55–60s)",
+          "One premise, one action: the whole video argues one sentence and asks for one thing",
+          "Outcome before steps: show the result first, then the one or two actions that produced it",
+          "Every line maps to a visible screen — if a sentence has nothing to show, it does not belong in the video",
+        ],
+      },
+      sections: [
+        {
+          id: "word-budget",
+          heading: "First, the Word Budget: 60 Seconds Is About 140 Words",
+          body: [
+            "Spoken English runs at roughly 130–150 words per minute, so duration dictates word count — never the reverse. A script that runs 200 words will not fit in 60 seconds; it will either run long or sound rushed, and both lose the viewer. Decide the length first, then write to its budget.",
+            "Use this table when scoping any demo, not just the 60-second one. The scene count grows with length, but the per-scene job stays the same.",
+          ],
+          table: {
+            headers: ["Video length", "Words (at ~140 wpm)", "Scenes", "Best for"],
+            rows: [
+              ["15 seconds", "~35", "2–3", "Social clips, feature teasers"],
+              ["30 seconds", "~70", "4–5", "Landing page hero, paid ads"],
+              ["60 seconds", "~140", "7", "Homepage demo, launch, email"],
+              ["90 seconds", "~210", "7–8", "Full landing hero, sales follow-up"],
+              ["2 minutes", "~280", "8–10", "YouTube walkthrough, feature deep-dive"],
+            ],
+          },
+        },
+        {
+          id: "seven-scenes",
+          heading: "The Template: Seven Scenes, Shot by Shot",
+          body: [
+            "Each scene below has one job. If a sentence does not do its scene's job, it belongs in a different scene — or a different video.",
+          ],
+          table: {
+            headers: ["Scene", "Time", "On screen", "Voiceover"],
+            rows: [
+              ["1. Hook", "0:00–0:05", "The finished result, or the pain happening", "\"[Outcome] in [time or effort] — without [old painful step].\""],
+              ["2. Problem", "0:05–0:15", "The messy status quo: spreadsheets, tabs, manual steps", "\"Today, [job] means [step 1], then [step 2] — and it still [painful outcome].\""],
+              ["3. Solution", "0:15–0:25", "Clean product dashboard, calm and empty", "\"[Product] is a [category] that [core outcome] — in [timeframe].\""],
+              ["4. Walkthrough beat 1", "0:25–0:40", "The first key action, end to end", "\"Connect [input], and [product] builds [artifact] automatically.\""],
+              ["5. Walkthrough beat 2", "0:40–0:50", "The differentiating behaviour, live", "\"When [trigger], [product] [smart behaviour] — so you [benefit].\""],
+              ["6. Proof", "0:50–0:55", "The proof itself: a number, a result, a quote", "\"Teams like [customer type] use it to [result].\""],
+              ["7. Call to action", "0:55–1:00", "Logo and URL on a clean background", "\"Start free at [domain] — [one low-friction detail].\""],
+            ],
+          },
+        },
+        {
+          id: "fill-in-skeleton",
+          heading: "The Fill-In Skeleton (Copy This)",
+          body: [
+            "Copy this skeleton into a document and replace every bracket. It is deliberately plain — the polish comes from the specifics of your product, not from clever wording.",
+            "HOOK: '[Outcome] in [time or effort] — without [old painful step].' PROBLEM: 'Today, [job] means [step 1], then [step 2], and it still [painful outcome].' SOLUTION: '[Product] is a [category] that [core outcome] in [timeframe].' WALKTHROUGH: 'Connect [input], and [product] builds [artifact] automatically. When [trigger], [product] [smart behaviour] — so you [benefit].' PROOF: 'Teams like [customer type] use it to [result].' CTA: 'Start free at [domain] — [one low-friction detail, e.g. no card required].'",
+            "Written out, that skeleton lands at about 130–150 words. If your draft runs long, the problem scene is usually where the fat is; if it runs short, add a walkthrough beat rather than more setup.",
+          ],
+        },
+        {
+          id: "worked-example",
+          heading: "Worked Example: A 60-Second Script, Filled In",
+          body: [
+            "Here is the skeleton filled in for a fictional product, Flowdesk, an invoice-approval tool for finance teams. Read it aloud — it runs just under a minute, and every line has a screen to match.",
+            "'Your invoices are approved before lunch — without chasing anyone on Slack. Today, approval means exporting a spreadsheet, emailing it around, and waiting two days for a reply that still needs a follow-up. Flowdesk is an approval workspace that routes every invoice to the right person the moment it arrives. Connect your inbox, and Flowdesk builds the approval queue automatically. When an invoice stalls, it nudges the approver — so nothing waits on a forgotten email. Finance teams like yours use it to close the month two days early. Start free at flowdesk.example — no card required.'",
+            "Notice what the example does not do: no company history, no feature list, no second call to action. The script's job is to make one viewer take one step, and everything that does not serve that job was cut before recording.",
+          ],
+          video: {
+            videoId: "4XKq7qGnJus",
+            title: "Introducing Superhuman",
+            subtitle: "A 60-second demo that follows this exact structure:",
+            category: "Product Demo",
+            duration: "1:00",
+          },
+        },
+        {
+          id: "mistakes",
+          heading: "Five Mistakes That Sink 60-Second Demos",
+          body: [
+            "Most 60-second demos fail in one of five ways, and all five are script problems — which means all five are free to fix before production starts.",
+          ],
+          listItems: [
+            "The menu tour: scripting the interface in left-to-right order instead of in proof order — the viewer learns where things are and never learns why they matter",
+            "The double opening: a logo sting plus an introduction plus a hook, spending fifteen seconds before the first useful sentence",
+            "The feature list: naming what the product has instead of showing what it does for one viewer in one workflow",
+            "The orphan CTA: ending on 'thanks for watching' instead of a single named action",
+            "The two CTAs: 'start a trial or book a demo' splits the response in half — pick one and repeat it on the end card",
+          ],
+        },
+        {
+          id: "after-the-script",
+          heading: "After the Script: From Page to Finished Video",
+          body: [
+            "Once the script is locked, it drives everything downstream: the storyboard, the capture list, the voiceover, and the edit. A timed script tied to visible screens also makes the production quote honest — the team knows exactly what to record. For a sense of what finished demos look like, see our [Top SaaS Product Walkthrough Examples](/blog/top-saas-product-walkthrough-examples), and the companion guide to [How to Write a SaaS Demo Video Script](/blog/how-to-write-saas-demo-video-script) covers the five-block version of the same structure.",
+            "If you would rather hand the whole chain over, our [SaaS Walkthrough Video Service](/services/saas-walkthrough-video) works from script to finished video, and rates are on the [Pricing Page](/pricing) — campaign packages start at $449, and single 60-second videos are available from $195 for screencasts and $349 for walkthroughs. For the full market picture, our [SaaS explainer video cost guide](/blog/saas-explainer-video-cost-2026) compares agency rates ($5,000–$25,000+) with specialized solo creators ($200–$800).",
+          ],
+          callout: {
+            type: "tip",
+            title: "Read it aloud before you record",
+            text: "A script that reads well on paper can still trip when spoken. Read every draft aloud against a timer: lines that tangle, sentences over fifteen words, and words nobody says out loud are all cuts waiting to happen.",
+          },
+        },
+      ],
+      faqs: [
+        {
+          q: "How many words should a 60-second product demo script be?",
+          a: "About 130–150 words. Natural voiceover pace runs at roughly 130–150 words per minute, and leaving small pauses for on-screen action keeps the video from feeling rushed. If your script is over 170 words it will either run long or sound hurried — cut setup and adjectives first, never the proof or the call to action.",
+        },
+        {
+          q: "Can I use this template for a 90-second demo?",
+          a: "Yes — keep the same seven scenes and expand the walkthrough, not the opening. A 90-second version holds about 210 words, which buys you one more walkthrough beat or a longer proof scene. Never expand the hook or the problem: the first fifteen seconds do the same job at any length.",
+        },
+        {
+          q: "Should the script include camera and zoom cues?",
+          a: "Yes. Write the script as three columns — what you say, what is on screen, and when the camera moves — so every line has a screen to match. Mark the moment of proof in each scene: the number, the result, the one click that does the magic. Zooms tell the viewer where to look, and they belong in the script, not in the edit.",
+        },
+        {
+          q: "What if my demo genuinely needs more than 60 seconds?",
+          a: "Then it probably needs more than one video, not a longer one. Split by job: a 60-second homepage demo that sells the core outcome, then focused walkthroughs for each workflow. If a single video truly must run longer, keep the seven-scene structure and expand the walkthrough beats — the opening stays at fifteen seconds either way.",
+        },
+      ],
+    },
+  },
+  {
+    slug: "how-long-should-saas-onboarding-video-be",
+    title: "How Long Should a SaaS Onboarding Video Be? A Length Guide by Use Case",
+    headline:
+      "It depends on the video's job. A welcome video earns 30–60 seconds, a first-win walkthrough earns 2–3 minutes, and a feature clip earns 30–90 seconds — here is the length for each use case, and how to tell when yours is too long.",
+    excerpt:
+      "Most onboarding videos are either too long to finish or too short to teach. This guide gives the length for each onboarding use case — welcome, first-win walkthrough, feature how-to, admin setup, and update clips — plus the completion and ticket signals that tell you when to cut or split.",
+    metaDescription:
+      "How long should a SaaS onboarding video be? A length guide by use case: welcome 30–60s, first-win walkthrough 2–3 min, feature clips 30–90s — plus how to measure and fix length.",
+    publishedAt: "2026-12-01",
+    updatedAt: "2026-12-01",
+    readingTime: "8 min read",
+    category: "Strategy",
+    featuredImage: "https://img.youtube.com/vi/2LguCXv3IsY/maxresdefault.jpg",
+    author: {
+      name: "Ali",
+      role: "Software Video Specialist & Founder of EXPLAINERACE",
+      avatar: "https://img.youtube.com/vi/2ZtQX_lXHOs/hqdefault.jpg",
+    },
+    tags: [
+      "SaaS Onboarding",
+      "Onboarding Video Length",
+      "User Activation",
+      "Product Walkthrough",
+      "Customer Support",
+    ],
+    content: {
+      intro: [
+        "Ask how long a SaaS onboarding video should be and you will get a confident number — usually someone else's number, for someone else's video. The honest answer is that length follows the job: a welcome video and a first-win walkthrough are different videos with different lengths, and judging one by the other's clock is how teams end up with a twelve-minute tour nobody finishes.",
+        "The rule that replaces the single number is simple: as long as the task takes, and not a second longer. In practice that lands in a narrow band — most onboarding videos work between 30 seconds and 4 minutes — but where inside the band depends on what the video has to accomplish.",
+        "Below is the length for each onboarding use case, why short videos finish more often, when longer is genuinely fine, and the two signals — completion and ticket volume — that tell you whether your length is right.",
+      ],
+      summaryBox: {
+        headline: "Quick Summary: Onboarding Video Length by Use Case",
+        points: [
+          "Welcome and orientation: 30–60 seconds — one job, one next step, no tour",
+          "First-win walkthrough: 2–3 minutes — the shortest path to the user's first real result",
+          "Feature how-tos: 30–90 seconds each — one feature, one task, at the moment of use",
+          "Admin and setup: 2–5 minutes — admins expect detail and will sit through it",
+          "If a video runs past 5 minutes, it covers more than one task — split it, or chapter it",
+        ],
+      },
+      sections: [
+        {
+          id: "short-answer",
+          heading: "The Short Answer: Length Follows the Job",
+          body: [
+            "Start with the table, not a debate. Each row is one onboarding job, its working length, the word budget that length implies at a natural speaking pace of about 140 words per minute, and where the video should live.",
+          ],
+          table: {
+            headers: ["Use case", "Length", "Word budget (~140 wpm)", "Where it lives"],
+            rows: [
+              ["Welcome / orientation", "30–60s", "75–140 words", "Welcome email, first-login screen"],
+              ["First-win walkthrough", "2–3 min", "280–420 words", "Onboarding checklist, main empty state"],
+              ["Feature how-to", "30–90s", "75–210 words", "Next to the feature, in its empty state"],
+              ["Admin / setup", "2–5 min", "280–700 words", "Admin settings, setup guide"],
+              ["Feature update clip", "45–90s", "105–210 words", "In-app prompt, changelog email"],
+            ],
+          },
+        },
+        {
+          id: "why-short-wins",
+          heading: "Why Short Wins: Completion Is the Metric",
+          body: [
+            "Length is not a style choice — it is a completion choice. Every extra minute is another chance for the viewer to leave, and new users leave easily: they are mid-task, not mid-entertainment. A video that is finished teaches; a video that is abandoned teaches nothing, however good its second half was.",
+            "The best-known evidence comes from a study of 6.9 million video sessions on edX, where Guo, Kim and Rubin (2014) found learners watched only 2 to 3 minutes of each tutorial video on average, however long the video was. That was online course learners, not SaaS users — but the pattern holds wherever the viewer is trying to get something done rather than watch something: attention is spent on the task, and the video is a means to it, not the destination.",
+          ],
+        },
+        {
+          id: "length-by-use-case",
+          heading: "Length by Use Case, in Detail",
+          body: [
+            "Each use case earns its length from what the viewer needs, not from what the product can show. The details matter more than the numbers.",
+          ],
+          listItems: [
+            "Welcome (30–60s): confirm the decision to sign up, name the first thing to do, and point at the first-win video — if it runs past a minute it is doing the walkthrough's job",
+            "First-win walkthrough (2–3 min): one workflow, one result, broken at visible wins — if it runs past three minutes, split at the point where the user gets a result they can see",
+            "Feature how-to (30–90s): the single action, in context, at the moment the user meets the feature — longer than 90 seconds usually means the clip is explaining the feature instead of showing the action",
+            "Admin / setup (2–5 min): the exception that proves the rule — admins are configuring, not exploring, and they expect detail; still chapter the video so each setting is findable",
+            "Feature update (45–90s): what changed, who it affects, and where to find it — updates are announcements, not lessons, and should be watched in the time between two clicks",
+          ],
+        },
+        {
+          id: "when-longer-is-fine",
+          heading: "When Longer Is Fine (and When to Split)",
+          body: [
+            "Longer is fine when the audience is committed and the content is genuinely one task. Admin setup, advanced workflows for power users, and migration guides all earn their minutes — the viewer has already decided the task matters, and they are watching to get it right, not to be persuaded.",
+            "The test is the 5-minute rule: if a video runs past five minutes, it almost always covers more than one task. Split it into separate videos, or chapter it so each task is a labelled segment the viewer can jump to. A chaptered ten-minute video is really five two-minute videos sharing a file — and that is fine, as long as the viewer can find their task without watching the other four.",
+          ],
+        },
+        {
+          id: "measuring-length",
+          heading: "How to Tell If Your Length Is Right",
+          body: [
+            "Length arguments are usually settled by taste. Settle yours with two numbers instead. First, completion rate per video: if viewers consistently drop at the same timestamp, the video is too long for its job — or the job changes at that timestamp and should be its own video. Second, ticket volume by topic: a working onboarding video shows up as a falling count in its own topic within a few weeks of shipping.",
+            "Measure both before you re-record. A video with low completion and falling tickets is doing its job despite the drop-off; a video with high completion and flat tickets is entertaining the wrong people. Length is only a problem when it costs you either of those two outcomes.",
+          ],
+          callout: {
+            type: "stat",
+            title: "The signal that matters",
+            text: "Tag support tickets by topic before and after each video ships. A video that answers its topic shows up as fewer tickets about that topic — measure that, not view counts, which reward curiosity rather than rescued users.",
+          },
+        },
+        {
+          id: "building-the-library",
+          heading: "From One Video to a Length-Matched Library",
+          body: [
+            "Once lengths are set, the set builds itself: a welcome video, a first-win walkthrough, and a handful of feature clips for the tasks support hears about most. Add videos only when a question repeats — the inbox, not enthusiasm, should commission new ones. Our [SaaS Onboarding Videos: 9 Best Practices](/blog/saas-onboarding-video-best-practices) covers how to plan that set from support tickets and keep it current after releases, and the comparison in [Screencast vs Animated Explainer: Help Center Guide](/blog/screencast-vs-animated-explainer-help-center) explains when screencasts beat animation for support content.",
+            "If you want the set built for you, our [Screencast Video Production Service](/services/screencast-tutorials) produces task-based onboarding and help-center videos — campaign packages start at $449, and single 60-second videos are available from $195. Formats and rates are on the [Pricing Page](/pricing).",
+          ],
+        },
+      ],
+      faqs: [
+        {
+          q: "What is the ideal length for a SaaS onboarding video?",
+          a: "It depends on the video's job. A welcome video should run 30–60 seconds, a first-win walkthrough 2–3 minutes, and a feature how-to 30–90 seconds. The single number most teams can use as a default is 60–90 seconds per task video — short enough to finish, long enough to teach one thing properly.",
+        },
+        {
+          q: "Is one long onboarding video better than several short ones?",
+          a: "Almost never. Several short videos, one per task, get found, finished, and reused in ticket replies — a single long video gets abandoned partway and answers no specific question completely. The one exception is a chaptered admin or setup video, where the viewer expects detail and can jump to their section.",
+        },
+        {
+          q: "How long should a welcome video be?",
+          a: "30–60 seconds. A welcome video has one job: confirm the signup decision, name the first thing to do, and point at the first-win walkthrough. Anything past a minute means it is trying to do the walkthrough's job — cut the tour and let the next video do the teaching.",
+        },
+        {
+          q: "What if a task genuinely takes ten minutes to explain?",
+          a: "Then it is several tasks, not one video. Break it at the points where the user gets a visible win, and make each segment its own video of 2–3 minutes. If the segments must live together — for example, an admin setup — chapter the video with labelled segments so each task is findable without watching the rest.",
         },
       ],
     },

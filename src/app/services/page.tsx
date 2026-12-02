@@ -19,14 +19,14 @@ import { CTA } from "@/components/CTA";
 export const metadata: Metadata = {
   title: "Video Services for SaaS & Software Teams",
   description:
-    "Explore specialized software video production: SaaS walkthroughs, screencast tutorials, mobile app demos, and AI UGC product ads. Campaign packages from $249; single videos from $120.",
+    "SaaS walkthroughs, screencast tutorials, mobile app demos, and AI UGC ads. Campaign packages from $449; single videos from $195.",
   alternates: {
     canonical: "https://explainerace.com/services",
   },
   openGraph: {
     title: "Video Services for SaaS & Software Teams | EXPLAINERACE",
     description:
-      "Explore specialized software video production: SaaS walkthroughs, screencast tutorials, mobile app demos, and AI UGC product ads. Campaign packages from $249; single videos from $120.",
+      "SaaS walkthroughs, screencast tutorials, mobile app demos, and AI UGC ads. Campaign packages from $449; single videos from $195.",
     url: "https://explainerace.com/services",
     type: "website",
     images: [
@@ -42,7 +42,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "Video Services for SaaS & Software Teams | EXPLAINERACE",
     description:
-      "Explore specialized software video production: SaaS walkthroughs, screencast tutorials, mobile app demos, and AI UGC product ads. Campaign packages from $249; single videos from $120.",
+      "SaaS walkthroughs, screencast tutorials, mobile app demos, and AI UGC ads. Campaign packages from $449; single videos from $195.",
     images: ["https://img.youtube.com/vi/M5CJdH4k8wU/maxresdefault.jpg"],
   },
 };
@@ -53,7 +53,7 @@ const serviceCards = [
     slug: "/services/saas-walkthrough-video",
     icon: MonitorPlay,
     badge: "Most Popular",
-    price: "Single video · $220 / 60s",
+    price: "Single video · $349 / 60s",
     description:
       "Turn complex platforms into intuitive, high-converting video walkthroughs with 3D camera zooms, stabilized cursor tracks, spotlight framing, and studio voiceover narration.",
     keywords: "SaaS walkthrough video service, SaaS product demo video service",
@@ -69,7 +69,7 @@ const serviceCards = [
     slug: "/services/screencast-tutorials",
     icon: Video,
     badge: "Fast 24-48h Delivery",
-    price: "Single video · $120 / 60s",
+    price: "Single video · $195 / 60s",
     description:
       "Clear, straightforward screen recording tutorials without fancy animations. Focused on pure instructional clarity, ease of following, and rapid turnaround for help academies and SOPs.",
     keywords: "Screencast video production service, screencast video service",
@@ -85,7 +85,7 @@ const serviceCards = [
     slug: "/services/app-demo-video",
     icon: Smartphone,
     badge: "iOS & Android",
-    price: "Single video · from $220",
+    price: "Single video · from $349",
     description:
       "Flawless screen demonstrations for iOS, Android, and responsive web applications with realistic touch interactions, 3D device framing, and App Store preview sizing.",
     keywords: "App demo video service, mobile app promo video service",
@@ -116,8 +116,8 @@ const serviceCards = [
     title: "Explainer Video Production Service",
     slug: "/services/explainer-video-production",
     icon: Clapperboard,
-    badge: "Single video · $220 / 60s",
-    price: "Single video · $220 / 60s",
+    badge: "Single video · $349 / 60s",
+    price: "Single video · $349 / 60s",
     description:
       "A 60 to 90 second animated explainer that makes one product or idea simple: script, storyboard, animation, studio voiceover, and captions, delivered in 48 to 72 hours.",
     keywords: "Explainer video production service, animated explainer video service",
@@ -125,7 +125,7 @@ const serviceCards = [
       "Script and storyboard approved before animation starts",
       "2D animation, motion graphics, or screencast hybrid",
       "Studio voiceover narration & captions included",
-      "Single-video rate $220 with 2 revision rounds & full rights",
+      "Single-video rate $349 with 2 revision rounds & full rights",
     ],
   },
 ];
@@ -136,14 +136,14 @@ export default function ServicesPage() {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         {/* Page Header */}
         <div className="max-w-3xl mb-16">
-          <span className="text-xs font-semibold uppercase tracking-wider text-brand-400">
+          <span className="text-xs font-semibold uppercase tracking-wider text-accent-lime">
             Specialized Video Production Services
           </span>
           <h1 className="mt-2 text-4xl sm:text-5xl font-extrabold tracking-tight text-white leading-tight">
             Video Services for SaaS & Software Teams
           </h1>
           <p className="mt-4 text-base sm:text-lg text-slate-300 leading-relaxed">
-            Campaign packages from $249 bundle your launch film with social edits for every screen — or order a single video from $120. Whether you need a high-converting homepage product walkthrough, an onboarding screencast series, a mobile app demo, or high-velocity AI UGC ads, there is a format built for it.
+            Campaign packages from $449 bundle your launch film with social edits for every screen — or order a single video from $195. Whether you need a high-converting homepage product walkthrough, an onboarding screencast series, a mobile app demo, or high-velocity AI UGC ads, there is a format built for it.
           </p>
         </div>
 
@@ -154,11 +154,11 @@ export default function ServicesPage() {
             return (
               <div
                 key={service.slug}
-                className="p-8 sm:p-10 rounded-3xl bg-surface-card border border-white/[0.08] shadow-card hover:border-brand-500/40 transition-all duration-300 flex flex-col justify-between group"
+                className="p-8 sm:p-10 rounded-3xl bg-surface-card border border-white/[0.08] shadow-card hover:border-accent-lime/40 transition-all duration-300 flex flex-col justify-between group"
               >
                 <div>
                   <div className="flex items-center justify-between mb-5">
-                    <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-brand-500/10 border border-brand-500/20 text-brand-300 text-xs font-semibold uppercase tracking-wider">
+                    <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-accent-lime/10 border border-accent-lime/25 text-accent-lime text-xs font-semibold uppercase tracking-wider">
                       <Icon className="w-3.5 h-3.5" />
                       <span>{service.badge}</span>
                     </div>
@@ -167,7 +167,7 @@ export default function ServicesPage() {
                     </span>
                   </div>
 
-                  <h2 className="text-2xl sm:text-3xl font-bold text-white group-hover:text-brand-300 transition-colors">
+                  <h2 className="text-2xl sm:text-3xl font-bold text-white group-hover:text-accent-lime transition-colors">
                     {service.title}
                   </h2>
 
@@ -196,7 +196,7 @@ export default function ServicesPage() {
                 <div className="mt-8 pt-6 border-t border-white/[0.06] flex items-center justify-between">
                   <Link
                     href={service.slug}
-                    className="inline-flex items-center gap-2 text-sm font-semibold text-white bg-gradient-to-r from-brand-600 to-indigo-600 hover:from-brand-500 hover:to-indigo-500 px-6 py-3 rounded-full shadow-glow transition-all"
+                    className="inline-flex items-center gap-2 text-sm font-semibold text-black bg-accent-lime hover:bg-accent-limeHover px-6 py-3 rounded-full shadow-glow transition-all"
                   >
                     <span>Explore Service Page</span>
                     <ArrowRight className="w-4 h-4 group-hover:translate-x-1 transition-transform" />
@@ -216,7 +216,7 @@ export default function ServicesPage() {
         {/* Technical Foundation */}
         <div className="mb-20">
           <div className="text-center max-w-3xl mx-auto mb-12">
-            <span className="text-xs font-semibold uppercase tracking-wider text-brand-400">
+            <span className="text-xs font-semibold uppercase tracking-wider text-accent-lime">
               Technical Foundation
             </span>
             <h2 className="mt-2 text-3xl font-bold tracking-tight text-white">
@@ -231,7 +231,7 @@ export default function ServicesPage() {
             {valueAddItems.map((val) => (
               <div
                 key={val.title}
-                className="p-6 rounded-2xl bg-surface-card border border-white/[0.06] hover:border-brand-500/30 transition-all"
+                className="p-6 rounded-2xl bg-surface-card border border-white/[0.06] hover:border-accent-lime/30 transition-all"
               >
                 <h3 className="text-base font-semibold text-white mb-2 flex items-center gap-2">
                   <CheckCircle2 className="w-4 h-4 text-emerald-400" />

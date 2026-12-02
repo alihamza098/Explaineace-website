@@ -22,14 +22,14 @@ import { CTA } from "@/components/CTA";
 export const metadata: Metadata = {
   title: "About Ali | SaaS Video Specialist",
   description:
-    "Learn about Ali, founder of EXPLAINERACE and SaaS video specialist with 160+ verified client reviews on Fiverr (Level 2) and Upwork. Read my story and career timeline.",
+    "About Ali, founder of EXPLAINERACE and SaaS video specialist with 160+ verified client reviews on Fiverr (Level 2) and Upwork.",
   alternates: {
     canonical: "https://explainerace.com/about",
   },
   openGraph: {
     title: "About Ali | SaaS Video Specialist & Founder of EXPLAINERACE",
     description:
-      "Learn about Ali, founder of EXPLAINERACE and SaaS video specialist with 160+ verified client reviews on Fiverr (Level 2) and Upwork. Read my story and career timeline.",
+      "About Ali, founder of EXPLAINERACE and SaaS video specialist with 160+ verified client reviews on Fiverr (Level 2) and Upwork.",
     url: "https://explainerace.com/about",
     type: "profile",
     images: [
@@ -45,7 +45,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "About Ali | SaaS Video Specialist & Founder of EXPLAINERACE",
     description:
-      "Learn about Ali, founder of EXPLAINERACE and SaaS video specialist with 160+ verified client reviews on Fiverr (Level 2) and Upwork. Read my story and career timeline.",
+      "About Ali, founder of EXPLAINERACE and SaaS video specialist with 160+ verified client reviews on Fiverr (Level 2) and Upwork.",
     images: ["https://explainerace.com/avatar.png"],
   },
 };
@@ -74,7 +74,7 @@ export default function AboutPage() {
       year: "2026",
       title: "Founded EXPLAINERACE & AI Video Integration",
       description:
-        "Consolidated full-service software video production under EXPLAINERACE. Expanded specialized offerings to include high-velocity AI UGC ads and AI product videos, with campaign packages from $249 for software founders globally.",
+        "Consolidated full-service software video production under EXPLAINERACE. Expanded specialized offerings to include high-velocity AI UGC ads and AI product videos, with campaign packages from $449 for software founders globally.",
     },
   ];
 
@@ -86,7 +86,7 @@ export default function AboutPage() {
           {/* Avatar & Verification Column */}
           <div className="lg:col-span-4 flex flex-col items-center sm:items-start text-center sm:text-left sticky top-28">
             <div className="relative">
-              <div className="w-52 h-52 sm:w-60 sm:h-60 rounded-3xl bg-gradient-to-tr from-brand-600 via-indigo-500 to-accent-cyan p-1 shadow-glow overflow-hidden">
+              <div className="w-52 h-52 sm:w-60 sm:h-60 rounded-3xl bg-accent-lime p-1 shadow-glow overflow-hidden">
                 <div className="relative w-full h-full rounded-[22px] overflow-hidden bg-surface-card">
                   <Image
                     src="/avatar.png"
@@ -155,7 +155,7 @@ export default function AboutPage() {
           {/* Bio Story Column */}
           <div className="lg:col-span-8 space-y-8">
             <div>
-              <span className="text-xs font-semibold uppercase tracking-wider text-brand-400">
+              <span className="text-xs font-semibold uppercase tracking-wider text-accent-lime">
                 Personal Specialization & Background
               </span>
               <h1 className="mt-2 text-3xl sm:text-5xl font-extrabold tracking-tight text-white leading-tight">
@@ -180,7 +180,7 @@ export default function AboutPage() {
 
             {/* Principles Checklist */}
             <div className="p-6 rounded-2xl bg-surface-card border border-white/[0.08]">
-              <h3 className="text-xs font-bold uppercase tracking-wider text-brand-300 mb-4 flex items-center gap-2">
+              <h3 className="text-xs font-bold uppercase tracking-wider text-accent-lime mb-4 flex items-center gap-2">
                 <Sparkles className="w-4 h-4 text-accent-cyan" />
                 <span>The EXPLAINERACE Production Standard</span>
               </h3>
@@ -208,11 +208,11 @@ export default function AboutPage() {
                 <h2>Career Timeline & Production Milestones</h2>
               </div>
 
-              <div className="relative border-l-2 border-brand-500/30 pl-6 ml-3 space-y-8">
+              <div className="relative border-l-2 border-accent-lime/30 pl-6 ml-3 space-y-8">
                 {careerTimeline.map((item, idx) => (
                   <div key={idx} className="relative group">
                     {/* Circle marker */}
-                    <div className="absolute -left-[31px] top-1 w-4 h-4 rounded-full bg-brand-600 border-2 border-[#08090E] group-hover:bg-accent-cyan transition-colors" />
+                    <div className="absolute -left-[31px] top-1 w-4 h-4 rounded-full bg-accent-lime border-2 border-[#08090E] group-hover:bg-accent-cyan transition-colors" />
                     <span className="text-xs font-mono font-bold text-accent-cyan block uppercase tracking-wider">
                       {item.year}
                     </span>
@@ -230,7 +230,7 @@ export default function AboutPage() {
             <div className="pt-6 flex flex-wrap items-center gap-4">
               <Link
                 href="/work"
-                className="inline-flex items-center gap-2 text-sm font-semibold text-white bg-gradient-to-r from-brand-600 to-indigo-600 hover:from-brand-500 hover:to-indigo-500 px-6 py-3.5 rounded-full shadow-glow transition-all"
+                className="inline-flex items-center gap-2 text-sm font-semibold text-black bg-accent-lime hover:bg-accent-limeHover px-6 py-3.5 rounded-full shadow-glow transition-all"
               >
                 <span>Browse 33 Verified Case Studies</span>
                 <ArrowRight className="w-4 h-4" />

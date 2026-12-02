@@ -173,8 +173,30 @@ Inclusions:
           <p className="mt-5 text-base sm:text-xl text-warm-300 leading-relaxed font-light">
             Share what you’re launching and when you need it. You’ll receive a
             confirmed quote, production timeline, and script kickoff within 12
-            hours.
+            business hours (PKT, UTC+5).
           </p>
+
+          <p className="mt-4 text-sm text-warm-300 leading-relaxed">
+            <strong className="text-warm-100">
+              Fastest reply: start with the 60-second brief below.
+            </strong>{" "}
+            WhatsApp and Fiverr are alternatives — same quote, slower thread.
+          </p>
+
+          <ol className="mt-4 space-y-1.5 text-sm text-warm-400 list-none">
+            <li>
+              <span className="font-mono text-accent-lime">1.</span> I review
+              your product screens and confirm your quote.
+            </li>
+            <li>
+              <span className="font-mono text-accent-lime">2.</span> You get a
+              production timeline and script starters.
+            </li>
+            <li>
+              <span className="font-mono text-accent-lime">3.</span> We kick off
+              the script and lock your launch date.
+            </li>
+          </ol>
         </div>
 
         {status === "success" ? (
@@ -213,8 +235,24 @@ Inclusions:
             <p className="mt-3 text-xs sm:text-sm text-warm-400">
               I’ll review your product screens and email you at{" "}
               <span className="text-warm-200 underline">{senderEmail}</span>{" "}
-              within 12 hours with script starters and schedule confirmation.
+              within 12 business hours (PKT, UTC+5) with script starters and
+              schedule confirmation.
             </p>
+
+            <ol className="mt-4 space-y-1.5 text-xs sm:text-sm text-warm-400 list-none text-left max-w-md mx-auto">
+              <li>
+                <span className="font-mono text-accent-lime">1.</span> I review
+                your product screens and confirm your quote.
+              </li>
+              <li>
+                <span className="font-mono text-accent-lime">2.</span> You get a
+                production timeline and script starters.
+              </li>
+              <li>
+                <span className="font-mono text-accent-lime">3.</span> We kick off
+                the script and lock your launch date.
+              </li>
+            </ol>
 
             <div className="mt-8 pt-6 border-t border-white/[0.08] flex flex-col sm:flex-row items-center justify-center gap-4">
               <a
@@ -255,6 +293,7 @@ Inclusions:
                           key={pkg.id}
                           type="button"
                           onClick={() => handlePackageSelect(pkg.id)}
+                          aria-pressed={packageId === pkg.id}
                           className={`p-3 rounded-xl text-left border transition-all ${
                             packageId === pkg.id
                               ? "bg-accent-lime/10 border-accent-lime text-warm-50 shadow-[0_0_15px_rgba(212,255,58,0.15)]"
@@ -281,6 +320,7 @@ Inclusions:
                           key={pub.id}
                           type="button"
                           onClick={() => handlePublishingSelect(pub.id)}
+                          aria-pressed={publishingId === pub.id}
                           className={`p-3 rounded-xl text-left border transition-all ${
                             publishingId === pub.id
                               ? "bg-accent-lime/10 border-accent-lime text-warm-50 shadow-[0_0_15px_rgba(212,255,58,0.15)]"
@@ -425,7 +465,10 @@ Inclusions:
 
                 {/* Error Banner */}
                 {errorMessage && (
-                  <div className="p-4 rounded-xl bg-red-950/40 border border-red-500/30 text-red-300 text-sm">
+                  <div
+                    role="alert"
+                    className="p-4 rounded-xl bg-red-950/40 border border-red-500/30 text-red-300 text-sm"
+                  >
                     {errorMessage}
                   </div>
                 )}
@@ -468,7 +511,7 @@ Inclusions:
                       rel="noopener noreferrer"
                       className="text-accent-lime hover:underline"
                     >
-                      Or ping on WhatsApp (+92 313 9110721) →
+                      Alternative: ping on WhatsApp (+92 313 9110721) →
                     </a>
                   </div>
                 </div>

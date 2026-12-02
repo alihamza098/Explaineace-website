@@ -6,14 +6,14 @@ import { CTA } from "@/components/CTA";
 import { Layers, CheckCircle2 } from "lucide-react";
 
 export const metadata: Metadata = {
-  title: "Product Demo Video Portfolio | 33 Software Walkthroughs & Explainers",
+  title: "Product Demo Video Portfolio | 33 SaaS Walkthroughs",
   description:
     "Explore 33 verified product demo videos, SaaS walkthroughs, and screencast explainers by Ali. Watch real client case studies and request your video quote.",
   alternates: {
     canonical: "https://explainerace.com/work",
   },
   openGraph: {
-    title: "Product Demo Video Portfolio | 33 Software Walkthroughs & Explainers | EXPLAINERACE",
+    title: "Product Demo Video Portfolio | 33 SaaS Walkthroughs | EXPLAINERACE",
     description:
       "Explore 33 verified product demo videos, SaaS walkthroughs, and screencast explainers by Ali. Watch real client case studies and request your video quote.",
     url: "https://explainerace.com/work",
@@ -29,7 +29,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Product Demo Video Portfolio | 33 Software Walkthroughs & Explainers | EXPLAINERACE",
+    title: "Product Demo Video Portfolio | 33 SaaS Walkthroughs | EXPLAINERACE",
     description:
       "Explore 33 verified product demo videos, SaaS walkthroughs, and screencast explainers by Ali. Watch real client case studies and request your video quote.",
     images: ["https://img.youtube.com/vi/kqmPTZOBv9k/hqdefault.jpg"],
@@ -42,7 +42,7 @@ export default function WorkPage() {
       {/* Page Header */}
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 mb-4">
         <div className="max-w-3xl">
-          <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-brand-500/10 border border-brand-500/20 text-brand-300 text-xs font-semibold uppercase tracking-wider mb-4">
+          <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-accent-lime/10 border border-accent-lime/25 text-accent-lime text-xs font-semibold uppercase tracking-wider mb-4">
             <Layers className="w-3.5 h-3.5" />
             <span>33 Verified Portfolio Projects</span>
           </div>
@@ -55,13 +55,18 @@ export default function WorkPage() {
         </div>
       </div>
 
-      {/* Full Video Grid with Search & Filters */}
-      <VideoGrid
-        projects={projects}
-        isHomeView={false}
-        title="All Projects"
-        subtitle="Filter by application category or use search to find specific software features."
-      />
+      {/* Full Video Grid with Search & Filters.
+          P-Perf-1: the grid itself (VideoGrid/VideoCard, not owned here) already
+          lazy-loads its thumbnails (loading="lazy"); this wrapper defers
+          rendering of the below-fold grid until it nears the viewport. */}
+      <div style={{ contentVisibility: "auto", containIntrinsicSize: "1200px" }}>
+        <VideoGrid
+          projects={projects}
+          isHomeView={false}
+          title="All Projects"
+          subtitle="Filter by application category or use search to find specific software features."
+        />
+      </div>
 
       {/* Conversion Section */}
       <CTA />

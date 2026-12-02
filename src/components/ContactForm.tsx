@@ -16,7 +16,7 @@ export const ContactForm: React.FC = () => {
   }, []);
 
   const inputClass =
-    "w-full rounded-xl bg-surface-subtle border border-white/[0.08] px-4 py-3 text-sm text-white placeholder:text-slate-500 focus:border-brand-500 focus:outline-none transition-colors";
+    "w-full rounded-xl bg-surface-subtle border border-white/[0.08] px-4 py-3 text-sm text-white placeholder:text-slate-400 focus:border-brand-500 focus:outline-none transition-colors";
   const labelClass = "block text-xs font-semibold uppercase tracking-wider text-slate-300 mb-1.5";
 
   return (

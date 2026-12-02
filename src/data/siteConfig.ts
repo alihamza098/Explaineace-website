@@ -6,7 +6,7 @@ export const siteConfig = {
   taglineBrand: "EXPLAINERACE · by Ali",
   title: "EXPLAINERACE | SaaS Walkthroughs, AI UGC & Product Videos by Ali",
   description:
-    "Professional SaaS walkthroughs, AI UGC & product ad videos, screencasts and custom UI explainers by Ali. Campaign packages from $249; single videos from $120.",
+    "Professional SaaS walkthroughs, AI UGC & product ad videos, screencasts and custom UI explainers by Ali. Campaign packages from $449; single videos from $195.",
   headline: "Software is complicated. Your videos shouldn't be.",
   subheadline:
     "High-converting SaaS walkthroughs, AI UGC product ads, and crystal-clear tutorials for software teams, startups, and digital products.",

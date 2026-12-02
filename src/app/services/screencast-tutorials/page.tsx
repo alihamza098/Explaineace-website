@@ -19,14 +19,14 @@ import { siteConfig } from "@/data/siteConfig";
 export const metadata: Metadata = {
   title: "Screencast Video Production Service",
   description:
-    "Professional screencast video production service for software tutorials, SOPs & help centers. Pure instructional clarity, studio audio. Campaign packages from $249; single 60s screencast $120.",
+    "Screencast video production for software tutorials, SOPs & help centers. Studio audio, pure clarity. Packages from $449; single 60s screencast $195.",
   alternates: {
     canonical: "https://explainerace.com/services/screencast-tutorials",
   },
   openGraph: {
     title: "Screencast Video Production Service | EXPLAINERACE",
     description:
-      "Professional screencast video production service for software tutorials, SOPs & help centers. Pure instructional clarity, studio audio. Campaign packages from $249; single 60s screencast $120.",
+      "Screencast video production for software tutorials, SOPs & help centers. Studio audio, pure clarity. Packages from $449; single 60s screencast $195.",
     url: "https://explainerace.com/services/screencast-tutorials",
     type: "website",
     images: [
@@ -42,7 +42,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "Screencast Video Production Service | EXPLAINERACE",
     description:
-      "Professional screencast video production service for software tutorials, SOPs & help centers. Pure instructional clarity, studio audio. Campaign packages from $249; single 60s screencast $120.",
+      "Screencast video production for software tutorials, SOPs & help centers. Studio audio, pure clarity. Packages from $449; single 60s screencast $195.",
     images: ["https://img.youtube.com/vi/0QOVOmNEFME/hqdefault.jpg"],
   },
 };
@@ -54,7 +54,7 @@ const faqs = [
   },
   {
     q: "How much does a simple screencast tutorial cost?",
-    a: "Most clients launch with a campaign package from $249, which includes the video plus social edits in 16:9, 1:1 and 9:16. A single 60-second screencast on its own is $120, including 1080p/4K high-res recording, essential zooms on key input fields, audio leveling, and commercial rights. Volume batch discounts are available for libraries of 5+ videos.",
+    a: "Most clients launch with a campaign package from $449, which includes the video plus social edits in 16:9, 1:1 and 9:16. A single 60-second screencast on its own is $195, including 1080p/4K high-res recording, essential zooms on key input fields, audio leveling, and commercial rights. Volume batch discounts are available for libraries of 5+ videos.",
   },
   {
     q: "How fast is turnaround for screencast video projects?",
@@ -101,7 +101,7 @@ export default function ScreencastTutorialsPage() {
       <div className="pt-28 sm:pt-36 pb-24 relative overflow-hidden">
         {/* Ambient lighting */}
         <div className="absolute inset-0 overflow-hidden pointer-events-none">
-          <div className="absolute top-1/4 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[700px] h-[350px] bg-brand-600/10 blur-[140px] rounded-full" />
+          <div className="absolute top-1/4 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[700px] h-[350px] bg-accent-lime/10 blur-[140px] rounded-full" />
         </div>
 
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
@@ -115,12 +115,12 @@ export default function ScreencastTutorialsPage() {
               Services
             </Link>
             <span>/</span>
-            <span className="text-brand-300 font-medium">Screencast Tutorials</span>
+            <span className="text-accent-lime font-medium">Screencast Tutorials</span>
           </nav>
 
           {/* Hero Section */}
           <div className="max-w-4xl mb-16">
-            <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-brand-500/10 border border-brand-500/20 text-brand-300 text-xs font-semibold uppercase tracking-wider mb-4">
+            <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-accent-lime/10 border border-accent-lime/25 text-accent-lime text-xs font-semibold uppercase tracking-wider mb-4">
               <Video className="w-3.5 h-3.5 text-accent-cyan" />
               <span>Screencast Video Production Service</span>
             </div>
@@ -128,7 +128,7 @@ export default function ScreencastTutorialsPage() {
               Screencast Video Production Service
             </h1>
             <p className="mt-5 text-base sm:text-lg text-slate-300 leading-relaxed max-w-3xl">
-              Clear, straightforward screencast video tutorials with zero visual fluff. Built specifically for SaaS customer support libraries, internal SOPs, user onboarding checklists, and feature walkthroughs — as a single video at $120 per 60 seconds, or inside a campaign package from $249.
+              Clear, straightforward screencast video tutorials with zero visual fluff. Built specifically for SaaS customer support libraries, internal SOPs, user onboarding checklists, and feature walkthroughs — as a single video at $195 per 60 seconds, or inside a campaign package from $449.
             </p>
           </div>
 
@@ -157,7 +157,7 @@ export default function ScreencastTutorialsPage() {
                 <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 pt-2">
                   <div className="p-5 rounded-2xl bg-surface-card border border-white/[0.06] space-y-2">
                     <h3 className="font-semibold text-white flex items-center gap-2">
-                      <Sparkles className="w-4 h-4 text-brand-400" />
+                      <Sparkles className="w-4 h-4 text-accent-lime" />
                       Help Centers & Knowledge Bases
                     </h3>
                     <p className="text-xs text-slate-300">
@@ -197,16 +197,16 @@ export default function ScreencastTutorialsPage() {
 
             {/* Sidebar Pricing Box */}
             <div className="lg:col-span-4 space-y-6">
-              <div className="p-7 rounded-3xl bg-surface-card border border-brand-500/30 shadow-glow space-y-5">
+              <div className="p-7 rounded-3xl bg-surface-card border border-accent-lime/30 shadow-glow space-y-5">
                 <span className="text-xs font-bold uppercase tracking-wider text-accent-cyan">
                   Single Video · Screencast
                 </span>
                 <div className="space-y-1">
-                  <div className="text-4xl font-extrabold text-white">$120</div>
+                  <div className="text-4xl font-extrabold text-white">$195</div>
                   <div className="text-xs text-slate-400">single video · per 60 seconds</div>
                 </div>
                 <p className="text-xs text-slate-300 leading-relaxed">
-                  Fast, clean screencast tutorial video with crisp screen recording, synchronized studio narration, and essential input zooms. Campaign packages from $249 include it plus social edits for every screen.
+                  Fast, clean screencast tutorial video with crisp screen recording, synchronized studio narration, and essential input zooms. Campaign packages from $449 include it plus social edits for every screen.
                 </p>
 
                 <div className="space-y-2 pt-2 border-t border-white/[0.06]">
@@ -235,9 +235,9 @@ export default function ScreencastTutorialsPage() {
                 <div className="pt-3 space-y-2.5">
                   <Link
                     href="/contact?package=Simple%20Screencast%20Tutorial"
-                    className="w-full py-3 px-4 rounded-xl bg-gradient-to-r from-brand-600 to-indigo-600 hover:from-brand-500 hover:to-indigo-500 text-xs font-semibold text-white flex items-center justify-center gap-2 shadow-glow transition-all"
+                    className="w-full py-3 px-4 rounded-xl bg-accent-lime hover:bg-accent-limeHover text-xs font-semibold text-black flex items-center justify-center gap-2 shadow-glow transition-all"
                   >
-                    <span>Order $120 Screencast</span>
+                    <span>Order $195 Screencast</span>
                     <ArrowRight className="w-4 h-4" />
                   </Link>
                   <Link
@@ -253,7 +253,7 @@ export default function ScreencastTutorialsPage() {
               <div className="p-6 rounded-2xl bg-surface-card border border-white/[0.06] text-xs text-slate-300 space-y-2">
                 <div className="font-semibold text-white">Building a multi-video help academy?</div>
                 <p>We provide bundled batch discounts when ordering series of 5 to 20 tutorials at once.</p>
-                <Link href="/contact" className="text-brand-300 hover:text-white underline font-semibold block pt-1">
+                <Link href="/contact" className="text-accent-lime hover:text-white underline font-semibold block pt-1">
                   Inquire for Batch Discount &rarr;
                 </Link>
               </div>
@@ -264,7 +264,7 @@ export default function ScreencastTutorialsPage() {
           <div className="mb-20">
             <div className="flex items-center justify-between mb-8">
               <div>
-                <span className="text-xs font-bold uppercase tracking-wider text-brand-400">
+                <span className="text-xs font-bold uppercase tracking-wider text-accent-lime">
                   Tutorial Examples
                 </span>
                 <h2 className="text-2xl sm:text-3xl font-bold text-white mt-1">
@@ -273,7 +273,7 @@ export default function ScreencastTutorialsPage() {
               </div>
               <Link
                 href="/work"
-                className="text-xs sm:text-sm font-semibold text-brand-400 hover:text-brand-300 transition-colors"
+                className="text-xs sm:text-sm font-semibold text-accent-lime hover:text-accent-lime transition-colors"
               >
                 View all 33 portfolio videos &rarr;
               </Link>
@@ -284,20 +284,20 @@ export default function ScreencastTutorialsPage() {
                 <Link
                   key={p.id}
                   href={`/work/${p.id}`}
-                  className="group p-5 rounded-2xl bg-surface-card border border-white/[0.06] hover:border-brand-500/40 transition-all duration-200 flex flex-col justify-between"
+                  className="group p-5 rounded-2xl bg-surface-card border border-white/[0.06] hover:border-accent-lime/40 transition-all duration-200 flex flex-col justify-between"
                 >
                   <div>
-                    <span className="text-[10px] font-semibold uppercase tracking-wider px-2 py-0.5 rounded-full bg-brand-500/20 text-brand-300">
+                    <span className="text-[10px] font-semibold uppercase tracking-wider px-2 py-0.5 rounded-full bg-accent-lime/15 text-accent-lime">
                       {p.category}
                     </span>
-                    <h3 className="font-semibold text-base text-white group-hover:text-brand-300 transition-colors mt-2.5 line-clamp-1">
+                    <h3 className="font-semibold text-base text-white group-hover:text-accent-lime transition-colors mt-2.5 line-clamp-1">
                       {p.title}
                     </h3>
                     <p className="text-xs text-slate-400 mt-2 line-clamp-2 leading-relaxed">
                       {p.description}
                     </p>
                   </div>
-                  <span className="mt-4 text-[11px] text-brand-400 font-medium inline-flex items-center gap-1">
+                  <span className="mt-4 text-[11px] text-accent-lime font-medium inline-flex items-center gap-1">
                     <span>View Case Study</span>
                     <ArrowRight className="w-3.5 h-3.5 group-hover:translate-x-1 transition-transform" />
                   </span>
@@ -309,7 +309,7 @@ export default function ScreencastTutorialsPage() {
           {/* FAQ Section */}
           <div className="max-w-4xl mx-auto mb-20">
             <div className="text-center mb-12">
-              <span className="text-xs font-semibold uppercase tracking-wider text-brand-400">
+              <span className="text-xs font-semibold uppercase tracking-wider text-accent-lime">
                 Frequently Asked Questions
               </span>
               <h2 className="text-2xl sm:text-3xl font-bold text-white mt-1">
@@ -324,7 +324,7 @@ export default function ScreencastTutorialsPage() {
                   className="p-6 rounded-2xl bg-surface-card border border-white/[0.06] space-y-2"
                 >
                   <h3 className="text-base font-semibold text-white flex items-start gap-2.5">
-                    <HelpCircle className="w-4 h-4 text-brand-400 shrink-0 mt-0.5" />
+                    <HelpCircle className="w-4 h-4 text-accent-lime shrink-0 mt-0.5" />
                     <span>{f.q}</span>
                   </h3>
                   <p className="text-xs sm:text-sm text-slate-300 leading-relaxed pl-6.5">
@@ -339,16 +339,16 @@ export default function ScreencastTutorialsPage() {
           <div className="p-6 rounded-2xl bg-surface-card border border-white/[0.06] flex flex-wrap items-center justify-between gap-4 text-xs text-slate-400">
             <span>Explore other specialized services:</span>
             <div className="flex flex-wrap gap-3">
-              <Link href="/services/saas-walkthrough-video" className="text-brand-300 hover:text-white underline">
+              <Link href="/services/saas-walkthrough-video" className="text-accent-lime hover:text-white underline">
                 SaaS Walkthrough Video Service &rarr;
               </Link>
-              <Link href="/services/app-demo-video" className="text-brand-300 hover:text-white underline">
+              <Link href="/services/app-demo-video" className="text-accent-lime hover:text-white underline">
                 App Demo Video Service &rarr;
               </Link>
-              <Link href="/services/ai-ugc-ads" className="text-brand-300 hover:text-white underline">
+              <Link href="/services/ai-ugc-ads" className="text-accent-lime hover:text-white underline">
                 AI UGC & Product Ads &rarr;
               </Link>
-              <Link href="/services/explainer-video-production" className="text-brand-300 hover:text-white underline">
+              <Link href="/services/explainer-video-production" className="text-accent-lime hover:text-white underline">
                 Explainer Video Production Service &rarr;
               </Link>
             </div>

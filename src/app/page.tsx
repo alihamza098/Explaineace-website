@@ -16,8 +16,8 @@ export const metadata: Metadata = {
     images: [
       {
         url: "https://img.youtube.com/vi/ruSnnvafJdc/maxresdefault.jpg",
-        width: 1280,
-        height: 720,
+        width: 1200,
+        height: 630,
         alt: "ExplainerAce — Product Films in Motion",
       },
     ],

@@ -31,7 +31,7 @@ export const campaignPackages: CampaignPackage[] = [
   {
     id: "feature-demo",
     name: "Feature Demo",
-    price: 249,
+    price: 449,
     tagline: "For a team releasing one feature or teaching one workflow.",
     idealFor: "Feature releases, help-center hero guides, and focused product updates.",
     turnaround: "2–5 business days",
@@ -53,7 +53,7 @@ export const campaignPackages: CampaignPackage[] = [
   {
     id: "product-launch",
     name: "Product Launch",
-    price: 499,
+    price: 749,
     featured: true,
     badge: "Featured",
     tagline: "For a founder preparing a launch or major release.",
@@ -81,7 +81,7 @@ export const campaignPackages: CampaignPackage[] = [
   {
     id: "launch-onboarding",
     name: "Launch + Onboarding",
-    price: 899,
+    price: 1199,
     badge: "Complete System",
     tagline: "For a team that needs to introduce the product and teach new users how to get started.",
     idealFor: "Full product launch campaigns, self-serve onboarding funnels, and activation series.",
@@ -113,7 +113,7 @@ export const campaignPackages: CampaignPackage[] = [
 export const publishingOptions: PublishingOption[] = [
   {
     id: "self",
-    name: "Our team will post",
+    name: "Post them yourself",
     priceLabel: "Included",
     priceValue: 0,
     billingType: "included",

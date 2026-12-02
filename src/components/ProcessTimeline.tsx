@@ -21,7 +21,7 @@ export const ProcessTimeline: React.FC = () => {
             <Sparkles className="w-3.5 h-3.5 text-accent-cyan" />
             <span>Interactive Production Pipeline</span>
           </div>
-          <h2 className="text-3xl sm:text-4xl font-bold tracking-tight text-white">
+          <h2 className="text-3xl sm:text-5xl font-bold tracking-tight text-white">
             From product to polished video.
           </h2>
           <p className="mt-3 text-slate-300 text-sm sm:text-base leading-relaxed">

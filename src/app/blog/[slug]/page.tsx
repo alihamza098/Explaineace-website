@@ -34,7 +34,7 @@ function renderRichText(text: string, keyPrefix: string) {
       const label = parts[i + 1];
       const href = parts[i + 2];
       const className =
-        "text-brand-300 hover:text-white underline underline-offset-2";
+        "text-accent-lime hover:text-white underline underline-offset-2";
       nodes.push(
         href.startsWith("/") ? (
           <Link key={`${keyPrefix}-l${i}`} href={href} className={className}>
@@ -205,10 +205,10 @@ export default function BlogPostPage({ params }: BlogPostPageProps) {
       <article className="pt-28 sm:pt-36 pb-24 relative overflow-hidden">
         {/* Ambient lighting */}
         <div className="absolute inset-0 overflow-hidden pointer-events-none">
-          <div className="absolute top-1/4 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[700px] h-[350px] bg-brand-600/10 blur-[140px] rounded-full" />
+          <div className="absolute top-1/4 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[700px] h-[350px] bg-accent-lime/10 blur-[140px] rounded-full" />
         </div>
 
-        <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+        <div className="max-w-[65ch] mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
           {/* Breadcrumb / Back Link */}
           <div className="mb-8">
             <Link
@@ -223,7 +223,7 @@ export default function BlogPostPage({ params }: BlogPostPageProps) {
           {/* Article Header */}
           <header className="space-y-6 mb-12 border-b border-white/[0.08] pb-10">
             <div className="flex flex-wrap items-center gap-3">
-              <span className="px-3.5 py-1 rounded-full text-xs font-bold uppercase tracking-wider bg-brand-500/20 text-brand-300 border border-brand-500/30">
+              <span className="px-3.5 py-1 rounded-full text-xs font-bold uppercase tracking-wider bg-accent-lime/15 text-accent-lime border border-accent-lime/30">
                 {post.category}
               </span>
               <span className="text-xs text-slate-400 flex items-center gap-1.5">
@@ -250,7 +250,7 @@ export default function BlogPostPage({ params }: BlogPostPageProps) {
 
             {/* Author Byline */}
             <div className="flex items-center gap-3.5 pt-2">
-              <div className="w-10 h-10 rounded-full bg-brand-600/30 border border-brand-500/40 overflow-hidden flex items-center justify-center font-bold text-white text-sm">
+              <div className="w-10 h-10 rounded-full bg-accent-lime/15 border border-accent-lime/30 overflow-hidden flex items-center justify-center font-bold text-white text-sm">
                 Ali
               </div>
               <div>
@@ -265,8 +265,8 @@ export default function BlogPostPage({ params }: BlogPostPageProps) {
           </header>
 
           {/* Quick Summary Callout */}
-          <div className="p-6 sm:p-7 rounded-2xl bg-brand-500/10 border border-brand-500/20 mb-12 shadow-glow">
-            <div className="flex items-center gap-2 text-brand-300 font-bold text-sm mb-3">
+          <div className="p-6 sm:p-7 rounded-2xl bg-accent-lime/10 border border-accent-lime/25 mb-12 shadow-glow">
+            <div className="flex items-center gap-2 text-accent-lime font-bold text-sm mb-3">
               <Sparkles className="w-4 h-4 text-accent-cyan" />
               <span>{post.content.summaryBox.headline}</span>
             </div>
@@ -291,7 +291,7 @@ export default function BlogPostPage({ params }: BlogPostPageProps) {
           <div className="space-y-16">
             {post.content.sections.map((section) => (
               <section key={section.id} id={section.id} className="space-y-6">
-                <h2 className="text-2xl sm:text-3xl font-bold text-white tracking-tight border-l-2 border-brand-500 pl-4">
+                <h2 className="text-3xl sm:text-5xl font-bold text-white tracking-tight border-l-2 border-accent-lime pl-4">
                   {section.heading}
                 </h2>
 
@@ -320,7 +320,7 @@ export default function BlogPostPage({ params }: BlogPostPageProps) {
                       <thead className="bg-surface-subtle border-b border-white/[0.08] text-slate-300">
                         <tr>
                           {section.table.headers.map((h, i) => (
-                            <th key={i} className="py-3.5 px-4 font-semibold uppercase tracking-wider text-[11px] text-brand-300">
+                            <th key={i} className="py-3.5 px-4 font-semibold uppercase tracking-wider text-[11px] text-accent-lime">
                               {h}
                             </th>
                           ))}
@@ -346,7 +346,7 @@ export default function BlogPostPage({ params }: BlogPostPageProps) {
                   <ul className="space-y-3 pl-2">
                     {section.listItems.map((li, i) => (
                       <li key={i} className="flex items-start gap-3 text-sm sm:text-base text-slate-200">
-                        <span className="w-1.5 h-1.5 rounded-full bg-brand-400 mt-2 shrink-0" />
+                        <span className="w-1.5 h-1.5 rounded-full bg-accent-lime mt-2 shrink-0" />
                         <span>{renderRichText(li, `li-${i}`)}</span>
                       </li>
                     ))}
@@ -374,7 +374,7 @@ export default function BlogPostPage({ params }: BlogPostPageProps) {
           {/* Interactive In-Article FAQ */}
           <div className="mt-20 pt-12 border-t border-white/[0.08]">
             <div className="mb-8">
-              <span className="text-xs font-bold uppercase tracking-wider text-brand-400">
+              <span className="text-xs font-bold uppercase tracking-wider text-accent-lime">
                 Frequently Asked Questions
               </span>
               <h3 className="text-2xl sm:text-3xl font-bold text-white mt-1">
@@ -389,7 +389,7 @@ export default function BlogPostPage({ params }: BlogPostPageProps) {
                   className="p-6 rounded-2xl bg-surface-card border border-white/[0.06] space-y-2"
                 >
                   <div className="flex items-start gap-3">
-                    <HelpCircle className="w-5 h-5 text-brand-400 shrink-0 mt-0.5" />
+                    <HelpCircle className="w-5 h-5 text-accent-lime shrink-0 mt-0.5" />
                     <h4 className="text-base font-semibold text-white">
                       {faq.q}
                     </h4>
@@ -404,7 +404,7 @@ export default function BlogPostPage({ params }: BlogPostPageProps) {
 
           {/* Author Bio Box */}
           <div className="mt-16 p-8 rounded-3xl bg-surface-card border border-white/[0.08] shadow-card flex flex-col sm:flex-row items-center sm:items-start gap-6">
-            <div className="w-16 h-16 rounded-2xl bg-gradient-to-tr from-brand-600 to-indigo-600 text-white font-extrabold text-2xl flex items-center justify-center shrink-0 shadow-glow">
+            <div className="w-16 h-16 rounded-2xl bg-accent-lime text-black font-extrabold text-2xl flex items-center justify-center shrink-0 shadow-glow">
               Ali
             </div>
             <div className="space-y-2 text-center sm:text-left">
@@ -418,10 +418,10 @@ export default function BlogPostPage({ params }: BlogPostPageProps) {
                 Founder of EXPLAINERACE and dedicated software video specialist with over 160+ verified client engagements on Fiverr. Specializing in UI zooms, screen recording physics, and instructional SaaS tours.
               </p>
               <div className="pt-2 flex flex-wrap items-center justify-center sm:justify-start gap-4 text-xs font-semibold">
-                <Link href="/about" className="text-brand-300 hover:text-white underline">
+                <Link href="/about" className="text-accent-lime hover:text-white underline">
                   Read Full Bio →
                 </Link>
-                <Link href="/work" className="text-brand-300 hover:text-white underline">
+                <Link href="/work" className="text-accent-lime hover:text-white underline">
                   View 33 Video Projects →
                 </Link>
               </div>
@@ -431,7 +431,7 @@ export default function BlogPostPage({ params }: BlogPostPageProps) {
           {/* Contextual Service & Case Study Links */}
           <div className="mt-14 p-6 sm:p-7 rounded-2xl bg-surface-card border border-white/[0.08] flex flex-col md:flex-row items-center justify-between gap-6">
             <div className="space-y-1 text-center md:text-left">
-              <span className="text-xs font-bold uppercase tracking-wider text-brand-400">
+              <span className="text-xs font-bold uppercase tracking-wider text-accent-lime">
                 Explore Production Services
               </span>
               <p className="text-sm text-slate-300">
@@ -459,7 +459,7 @@ export default function BlogPostPage({ params }: BlogPostPageProps) {
               </Link>
               <Link
                 href="/pricing"
-                className="px-3.5 py-2 rounded-xl bg-brand-500/10 hover:bg-brand-500/20 text-xs font-semibold text-brand-300 border border-brand-500/30 transition-colors"
+                className="px-3.5 py-2 rounded-xl bg-accent-lime/10 hover:bg-accent-lime/15 text-xs font-semibold text-accent-lime border border-accent-lime/30 transition-colors"
               >
                 Transparent Pricing
               </Link>
@@ -467,7 +467,7 @@ export default function BlogPostPage({ params }: BlogPostPageProps) {
           </div>
 
           {/* Sticky Conversion Action Banner */}
-          <div className="mt-12 p-8 sm:p-10 rounded-3xl bg-gradient-to-r from-brand-900/60 via-surface-card to-surface-subtle border border-brand-500/40 text-center shadow-glow">
+          <div className="mt-12 p-8 sm:p-10 rounded-3xl bg-gradient-to-r from-accent-lime/10 via-surface-card to-surface-subtle border border-accent-lime/30 text-center shadow-glow">
             <span className="text-xs font-bold uppercase tracking-wider text-accent-cyan">
               Ready for a transparent quote?
             </span>
@@ -480,7 +480,7 @@ export default function BlogPostPage({ params }: BlogPostPageProps) {
             <div className="mt-6 flex flex-wrap items-center justify-center gap-4">
               <Link
                 href="/contact"
-                className="inline-flex items-center gap-2 text-sm font-semibold text-white bg-gradient-to-r from-brand-600 to-indigo-600 hover:from-brand-500 hover:to-indigo-500 px-7 py-3.5 rounded-full shadow-glow"
+                className="inline-flex items-center gap-2 text-sm font-semibold text-black bg-accent-lime hover:bg-accent-limeHover px-7 py-3.5 rounded-full shadow-glow"
               >
                 <span>Request Custom Quote</span>
                 <ArrowRight className="w-4 h-4" />

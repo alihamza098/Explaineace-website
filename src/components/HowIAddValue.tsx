@@ -114,7 +114,7 @@ export const HowIAddValue: React.FC = () => {
                   </p>
                 </div>
 
-                <div className="mt-4 pt-3 border-t border-white/[0.04] text-[11px] text-slate-500 flex items-center gap-1.5">
+                <div className="mt-4 pt-3 border-t border-white/[0.04] text-[11px] text-slate-400 flex items-center gap-1.5">
                   <span className="w-1.5 h-1.5 rounded-full bg-accent-cyan" />
                   <span>Standard on all packages</span>
                 </div>

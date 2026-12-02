@@ -54,10 +54,15 @@ module.exports = {
           "Roboto",
           "sans-serif",
         ],
+        // Display face for headings using `font-display` (11 usages).
+        // NOTE: --font-inter is not defined anywhere yet — Inter is loaded
+        // via next/font/google in layout.tsx (separate workstream). Until
+        // that lands, this resolves to the system stack, same as `sans`.
+        display: ["var(--font-inter)", "system-ui", "sans-serif"],
       },
       boxShadow: {
-        glow: "0 0 40px -10px rgba(99, 102, 241, 0.25)",
-        "glow-lg": "0 0 60px -15px rgba(99, 102, 241, 0.35)",
+        glow: "0 0 40px -10px rgba(212, 255, 58, 0.25)",
+        "glow-lg": "0 0 60px -15px rgba(212, 255, 58, 0.35)",
         "glow-cyan": "0 0 40px -10px rgba(56, 189, 248, 0.25)",
         card: "0 4px 20px -2px rgba(0, 0, 0, 0.5)",
       },

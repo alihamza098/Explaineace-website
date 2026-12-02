@@ -1,8 +1,14 @@
 "use client";
 
 import React, { useState, useEffect, useRef } from "react";
-import Image from "next/image";
 import { Play, ArrowRight, Pause, Volume2, Sparkles, CheckCircle2, Film } from "lucide-react";
+
+// Single poster source for the hero reel (F18 / P-Perf-3): the <video poster>
+// below is the ONLY fetch of this image — the old next/image poster fetch
+// was removed. (A film-still poster exists locally at /hero/hero-still.jpg
+// but cannot be pushed via the GitHub connector, which rejects binary files;
+// the tracked poster webp is used until the still is committed via git.)
+const HERO_POSTER_SRC = "/hero/explainerace-saas-product-video-studio-hero-poster-play.webp";
 
 export const StudioHero: React.FC = () => {
   const [isPlaying, setIsPlaying] = useState(false);
@@ -97,13 +103,16 @@ export const StudioHero: React.FC = () => {
               <span className="text-xs text-[#D4FF3A] font-medium">Ali · Video Specialist</span>
             </div>
 
-            {/* Headline: "Product films in motion." */}
-            <h1 className="text-4xl sm:text-6xl lg:text-7xl font-extrabold tracking-tight text-[#FAF8F5] leading-[1.08] break-words">
+            {/* Headline: "Product films in motion — explainer videos that launch SaaS" */}
+            <h1
+              className="text-4xl sm:text-6xl lg:text-7xl font-extrabold tracking-tight text-[#FAF8F5] leading-[1.08] break-words"
+              aria-label="Product films in motion — explainer videos that launch SaaS"
+            >
               <span className="line-mask">
                 <span className="line-rise" style={{ "--d": "60ms" } as React.CSSProperties}>
                   Product films
                 </span>
-              </span>
+              </span>{" "}
               <span className="line-mask">
                 <span
                   className="line-rise text-shimmer bg-gradient-to-r from-[#FAF8F5] via-slate-100 to-[#D4FF3A] bg-clip-text text-transparent"
@@ -111,6 +120,9 @@ export const StudioHero: React.FC = () => {
                 >
                   in motion.
                 </span>
+              </span>
+              <span className="block mt-3 text-xl sm:text-2xl lg:text-3xl font-bold tracking-tight text-slate-300">
+                — explainer videos that launch SaaS
               </span>
             </h1>
 
@@ -143,12 +155,12 @@ export const StudioHero: React.FC = () => {
 
             {/* Primary & Secondary Actions */}
             <div className="fade-up pt-2 flex flex-col sm:flex-row items-stretch sm:items-center gap-3.5 sm:gap-4" style={{ "--d": "540ms" } as React.CSSProperties}>
-              {/* Primary Action: Explore packages */}
+              {/* Primary Action: Start a project */}
               <a
-                href="#packages"
+                href="#inquiry"
                 className="inline-flex items-center justify-center gap-2 text-sm font-bold text-black bg-[#D4FF3A] hover:bg-[#C2F028] px-7 py-3.5 rounded-full shadow-lime-glow hover:shadow-lime-glow-lg transition-all duration-200 active:scale-95 text-center"
               >
-                <span>Explore packages</span>
+                <span>Start a project</span>
                 <ArrowRight className="w-4 h-4" />
               </a>
 
@@ -165,11 +177,20 @@ export const StudioHero: React.FC = () => {
                 <span>Watch launch film</span>
                 <span className="text-xs text-slate-400 font-mono">(0:38)</span>
               </button>
+
+              {/* Text link: Explore packages */}
+              <a
+                href="#packages"
+                className="inline-flex items-center justify-center gap-1.5 text-sm font-semibold text-slate-300 hover:text-[#D4FF3A] underline underline-offset-4 decoration-white/20 hover:decoration-[#D4FF3A] transition-colors py-2"
+              >
+                <span>Explore packages</span>
+                <ArrowRight className="w-4 h-4" />
+              </a>
             </div>
 
             {/* Quick reassurance */}
             <p className="fade-up text-xs text-slate-400" style={{ "--d": "640ms" } as React.CSSProperties}>
-              Introductory campaign packages from $249 · Turnaround in 2–5 business days · 2 revision rounds
+              Campaign packages from $449 · Turnaround in 2–5 business days · 2 revision rounds
             </p>
           </div>
 
@@ -189,7 +210,7 @@ export const StudioHero: React.FC = () => {
                 controls={isPlaying}
                 playsInline
                 preload="metadata"
-                poster="/hero/explainerace-saas-product-video-studio-hero-poster-play.webp"
+                poster={HERO_POSTER_SRC}
                 src="/hero/explainerace-saas-product-video-studio-hero-1080p-web.mp4"
                 className="w-full h-full object-cover relative z-10"
                 onPlay={() => setIsPlaying(true)}
@@ -199,7 +220,9 @@ export const StudioHero: React.FC = () => {
                 Your browser does not support the video tag.
               </video>
 
-              {/* Click-to-Play Facade (visible before playing) */}
+              {/* Click-to-Play Facade (visible before playing).
+                  The poster comes from the <video poster> above — no separate
+                  image fetch here, so the poster is downloaded exactly once. */}
               {!isPlaying && (
                 <div
                   onClick={handlePlayVideo}
@@ -214,18 +237,8 @@ export const StudioHero: React.FC = () => {
                   }}
                   aria-label="Click to play ExplainerAce hero video with sound"
                 >
-                  {/* Poster Image */}
-                  <div className="absolute inset-0 -z-10">
-                    <Image
-                      src="/hero/explainerace-saas-product-video-studio-hero-poster-play.webp"
-                      alt="Need a VIDEO? ExplainerAce Hero Film"
-                      fill
-                      className="object-cover"
-                      priority
-                      sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 560px"
-                    />
-                    <div className="absolute inset-0 bg-gradient-to-t from-black/60 via-transparent to-black/30" />
-                  </div>
+                  {/* Gradient scrim over the video poster (no image element here) */}
+                  <div className="absolute inset-0 -z-10 bg-gradient-to-t from-black/60 via-transparent to-black/30" />
 
                   {/* Top Header Pill */}
                   <div className="absolute top-3.5 left-3.5 right-3.5 flex items-center justify-between pointer-events-none">
@@ -264,6 +277,21 @@ export const StudioHero: React.FC = () => {
               </span>
               <span>1920×1080 · 30fps</span>
             </div>
+
+            {/* Transcript / summary of the 38s reel (F14). Written only from
+                the site's own copy — no narration is claimed, so no .vtt
+                captions track is added (open item: a .vtt needs the reel's
+                actual narration, which is not published anywhere on the site). */}
+            <p className="mt-3 w-full max-w-[560px] px-2 text-xs text-slate-400 leading-relaxed">
+              <span className="font-semibold text-slate-300">
+                About this reel (0:38):{" "}
+              </span>
+              A fast cut through the studio&apos;s work — a dark-mode SaaS launch
+              film with 3D UI motion, a narrated walkthrough with focal zooms
+              and cursor highlights, and matching social edits in 16:9, 1:1 and
+              9:16. It previews the same campaign system on this page: one
+              master film, plus social cuts ready for every screen.
+            </p>
           </div>
         </div>
       </div>

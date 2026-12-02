@@ -1,9 +1,12 @@
 import type { Metadata, Viewport } from "next";
+import { Inter } from "next/font/google";
 import "./globals.css";
 import { Navbar } from "@/components/Navbar";
 import { Footer } from "@/components/Footer";
 import { ScrollProgress } from "@/components/motion/ScrollProgress";
 import { siteConfig } from "@/data/siteConfig";
+
+const inter = Inter({ subsets: ["latin"], variable: "--font-inter" });
 
 export const viewport: Viewport = {
   width: "device-width",
@@ -14,11 +17,15 @@ export const viewport: Viewport = {
 
 export const metadata: Metadata = {
   title: {
-    default: "Screencast & SaaS Explainer Video Service for Software Teams | EXPLAINERACE",
+    default: "ExplainerAce — Product Films in Motion | SaaS Launch Promos & UI Walkthroughs",
     template: "%s | EXPLAINERACE",
   },
   description:
-    "Hire Ali for screencast video production and SaaS explainer videos. Crystal-clear product demos and software walkthroughs — campaign packages from $249. Get a quote today.",
+    "Hire Ali for screencast video production and SaaS explainer videos. Crystal-clear product demos and software walkthroughs — campaign packages from $449. Get a quote today.",
+  icons: {
+    icon: "/icon.svg",
+    apple: "/logo.png",
+  },
   keywords: [
     "software tutorial video creator",
     "SaaS tutorial video",
@@ -46,9 +53,9 @@ export const metadata: Metadata = {
     images: [
       {
         url: "https://img.youtube.com/vi/M5CJdH4k8wU/maxresdefault.jpg",
-        width: 1280,
-        height: 720,
-        alt: "EXPLAINERACE - Software & SaaS Video Specialist Portfolio",
+        width: 1200,
+        height: 630,
+        alt: "ExplainerAce — Product Films in Motion | SaaS Launch Promos & UI Walkthroughs",
       },
     ],
   },
@@ -135,7 +142,7 @@ export default function RootLayout({
   children: React.ReactNode;
 }) {
   return (
-    <html lang="en" className="dark" suppressHydrationWarning>
+    <html lang="en" className={`dark ${inter.variable}`} suppressHydrationWarning>
       <head>
         <meta
           name="p:domain_verify"
@@ -150,10 +157,10 @@ export default function RootLayout({
           dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
         />
       </head>
-      <body className="min-h-screen flex flex-col bg-[#08090E] text-slate-100 antialiased selection:bg-brand-600 selection:text-white overflow-x-hidden">
+      <body className="min-h-screen flex flex-col bg-[#08090E] text-slate-100 antialiased selection:bg-accent-lime selection:text-black overflow-x-hidden">
         <ScrollProgress />
         <Navbar />
-        <main className="flex-1 overflow-x-hidden">{children}</main>
+        <main className="flex-1">{children}</main>
         <Footer />
       </body>
     </html>
