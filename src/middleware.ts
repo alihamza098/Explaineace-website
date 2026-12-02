@@ -17,6 +17,9 @@ export function middleware(request: NextRequest) {
     const url = request.nextUrl.clone();
     url.protocol = "https:";
     url.host = "explainerace.com";
+    // Hostinger's Node upstream runs on :3000; without clearing the port
+    // the redirect leaks it (https://explainerace.com:3000/...).
+    url.port = "";
     return NextResponse.redirect(url, 301);
   }
   return NextResponse.next();

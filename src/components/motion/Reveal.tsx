@@ -42,7 +42,9 @@ export const Reveal: React.FC<RevealProps> = ({
           observer.disconnect();
         }
       },
-      { threshold: 0.12, rootMargin: "0px 0px -40px 0px" }
+      // Trigger once the element is properly inside the viewport (not at
+      // the first pixel), so the entrance is actually seen as it plays.
+      { threshold: 0.08, rootMargin: "0px 0px -15% 0px" }
     );
     observer.observe(el);
     return () => observer.disconnect();

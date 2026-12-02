@@ -85,8 +85,8 @@ export const StudioHero: React.FC = () => {
       {/* Background ambient lighting */}
       <div className="absolute inset-0 overflow-hidden pointer-events-none -z-10">
         <div className="absolute inset-0 bg-grid opacity-70" />
-        <div className="aurora absolute top-[10%] left-1/2 -translate-x-1/2 w-[720px] h-[400px] bg-brand-600/15 blur-[140px] rounded-full" />
-        <div className="aurora-slow absolute top-[25%] right-[10%] w-[420px] h-[420px] bg-[#D4FF3A]/10 blur-[140px] rounded-full" />
+        <div className="aurora absolute top-[10%] left-1/2 -translate-x-1/2 w-[720px] h-[400px] bg-brand-600/25 blur-[140px] rounded-full" />
+        <div className="aurora-slow absolute top-[25%] right-[10%] w-[420px] h-[420px] bg-[#D4FF3A]/20 blur-[140px] rounded-full" />
       </div>
 
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
