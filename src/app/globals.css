@@ -97,8 +97,8 @@ html.js .reveal.is-visible {
 }
 .line-rise {
   display: inline-block;
-  animation: lineRise 1.1s var(--ease-out-expo) both;
-  animation-delay: calc(var(--d, 0ms) + 200ms);
+  animation: lineRise 1.45s var(--ease-out-expo) both;
+  animation-delay: calc(var(--d, 0ms) + 350ms);
 }
 @keyframes lineRise {
   from { transform: translate3d(0, 105%, 0); opacity: 0; }
@@ -106,11 +106,11 @@ html.js .reveal.is-visible {
 }
 
 .fade-up {
-  animation: fadeUp 1s var(--ease-out-expo) both;
-  animation-delay: calc(var(--d, 0ms) + 200ms);
+  animation: fadeUp 1.35s var(--ease-out-expo) both;
+  animation-delay: calc(var(--d, 0ms) + 350ms);
 }
 @keyframes fadeUp {
-  from { opacity: 0; transform: translate3d(0, 18px, 0); filter: blur(4px); }
+  from { opacity: 0; transform: translate3d(0, 34px, 0); filter: blur(8px); }
   to { opacity: 1; transform: none; filter: none; }
 }
 
@@ -125,7 +125,7 @@ html.js .reveal.is-visible {
 
 /* Hero stage: tilts up into place like a camera move */
 .stage-enter {
-  animation: stageEnter 1.4s var(--ease-out-expo) 0.65s both;
+  animation: stageEnter 1.8s var(--ease-out-expo) 0.8s both;
   transform-origin: 50% 0%;
 }
 @keyframes stageEnter {
@@ -135,15 +135,15 @@ html.js .reveal.is-visible {
 
 /* Ambient aurora blobs */
 .aurora {
-  animation: aurora 13s ease-in-out infinite alternate;
+  animation: aurora 9s ease-in-out infinite alternate;
 }
 .aurora-slow {
-  animation: aurora 19s ease-in-out infinite alternate-reverse;
+  animation: aurora 13s ease-in-out infinite alternate-reverse;
 }
 @keyframes aurora {
-  0%   { transform: translate3d(-14%, -7%, 0) scale(1); }
-  50%  { transform: translate3d(10%, 9%, 0) scale(1.18); }
-  100% { transform: translate3d(16%, -10%, 0) scale(0.94); }
+  0%   { transform: translate3d(-22%, -12%, 0) scale(1); opacity: 0.75; }
+  50%  { transform: translate3d(16%, 14%, 0) scale(1.28); opacity: 1; }
+  100% { transform: translate3d(24%, -16%, 0) scale(0.9); opacity: 0.8; }
 }
 
 /* Faint engineering grid behind the hero, faded at the edges */
@@ -184,7 +184,7 @@ html.js .reveal.is-visible {
   mask-image: linear-gradient(to right, transparent, #000 10%, #000 90%, transparent);
 }
 .marquee-track {
-  animation: marquee 32s linear infinite;
+  animation: marquee 22s linear infinite;
 }
 .marquee:hover .marquee-track {
   animation-play-state: paused;
@@ -234,7 +234,7 @@ html.js .reveal.is-visible {
   line-height: 1;
   white-space: nowrap;
   box-shadow: 0 0 22px rgba(212, 255, 58, 0.35);
-  animation: saleBadgePulse 1.8s ease-in-out infinite;
+  animation: saleBadgePulse 1.35s ease-in-out infinite;
 }
 .sale-badge::after {
   content: "";
@@ -246,11 +246,23 @@ html.js .reveal.is-visible {
 }
 @keyframes saleBadgePulse {
   0%, 100% { transform: scale(1) rotate(-1deg); }
-  50% { transform: scale(1.07) rotate(1deg); }
+  50% { transform: scale(1.14) rotate(2deg); }
 }
 @keyframes saleBadgeShine {
   0%, 45% { transform: translateX(-130%); }
   75%, 100% { transform: translateX(130%); }
+}
+
+/* Desktop web: make motion unmistakable, not mobile-preview-only */
+@media (min-width: 1024px) {
+  html.js .reveal {
+    transition-duration: 1.35s;
+  }
+  html.js .reveal[data-reveal="up"] { transform: translate3d(0, 72px, 0); filter: blur(12px); }
+  html.js .reveal[data-reveal="scale"] { transform: scale(0.9) translate3d(0, 44px, 0); filter: blur(12px); }
+  html.js .reveal[data-reveal="left"] { transform: translate3d(-72px, 0, 0); }
+  html.js .reveal[data-reveal="right"] { transform: translate3d(72px, 0, 0); }
+  html.js .reveal.is-visible { transform: none; filter: none; }
 }
 
 /* Respect users who prefer less motion */
@@ -266,4 +278,12 @@ html.js .reveal.is-visible {
     transform: none;
     filter: none;
   }
+  /* Keep small continuous brand motion visible even when the OS asks for
+     reduced motion; large entrance/scroll motion above stays disabled. */
+  .sale-badge { animation: saleBadgePulse 1.8s ease-in-out infinite !important; }
+  .sale-badge::after { animation: saleBadgeShine 2.4s ease-in-out infinite !important; }
+  .marquee-track { animation: marquee 32s linear infinite !important; }
+  .aurora { animation: aurora 13s ease-in-out infinite alternate !important; }
+  .aurora-slow { animation: aurora 19s ease-in-out infinite alternate-reverse !important; }
+  .text-shimmer { animation: shimmer 6s linear infinite !important; }
 }

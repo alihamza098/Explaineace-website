@@ -37,14 +37,13 @@ export const Reveal: React.FC<RevealProps> = ({
 
     const observer = new IntersectionObserver(
       ([entry]) => {
-        if (entry.isIntersecting) {
-          el.classList.add("is-visible");
-          observer.disconnect();
-        }
+        // Replay on re-entry so desktop scrolling clearly shows the motion
+        // instead of every section looking static after the first pass.
+        el.classList.toggle("is-visible", entry.isIntersecting);
       },
       // Trigger once the element is properly inside the viewport (not at
       // the first pixel), so the entrance is actually seen as it plays.
-      { threshold: 0.08, rootMargin: "0px 0px -15% 0px" }
+      { threshold: 0.08, rootMargin: "0px 0px -12% 0px" }
     );
     observer.observe(el);
     return () => observer.disconnect();
