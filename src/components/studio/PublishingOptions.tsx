@@ -6,6 +6,7 @@ import {
   PublishingOption,
   campaignPackages,
 } from "@/data/packages";
+import { SaleBadge } from "@/components/SaleBadge";
 
 interface PublishingOptionsProps {
   selectedPublishingId?: PublishingOption["id"];
@@ -30,7 +31,7 @@ export default function PublishingOptions({
     }
   };
 
-  // Sample calendar data for the $848 combination (Product Launch $749 + Launch Publishing $99)
+  // Sample calendar data for the $593 sale combination (Product Launch $524 + Launch Publishing $69; was $848)
   const calendarSchedule = [
     {
       period: "T-3 Days",
@@ -117,14 +118,22 @@ export default function PublishingOptions({
                   </div>
 
                   <div className="flex items-center gap-2">
-                    <span
-                      className={`text-sm font-semibold px-2.5 py-1 rounded-full ${
-                        isSelected
-                          ? "bg-accent-lime text-black"
-                          : "bg-white/[0.06] text-warm-200 border border-white/[0.08]"
-                      }`}
-                    >
-                      {option.priceLabel}
+                    <span className="flex flex-col items-end gap-1">
+                      <span
+                        className={`text-sm font-semibold px-2.5 py-1 rounded-full ${
+                          isSelected
+                            ? "bg-accent-lime text-black"
+                            : "bg-white/[0.06] text-warm-200 border border-white/[0.08]"
+                        }`}
+                      >
+                        {option.priceLabel}
+                      </span>
+                      {option.originalPriceLabel && (
+                        <span className="flex items-center gap-1.5 text-[11px] text-warm-500">
+                          <span className="line-through">{option.originalPriceLabel}</span>
+                          <SaleBadge />
+                        </span>
+                      )}
                     </span>
                     <div
                       className={`w-5 h-5 rounded-full border flex items-center justify-center transition-colors ${
@@ -223,17 +232,18 @@ export default function PublishingOptions({
           </a>
         </div>
 
-        {/* Sample Launch Calendar for the $848 Combination */}
+        {/* Sample Launch Calendar for the $593 Sale Combination */}
         <div className="rounded-3xl border border-white/[0.1] bg-[#0E1015] p-6 sm:p-10 relative overflow-hidden">
           <div className="flex flex-col lg:flex-row lg:items-center justify-between gap-6 pb-8 border-b border-white/[0.08]">
             <div>
               <div className="inline-flex items-center gap-2 text-xs font-mono uppercase tracking-wider text-accent-lime mb-2">
                 <span>Sample Launch Runway</span>
                 <span>•</span>
-                <span>The $848 Package in Practice</span>
+                <span>The $593 Sale Package in Practice</span>
+                <SaleBadge />
               </div>
               <h3 className="text-2xl sm:text-3xl font-bold text-warm-50 font-display">
-                Product Launch ($749) + Launch Publishing ($99)
+                Product Launch ($524, was $749) + Launch Publishing ($69, was $99)
               </h3>
               <p className="mt-2 text-sm sm:text-base text-warm-300 max-w-2xl">
                 3 distinct edits distributed across 2 channels (e.g. X &
@@ -417,10 +427,10 @@ export default function PublishingOptions({
                   3. Total Investment
                 </div>
                 <div className="text-2xl font-bold text-accent-lime mb-1">
-                  $848 USD
+                  $593 USD
                 </div>
                 <p className="text-xs text-warm-300 leading-relaxed">
-                  $749 Product Launch production + $99 launch publishing. No
+                  $524 Product Launch production + $69 launch publishing (30% off; was $848). No
                   hidden platform fees or setup surprise.
                 </p>
               </div>

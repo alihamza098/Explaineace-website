@@ -1,7 +1,8 @@
 export interface PricingTier {
   id: string;
   name: string;
-  price: string;
+  price: string; // sale price
+  originalPrice: string;
   priceUnit?: string;
   discountNote?: string;
   duration: string;
@@ -19,7 +20,8 @@ export const pricingTiers: PricingTier[] = [
   {
     id: "simple-screencast",
     name: "Simple Screencast Tutorial",
-    price: "$195",
+    price: "$137",
+    originalPrice: "$195",
     priceUnit: "per 60 seconds",
     discountNote: "Inbox / DM for special discounts on longer projects & batch video orders",
     duration: "60 seconds base (scales per min)",
@@ -37,12 +39,13 @@ export const pricingTiers: PricingTier[] = [
     ],
     turnaround: "24 – 48 Hours",
     revisions: "2 Rounds included",
-    ctaText: "Get $195 Screencast",
+    ctaText: "Get $137 Screencast",
   },
   {
     id: "fancy-saas-explainer",
     name: "Fancy SaaS Explainer",
-    price: "$349",
+    price: "$244",
+    originalPrice: "$349",
     priceUnit: "per 60 seconds",
     popular: true,
     badge: "Most Popular",
@@ -62,12 +65,13 @@ export const pricingTiers: PricingTier[] = [
     ],
     turnaround: "48 – 72 Hours",
     revisions: "2 Rounds included",
-    ctaText: "Order $349 Walkthrough",
+    ctaText: "Order $244 Walkthrough",
   },
   {
     id: "ai-product-ugc-ads",
     name: "AI Product & UGC Ads",
-    price: "$200 – $300",
+    price: "$140 – $210",
+    originalPrice: "$200 – $300",
     priceUnit: "per short ad video",
     badge: "New & High CTR",
     duration: "15s – 60s short-form ad",
@@ -91,7 +95,8 @@ export const pricingTiers: PricingTier[] = [
   {
     id: "custom-ui-motion-explainer",
     name: "Custom UI Motion Explainer",
-    price: "$1,200 – $1,800",
+    price: "$840 – $1,260",
+    originalPrice: "$1,200 – $1,800",
     priceUnit: "per project (scope-dependent)",
     badge: "Enterprise Launches",
     duration: "60s – 90s+ custom scope",
@@ -118,7 +123,7 @@ export const pricingTiers: PricingTier[] = [
 export const pricingFaqs = [
   {
     q: "How does your pricing work?",
-    a: "We offer transparent, upfront pricing: campaign packages from $449, which bundle your launch film with social edits for every screen. Single-video rates are $195 per 60s for simple screencasts, $349 per 60s for fancy SaaS walkthroughs with dynamic zooms, $200–$300 per short AI product/UGC ad, and $1,200–$1,800 for custom UI motion graphics explainers. Longer projects and batch orders qualify for special volume discounts—simply inbox us to discuss!",
+    a: "Everything is currently 30% off: campaign packages from $314 (was $449), which bundle your launch film with social edits for every screen. Single-video sale rates are $137 per 60s for simple screencasts (was $195), $244 per 60s for fancy SaaS walkthroughs with dynamic zooms (was $349), $140–$210 per short AI product/UGC ad (was $200–$300), and $840–$1,260 for custom UI motion graphics explainers (was $1,200–$1,800). Longer projects and batch orders qualify for special volume discounts—simply inbox us to discuss!",
   },
   {
     q: "Can I get a discount on longer or multi-video projects?",

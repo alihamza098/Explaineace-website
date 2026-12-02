@@ -1,7 +1,8 @@
 export interface CampaignPackage {
   id: "feature-demo" | "product-launch" | "launch-onboarding";
   name: string;
-  price: number;
+  price: number; // original price before the 30% sale
+  salePrice: number;
   featured?: boolean;
   badge?: string;
   tagline: string;
@@ -19,8 +20,10 @@ export interface CampaignPackage {
 export interface PublishingOption {
   id: "self" | "launch" | "monthly";
   name: string;
-  priceLabel: string;
-  priceValue: number;
+  priceLabel: string; // sale price label
+  originalPriceLabel?: string;
+  priceValue: number; // sale price value
+  originalPriceValue?: number;
   billingType: "included" | "one-time" | "recurring";
   summary: string;
   includedDetails: string[];
@@ -32,6 +35,7 @@ export const campaignPackages: CampaignPackage[] = [
     id: "feature-demo",
     name: "Feature Demo",
     price: 449,
+    salePrice: 314,
     tagline: "For a team releasing one feature or teaching one workflow.",
     idealFor: "Feature releases, help-center hero guides, and focused product updates.",
     turnaround: "2–5 business days",
@@ -54,6 +58,7 @@ export const campaignPackages: CampaignPackage[] = [
     id: "product-launch",
     name: "Product Launch",
     price: 749,
+    salePrice: 524,
     featured: true,
     badge: "Featured",
     tagline: "For a founder preparing a launch or major release.",
@@ -82,6 +87,7 @@ export const campaignPackages: CampaignPackage[] = [
     id: "launch-onboarding",
     name: "Launch + Onboarding",
     price: 1199,
+    salePrice: 839,
     badge: "Complete System",
     tagline: "For a team that needs to introduce the product and teach new users how to get started.",
     idealFor: "Full product launch campaigns, self-serve onboarding funnels, and activation series.",
@@ -128,8 +134,10 @@ export const publishingOptions: PublishingOption[] = [
   {
     id: "launch",
     name: "Publish our launch",
-    priceLabel: "+$99 once",
-    priceValue: 99,
+    priceLabel: "+$69 once",
+    originalPriceLabel: "+$99 once",
+    priceValue: 69,
+    originalPriceValue: 99,
     billingType: "one-time",
     summary: "Up to 6 organic placements across 2 agreed accounts over 2 weeks, adapted copy, approval calendar, scheduling, and live links.",
     includedDetails: [
@@ -143,8 +151,10 @@ export const publishingOptions: PublishingOption[] = [
   {
     id: "monthly",
     name: "Manage monthly posting",
-    priceLabel: "+$199/month",
-    priceValue: 199,
+    priceLabel: "+$139/month",
+    originalPriceLabel: "+$199/month",
+    priceValue: 139,
+    originalPriceValue: 199,
     billingType: "recurring",
     summary: "Up to 10 organic placements per month across 2 agreed accounts, a calendar, scheduling, and a performance summary using approved assets.",
     includedDetails: [
@@ -180,9 +190,9 @@ export function calculateEstimate(
     return {
       pkg,
       pub,
-      totalOneTime: pkg.price,
+      totalOneTime: pkg.salePrice,
       monthlyRecurring: 0,
-      displayTotal: `$${pkg.price} one time`,
+      displayTotal: `$${pkg.salePrice} one time`,
     };
   }
 
@@ -190,9 +200,9 @@ export function calculateEstimate(
     return {
       pkg,
       pub,
-      totalOneTime: pkg.price + pub.priceValue,
+      totalOneTime: pkg.salePrice + pub.priceValue,
       monthlyRecurring: 0,
-      displayTotal: `$${pkg.price + pub.priceValue} one time`,
+      displayTotal: `$${pkg.salePrice + pub.priceValue} one time`,
     };
   }
 
@@ -200,8 +210,8 @@ export function calculateEstimate(
   return {
     pkg,
     pub,
-    totalOneTime: pkg.price,
+    totalOneTime: pkg.salePrice,
     monthlyRecurring: pub.priceValue,
-    displayTotal: `$${pkg.price} production + $${pub.priceValue}/month`,
+    displayTotal: `$${pkg.salePrice} production + $${pub.priceValue}/month`,
   };
 }

@@ -19,14 +19,14 @@ import { siteConfig } from "@/data/siteConfig";
 export const metadata: Metadata = {
   title: "Screencast Video Production Service",
   description:
-    "Screencast video production for software tutorials, SOPs & help centers. Studio audio, pure clarity. Packages from $449; single 60s screencast $195.",
+    "Screencast video production for software tutorials, SOPs & help centers. Studio audio, pure clarity. Packages from $314; single 60s screencast $137.",
   alternates: {
     canonical: "https://explainerace.com/services/screencast-tutorials",
   },
   openGraph: {
     title: "Screencast Video Production Service | EXPLAINERACE",
     description:
-      "Screencast video production for software tutorials, SOPs & help centers. Studio audio, pure clarity. Packages from $449; single 60s screencast $195.",
+      "Screencast video production for software tutorials, SOPs & help centers. Studio audio, pure clarity. Packages from $314; single 60s screencast $137.",
     url: "https://explainerace.com/services/screencast-tutorials",
     type: "website",
     images: [
@@ -42,7 +42,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "Screencast Video Production Service | EXPLAINERACE",
     description:
-      "Screencast video production for software tutorials, SOPs & help centers. Studio audio, pure clarity. Packages from $449; single 60s screencast $195.",
+      "Screencast video production for software tutorials, SOPs & help centers. Studio audio, pure clarity. Packages from $314; single 60s screencast $137.",
     images: ["https://img.youtube.com/vi/0QOVOmNEFME/hqdefault.jpg"],
   },
 };
@@ -54,7 +54,7 @@ const faqs = [
   },
   {
     q: "How much does a simple screencast tutorial cost?",
-    a: "Most clients launch with a campaign package from $449, which includes the video plus social edits in 16:9, 1:1 and 9:16. A single 60-second screencast on its own is $195, including 1080p/4K high-res recording, essential zooms on key input fields, audio leveling, and commercial rights. Volume batch discounts are available for libraries of 5+ videos.",
+    a: "Most clients launch with a campaign package from $314, which includes the video plus social edits in 16:9, 1:1 and 9:16. A single 60-second screencast on its own is $137, including 1080p/4K high-res recording, essential zooms on key input fields, audio leveling, and commercial rights. Volume batch discounts are available for libraries of 5+ videos.",
   },
   {
     q: "How fast is turnaround for screencast video projects?",
@@ -128,7 +128,7 @@ export default function ScreencastTutorialsPage() {
               Screencast Video Production Service
             </h1>
             <p className="mt-5 text-base sm:text-lg text-slate-300 leading-relaxed max-w-3xl">
-              Clear, straightforward screencast video tutorials with zero visual fluff. Built specifically for SaaS customer support libraries, internal SOPs, user onboarding checklists, and feature walkthroughs — as a single video at $195 per 60 seconds, or inside a campaign package from $449.
+              Clear, straightforward screencast video tutorials with zero visual fluff. Built specifically for SaaS customer support libraries, internal SOPs, user onboarding checklists, and feature walkthroughs — as a single video at $137 per 60 seconds, or inside a campaign package from $314.
             </p>
           </div>
 
@@ -202,11 +202,11 @@ export default function ScreencastTutorialsPage() {
                   Single Video · Screencast
                 </span>
                 <div className="space-y-1">
-                  <div className="text-4xl font-extrabold text-white">$195</div>
+                  <div className="text-4xl font-extrabold text-white">$137 <span className="text-lg text-slate-500 line-through">$195</span></div>
                   <div className="text-xs text-slate-400">single video · per 60 seconds</div>
                 </div>
                 <p className="text-xs text-slate-300 leading-relaxed">
-                  Fast, clean screencast tutorial video with crisp screen recording, synchronized studio narration, and essential input zooms. Campaign packages from $449 include it plus social edits for every screen.
+                  Fast, clean screencast tutorial video with crisp screen recording, synchronized studio narration, and essential input zooms. Campaign packages from $314 include it plus social edits for every screen.
                 </p>
 
                 <div className="space-y-2 pt-2 border-t border-white/[0.06]">
@@ -237,7 +237,7 @@ export default function ScreencastTutorialsPage() {
                     href="/contact?package=Simple%20Screencast%20Tutorial"
                     className="w-full py-3 px-4 rounded-xl bg-accent-lime hover:bg-accent-limeHover text-xs font-semibold text-black flex items-center justify-center gap-2 shadow-glow transition-all"
                   >
-                    <span>Order $195 Screencast</span>
+                    <span>Order $137 Screencast</span>
                     <ArrowRight className="w-4 h-4" />
                   </Link>
                   <Link

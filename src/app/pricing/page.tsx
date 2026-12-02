@@ -19,20 +19,21 @@ import { WhatsAppIcon, UpworkIcon } from "@/components/Icons";
 import { PricingCalculator } from "@/components/PricingCalculator";
 import CampaignPackages from "@/components/studio/CampaignPackages";
 import PublishingOptions from "@/components/studio/PublishingOptions";
+import { SaleBadge } from "@/components/SaleBadge";
 
 export const metadata: Metadata = {
   title: {
-    absolute: "Explainer Video Cost & Pricing from $449 | ExplainerAce",
+    absolute: "Explainer Video Cost & Pricing from $314 | ExplainerAce",
   },
   description:
-    "How much does an explainer video cost? Campaign packages from $449, single 60s videos from $195 — transparent rates, 2–5 day turnaround.",
+    "How much does an explainer video cost? 30% off everything: campaign packages from $314, single 60s videos from $137 — transparent rates, 2–5 day turnaround.",
   alternates: {
     canonical: "https://explainerace.com/pricing",
   },
   openGraph: {
-    title: "Explainer Video Cost & Pricing from $449 | ExplainerAce",
+    title: "Explainer Video Cost & Pricing from $314 | ExplainerAce",
     description:
-      "How much does an explainer video cost? Campaign packages from $449, single 60s videos from $195 — transparent rates, 2–5 day turnaround.",
+      "How much does an explainer video cost? 30% off everything: campaign packages from $314, single 60s videos from $137 — transparent rates, 2–5 day turnaround.",
     url: "https://explainerace.com/pricing",
     type: "website",
     images: [
@@ -46,9 +47,9 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Explainer Video Cost & Pricing from $449 | ExplainerAce",
+    title: "Explainer Video Cost & Pricing from $314 | ExplainerAce",
     description:
-      "How much does an explainer video cost? Campaign packages from $449, single 60s videos from $195 — transparent rates, 2–5 day turnaround.",
+      "How much does an explainer video cost? 30% off everything: campaign packages from $314, single 60s videos from $137 — transparent rates, 2–5 day turnaround.",
     images: ["https://img.youtube.com/vi/ruSnnvafJdc/maxresdefault.jpg"],
   },
 };
@@ -86,6 +87,7 @@ export default function PricingPage() {
             <div className="inline-flex items-center gap-2 px-3.5 py-1 rounded-full bg-white/[0.04] border border-white/[0.1] text-accent-lime text-xs font-mono uppercase tracking-wider mb-4">
               <Sparkles className="w-3.5 h-3.5 text-accent-lime" />
               <span>Pricing</span>
+              <SaleBadge />
             </div>
             <h1 className="text-4xl sm:text-5xl lg:text-6xl font-extrabold tracking-tight text-warm-50 font-display">
               Explainer video pricing: campaign packages &amp; single-video rates
@@ -101,7 +103,7 @@ export default function PricingPage() {
               <a href="#faq" className="px-3 py-1.5 rounded-full bg-white/[0.05] hover:bg-white/[0.1] text-warm-200 hover:text-white border border-white/[0.08] transition-colors">FAQ</a>
             </nav>
             <p className="mt-4 text-base sm:text-lg text-warm-300 leading-relaxed max-w-2xl mx-auto">
-              Complete video systems from $449 — or a single video from $195. Every price includes 100% commercial broadcast rights.
+              30% off everything: complete video systems from $314 (was $314) — or a single video from $137 (was $137). Every price includes 100% commercial broadcast rights.
             </p>
           </div>
         </div>
@@ -195,10 +197,12 @@ export default function PricingPage() {
 
                       {/* Price Display */}
                       <div className="my-6 pb-6 border-b border-white/[0.08] space-y-1.5">
-                        <div className="flex items-baseline gap-1.5 flex-wrap">
+                        <div className="flex items-center gap-2 flex-wrap">
                           <span className="text-2xl sm:text-3xl font-extrabold text-warm-50 tracking-tight font-mono">
                             {tier.price}
                           </span>
+                          <span className="text-base font-bold text-warm-500 line-through font-mono">{tier.originalPrice}</span>
+                          <SaleBadge />
                           {tier.priceUnit && (
                             <span className="text-xs text-warm-400 font-medium">
                               {tier.priceUnit}
@@ -284,7 +288,7 @@ export default function PricingPage() {
               })}
             </div>
             <p className="mt-8 text-center text-sm text-warm-300">
-              If you need the social cuts too, the $449 package is $100 more.
+              If you need the social cuts too, the $314 sale package is $70 more than a $244 walkthrough.
             </p>
           </div>
         </section>

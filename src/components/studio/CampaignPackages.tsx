@@ -4,6 +4,7 @@ import React from "react";
 import { Check, Clock, Sparkles, ArrowRight, ShieldCheck, FileVideo, Layers } from "lucide-react";
 import { campaignPackages, CampaignPackage, packageInclusionsNote } from "@/data/packages";
 import { Reveal } from "@/components/motion/Reveal";
+import { SaleBadge } from "@/components/SaleBadge";
 
 interface CampaignPackagesProps {
   onSelectPackage?: (pkgId: CampaignPackage["id"]) => void;
@@ -40,7 +41,8 @@ export const CampaignPackages: React.FC<CampaignPackagesProps> = ({
         <div className="text-center max-w-3xl mx-auto mb-14 sm:mb-20">
           <div className="inline-flex items-center gap-2 px-3.5 py-1 rounded-full bg-white/[0.04] border border-white/[0.08] text-xs font-semibold text-[#D4FF3A] uppercase tracking-wider mb-4">
             <Sparkles className="w-3.5 h-3.5" />
-            <span>Introductory Studio Packages</span>
+            <span>Studio Packages</span>
+            <SaleBadge />
           </div>
 
           <h2 className="text-3xl sm:text-5xl lg:text-6xl font-extrabold text-[#FAF8F5] tracking-tight">
@@ -116,12 +118,14 @@ export const CampaignPackages: React.FC<CampaignPackagesProps> = ({
 
                   {/* Price */}
                   <div className="my-6 pb-6 border-b border-white/[0.08] space-y-1.5">
-                    <div className="flex items-baseline gap-1">
+                    <div className="flex items-center gap-2 flex-wrap">
                       <span className="text-4xl sm:text-5xl font-black text-white tracking-tight">
-                        ${pkg.price}
+                        ${pkg.salePrice}
                       </span>
-                      <span className="text-xs text-slate-400 font-medium">USD one time</span>
+                      <span className="text-lg font-bold text-slate-500 line-through">${pkg.price}</span>
+                      <SaleBadge />
                     </div>
+                    <div className="text-xs text-slate-400 font-medium">USD one time · 30% off</div>
 
                     {/* Plain Language Metric: 1 launch film · 3 social edits · 3 formats per edit */}
                     <div className="pt-2">

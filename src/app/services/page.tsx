@@ -19,14 +19,14 @@ import { CTA } from "@/components/CTA";
 export const metadata: Metadata = {
   title: "Video Services for SaaS & Software Teams",
   description:
-    "SaaS walkthroughs, screencast tutorials, mobile app demos, and AI UGC ads. Campaign packages from $449; single videos from $195.",
+    "SaaS walkthroughs, screencast tutorials, mobile app demos, and AI UGC ads. Campaign packages from $314; single videos from $137.",
   alternates: {
     canonical: "https://explainerace.com/services",
   },
   openGraph: {
     title: "Video Services for SaaS & Software Teams | EXPLAINERACE",
     description:
-      "SaaS walkthroughs, screencast tutorials, mobile app demos, and AI UGC ads. Campaign packages from $449; single videos from $195.",
+      "SaaS walkthroughs, screencast tutorials, mobile app demos, and AI UGC ads. Campaign packages from $314; single videos from $137.",
     url: "https://explainerace.com/services",
     type: "website",
     images: [
@@ -42,7 +42,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "Video Services for SaaS & Software Teams | EXPLAINERACE",
     description:
-      "SaaS walkthroughs, screencast tutorials, mobile app demos, and AI UGC ads. Campaign packages from $449; single videos from $195.",
+      "SaaS walkthroughs, screencast tutorials, mobile app demos, and AI UGC ads. Campaign packages from $314; single videos from $137.",
     images: ["https://img.youtube.com/vi/M5CJdH4k8wU/maxresdefault.jpg"],
   },
 };
@@ -53,7 +53,7 @@ const serviceCards = [
     slug: "/services/saas-walkthrough-video",
     icon: MonitorPlay,
     badge: "Most Popular",
-    price: "Single video · $349 / 60s",
+    price: "Single video · $244 / 60s · 30% OFF",
     description:
       "Turn complex platforms into intuitive, high-converting video walkthroughs with 3D camera zooms, stabilized cursor tracks, spotlight framing, and studio voiceover narration.",
     keywords: "SaaS walkthrough video service, SaaS product demo video service",
@@ -69,7 +69,7 @@ const serviceCards = [
     slug: "/services/screencast-tutorials",
     icon: Video,
     badge: "Fast 24-48h Delivery",
-    price: "Single video · $195 / 60s",
+    price: "Single video · $137 / 60s · 30% OFF",
     description:
       "Clear, straightforward screen recording tutorials without fancy animations. Focused on pure instructional clarity, ease of following, and rapid turnaround for help academies and SOPs.",
     keywords: "Screencast video production service, screencast video service",
@@ -85,7 +85,7 @@ const serviceCards = [
     slug: "/services/app-demo-video",
     icon: Smartphone,
     badge: "iOS & Android",
-    price: "Single video · from $349",
+    price: "Single video · from $244 · 30% OFF",
     description:
       "Flawless screen demonstrations for iOS, Android, and responsive web applications with realistic touch interactions, 3D device framing, and App Store preview sizing.",
     keywords: "App demo video service, mobile app promo video service",
@@ -101,7 +101,7 @@ const serviceCards = [
     slug: "/services/ai-ugc-ads",
     icon: Bot,
     badge: "Paid Social Creative",
-    price: "$200 – $300 / ad",
+    price: "$140 – $210 / ad · 30% OFF",
     description:
       "High-converting short-form ad creatives combining hyper-realistic AI avatars, dynamic product motion, viral hooks, and native social kinetic captions for TikTok, Meta Reels, and Shorts.",
     keywords: "Human-first creative testing, rapid ad hook iterations",
@@ -116,8 +116,8 @@ const serviceCards = [
     title: "Explainer Video Production Service",
     slug: "/services/explainer-video-production",
     icon: Clapperboard,
-    badge: "Single video · $349 / 60s",
-    price: "Single video · $349 / 60s",
+    badge: "Single video · $244 / 60s · 30% OFF",
+    price: "Single video · $244 / 60s · 30% OFF",
     description:
       "A 60 to 90 second animated explainer that makes one product or idea simple: script, storyboard, animation, studio voiceover, and captions, delivered in 48 to 72 hours.",
     keywords: "Explainer video production service, animated explainer video service",
@@ -125,7 +125,7 @@ const serviceCards = [
       "Script and storyboard approved before animation starts",
       "2D animation, motion graphics, or screencast hybrid",
       "Studio voiceover narration & captions included",
-      "Single-video rate $349 with 2 revision rounds & full rights",
+      "Single-video rate $244 with 2 revision rounds & full rights",
     ],
   },
 ];
@@ -143,7 +143,7 @@ export default function ServicesPage() {
             Video Services for SaaS & Software Teams
           </h1>
           <p className="mt-4 text-base sm:text-lg text-slate-300 leading-relaxed">
-            Campaign packages from $449 bundle your launch film with social edits for every screen — or order a single video from $195. Whether you need a high-converting homepage product walkthrough, an onboarding screencast series, a mobile app demo, or high-velocity AI UGC ads, there is a format built for it.
+            Campaign packages from $314 bundle your launch film with social edits for every screen — or order a single video from $137. Whether you need a high-converting homepage product walkthrough, an onboarding screencast series, a mobile app demo, or high-velocity AI UGC ads, there is a format built for it.
           </p>
         </div>
 

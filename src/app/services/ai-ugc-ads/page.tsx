@@ -19,14 +19,14 @@ import { siteConfig } from "@/data/siteConfig";
 export const metadata: Metadata = {
   title: "AI UGC & Product Ads",
   description:
-    "High-converting AI UGC video ads and AI product videos for SaaS, apps, and digital brands. Hyper-realistic presenters & dynamic product motion from $200/ad.",
+    "High-converting AI UGC video ads and AI product videos for SaaS, apps, and digital brands. Hyper-realistic presenters & dynamic product motion from $140/ad.",
   alternates: {
     canonical: "https://explainerace.com/services/ai-ugc-ads",
   },
   openGraph: {
     title: "AI UGC & Product Ads | EXPLAINERACE",
     description:
-      "High-converting AI UGC video ads and AI product videos for SaaS, apps, and digital brands. Hyper-realistic presenters & dynamic product motion from $200/ad.",
+      "High-converting AI UGC video ads and AI product videos for SaaS, apps, and digital brands. Hyper-realistic presenters & dynamic product motion from $140/ad.",
     url: "https://explainerace.com/services/ai-ugc-ads",
     type: "website",
     images: [
@@ -42,7 +42,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "AI UGC & Product Ads | EXPLAINERACE",
     description:
-      "High-converting AI UGC video ads and AI product videos for SaaS, apps, and digital brands. Hyper-realistic presenters & dynamic product motion from $200/ad.",
+      "High-converting AI UGC video ads and AI product videos for SaaS, apps, and digital brands. Hyper-realistic presenters & dynamic product motion from $140/ad.",
     images: ["https://img.youtube.com/vi/fQ7YXzamRvQ/maxresdefault.jpg"],
   },
 };
@@ -54,7 +54,7 @@ const faqs = [
   },
   {
     q: "How much do AI UGC and AI product videos cost?",
-    a: "Our AI product and UGC ads are priced transparently at $200 to $300 per short video ad (typically 30 to 60 seconds). We also offer volume package discounts when testing multiple opening hook variations for paid ad campaigns.",
+    a: "Our AI product and UGC ads are priced transparently at $140 to $210 per short video ad (typically 30 to 60 seconds). We also offer volume package discounts when testing multiple opening hook variations for paid ad campaigns.",
   },
   {
     q: "Can we split-test multiple 3-second opening hook variations?",
@@ -146,7 +146,7 @@ export default function AiUgcAdsPage() {
                   Lifestyle influencers struggle to understand complex technical software interfaces. They miss script cues, fumble feature terminology, demand high talent fees ($1,500–$3,000 per video), and take 3 to 5 weeks to deliver a single draft that still requires painful reshoots. By the time the video launches, your ad creative testing momentum is dead.
                 </p>
                 <p>
-                  Our <strong>AI UGC & Product Ad video service</strong> gives performance marketing teams an unfair advantage. We produce studio-quality, high-converting short ads in 48 to 72 hours at an accessible rate of $200 to $300 per ad. You get 100% script precision, zero talent drama, and the freedom to test multiple opening angles simultaneously.
+                  Our <strong>AI UGC & Product Ad video service</strong> gives performance marketing teams an unfair advantage. We produce studio-quality, high-converting short ads in 48 to 72 hours at an accessible rate of $140 to $210 per ad. You get 100% script precision, zero talent drama, and the freedom to test multiple opening angles simultaneously.
                 </p>
               </section>
 
@@ -202,7 +202,7 @@ export default function AiUgcAdsPage() {
                   AI Product & UGC Ad Rate
                 </span>
                 <div className="space-y-1">
-                  <div className="text-4xl font-extrabold text-white">$200 – $300</div>
+                  <div className="text-4xl font-extrabold text-white">$140 – $210 <span className="text-lg text-slate-500 line-through">$200 – $300</span></div>
                   <div className="text-xs text-slate-400">per short ad video (30s – 60s)</div>
                 </div>
                 <p className="text-xs text-slate-300 leading-relaxed">

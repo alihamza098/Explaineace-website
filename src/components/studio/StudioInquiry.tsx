@@ -9,6 +9,7 @@ import {
   calculateEstimate,
   packageInclusionsNote,
 } from "@/data/packages";
+import { SaleBadge } from "@/components/SaleBadge";
 
 interface StudioInquiryProps {
   initialPackage?: CampaignPackage["id"];
@@ -70,7 +71,7 @@ I'd like to get an explainer / product film produced with ExplainerAce.
 
 PROJECT DETAILS:
 - Product Name / URL: ${productNameOrUrl || "[Provide link]"}
-- Package: ${estimate.pkg.name} ($${estimate.pkg.price})
+- Package: ${estimate.pkg.name} ($${estimate.pkg.salePrice}, 30% off; was $${estimate.pkg.price})
 - Publishing Preference: ${estimate.pub.name} (${estimate.pub.priceLabel})
 - Calculated Estimate: ${estimate.displayTotal}
 - Primary Takeaway / Goal: ${mainTakeaway || "[What viewers should understand]"}
@@ -110,7 +111,7 @@ Looking forward to hearing from you.`;
 
     const fullMessage = `
 --- CAMPAIGN INQUIRY DETAILS ---
-Package Selected: ${estimate.pkg.name} ($${estimate.pkg.price})
+Package Selected: ${estimate.pkg.name} ($${estimate.pkg.salePrice}, 30% off; was $${estimate.pkg.price})
 Publishing Option: ${estimate.pub.name} (${estimate.pub.priceLabel})
 Total Estimate: ${estimate.displayTotal}
 Turnaround: ${estimate.pkg.turnaround}
@@ -302,7 +303,8 @@ Inclusions:
                         >
                           <div className="text-xs font-bold">{pkg.name}</div>
                           <div className="font-mono text-xs text-accent-lime mt-1">
-                            ${pkg.price}
+                            ${pkg.salePrice}{" "}
+                            <span className="text-warm-500 line-through">${pkg.price}</span>
                           </div>
                         </button>
                       ))}
@@ -332,6 +334,9 @@ Inclusions:
                           </div>
                           <div className="font-mono text-xs text-warm-300 mt-1">
                             {pub.priceLabel}
+                            {pub.originalPriceLabel && (
+                              <span className="text-warm-500 line-through"> {pub.originalPriceLabel}</span>
+                            )}
                           </div>
                         </button>
                       ))}
@@ -522,8 +527,9 @@ Inclusions:
             <div className="lg:col-span-5 lg:self-stretch">
               <div className="lg:sticky lg:top-32 rounded-3xl bg-[#0E1015] border border-white/[0.1] p-6 sm:p-7 space-y-5">
                 <div>
-                  <div className="text-xs font-mono uppercase tracking-wider text-accent-lime mb-1">
-                    Live Transparent Estimate
+                  <div className="flex items-center gap-2 text-xs font-mono uppercase tracking-wider text-accent-lime mb-1">
+                    <span>Live Transparent Estimate</span>
+                    <SaleBadge />
                   </div>
                   <h3 className="text-xl sm:text-2xl font-bold text-warm-50 font-display">
                     Campaign Summary
@@ -543,7 +549,8 @@ Inclusions:
                       </div>
                     </div>
                     <div className="font-mono font-bold text-warm-100 text-right">
-                      ${estimate.pkg.price}
+                      ${estimate.pkg.salePrice}{" "}
+                      <span className="text-warm-500 line-through">${estimate.pkg.price}</span>
                     </div>
                   </div>
 
@@ -559,6 +566,9 @@ Inclusions:
                     </div>
                     <div className="font-mono font-bold text-warm-100 text-right whitespace-nowrap">
                       {estimate.pub.priceLabel}
+                      {estimate.pub.originalPriceLabel && (
+                        <span className="block text-[11px] text-warm-500 line-through">{estimate.pub.originalPriceLabel}</span>
+                      )}
                     </div>
                   </div>
 

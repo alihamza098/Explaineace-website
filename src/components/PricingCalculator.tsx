@@ -13,6 +13,7 @@ import {
   Flame,
 } from "lucide-react";
 import { WhatsAppIcon } from "@/components/Icons";
+import { SaleBadge } from "@/components/SaleBadge";
 
 interface ServiceOption {
   id: string;
@@ -108,16 +109,18 @@ export const PricingCalculator: React.FC = () => {
   const activeDuration =
     DURATION_STEPS.find((d) => d.sec === durationSec) || DURATION_STEPS[1];
 
-  // Base calculated price
-  const singleVideoPrice = Math.round(
+  // Base calculated price, with 30% off everything
+  const originalSingleVideoPrice = Math.round(
     activeService.baseRatePerMin * activeDuration.multiplier
   );
+  const singleVideoPrice = Math.round(originalSingleVideoPrice * 0.7);
 
-  // Discount logic: 3+ videos get 10% off, 5+ get 15% off
+  // Batch discount stacks on the sale price: 3+ videos 10% off, 5+ 15% off
   const discountRate = batchCount >= 5 ? 0.15 : batchCount >= 3 ? 0.1 : 0;
+  const originalTotal = originalSingleVideoPrice * batchCount;
   const rawTotal = singleVideoPrice * batchCount;
   const finalPrice = Math.round(rawTotal * (1 - discountRate));
-  const savings = rawTotal - finalPrice;
+  const savings = originalTotal - finalPrice;
 
   // Turnaround adjustment
   const turnaroundText =
@@ -136,12 +139,13 @@ export const PricingCalculator: React.FC = () => {
         <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-brand-500/10 border border-brand-500/20 text-brand-300 text-xs font-semibold uppercase tracking-wider mb-3">
           <Calculator className="w-3.5 h-3.5 text-accent-cyan" />
           <span>Interactive Price &amp; Timeline Estimator</span>
+          <SaleBadge />
         </div>
         <h2 className="text-2xl sm:text-3xl lg:text-4xl font-extrabold text-white tracking-tight">
           Calculate Your Exact Video Investment
         </h2>
         <p className="mt-2 text-sm text-slate-300">
-          Pick your preferred video style, adjust the target duration, and see real-time pricing with bulk discounts.
+          Pick your preferred video style, adjust the target duration, and see real-time sale pricing — 30% off everything, plus bulk discounts.
         </p>
       </div>
 
@@ -182,7 +186,8 @@ export const PricingCalculator: React.FC = () => {
                       {serv.name}
                     </h3>
                     <p className="text-[11px] text-slate-400 mt-0.5">
-                      Starting at ${serv.baseRatePerMin}/60s
+                      Sale ${Math.round(serv.baseRatePerMin * 0.7)}/60s{" "}
+                      <span className="line-through">${serv.baseRatePerMin}</span>
                     </p>
                   </button>
                 );
@@ -299,19 +304,19 @@ export const PricingCalculator: React.FC = () => {
               <span className="text-[11px] font-bold uppercase tracking-wider text-slate-400 block mb-1">
                 Estimated Project Total
               </span>
-              <div className="flex items-baseline gap-2">
+              <div className="flex items-center gap-2 flex-wrap">
                 <span className="text-4xl sm:text-5xl font-extrabold text-white tracking-tight">
                   ${finalPrice}
                 </span>
-                <span className="text-xs text-slate-400 font-medium">
-                  USD (Flat fee)
-                </span>
+                <span className="text-lg font-bold text-slate-500 line-through">${originalTotal}</span>
+                <SaleBadge />
               </div>
+              <div className="text-xs text-slate-400 font-medium mt-1">USD (Flat fee) · 30% off applied</div>
 
               {savings > 0 && (
                 <p className="mt-1 text-xs text-emerald-400 font-semibold flex items-center gap-1">
                   <CheckCircle2 className="w-3.5 h-3.5 text-emerald-400" />
-                  <span>You save ${savings} with batch pricing!</span>
+                  <span>You save ${savings} with the 30% sale{discountRate > 0 ? " + batch pricing" : ""}!</span>
                 </p>
               )}
             </div>

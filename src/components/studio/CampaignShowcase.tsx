@@ -440,7 +440,7 @@ export const CampaignShowcase: React.FC = () => {
             href="#packages"
             className="inline-flex items-center gap-2 text-sm font-semibold text-[#D4FF3A] hover:text-[#C2F028] transition-colors group"
           >
-            <span>See it as a package — from $449</span>
+            <span>See it as a package — from $314 · 30% OFF</span>
             <ArrowRight className="w-4 h-4 group-hover:translate-x-1 transition-transform" />
           </a>
         </div>

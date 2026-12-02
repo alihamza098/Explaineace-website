@@ -151,13 +151,13 @@ export default function StudioPageContent() {
         </div>
       </section>
 
-      {/* 4. Campaign Packages ($449, $749 Featured, $1,199) */}
+      {/* 4. Campaign Packages sale ($314, $524 Featured, $839; was $449/$749/$1,199) */}
       <CampaignPackages
         selectedPackageId={selectedPackage}
         onSelectPackage={handleSelectPackage}
       />
 
-      {/* 5. Who hits publish? Optional publishing + Sample $848 Runway Calendar ($749 Product Launch + $99 Launch Publishing) */}
+      {/* 5. Who hits publish? Optional publishing + Sample $593 sale Runway Calendar ($524 Product Launch + $69 Launch Publishing; was $848) */}
       <PublishingOptions
         selectedPublishingId={selectedPublishing}
         onSelectPublishing={handleSelectPublishing}

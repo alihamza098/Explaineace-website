@@ -27,7 +27,7 @@ const CARDS: CategoryCard[] = [
     title: "AI UGC & Product Ads",
     description:
       "High-converting short ads featuring hyper-realistic AI creators, kinetic captions, and product motion for TikTok, Reels, & Shorts.",
-    priceTag: "$200 – $300 / ad",
+    priceTag: "$140 – $210 / ad · 30% OFF",
     icon: Bot,
     filterSlug: "AI UGC & Product Ads",
   },
@@ -35,7 +35,7 @@ const CARDS: CategoryCard[] = [
     title: "Fancy SaaS Walkthroughs",
     description:
       "Polished platform tours with dynamic 3D focal zooms, cursor smoothing, click ripples, and spotlight UI framing.",
-    priceTag: "Single video · $349 / 60s",
+    priceTag: "Single video · $244 / 60s · 30% OFF",
     icon: Layers,
     filterSlug: "SaaS",
   },
@@ -43,7 +43,7 @@ const CARDS: CategoryCard[] = [
     title: "Simple Screencast Tutorials",
     description:
       "Clean, high-definition screen recording tutorials without fancy animations. Focused on pure instruction and fast delivery.",
-    priceTag: "Single video · $195 / 60s",
+    priceTag: "Single video · $137 / 60s · 30% OFF",
     icon: Video,
     filterSlug: "Tutorials",
   },
@@ -51,7 +51,7 @@ const CARDS: CategoryCard[] = [
     title: "Custom UI Motion Explainers",
     description:
       "Bespoke SaaS explainers featuring custom 2D/3D vector UI recreations, abstract flows, and cinematic animations.",
-    priceTag: "$1,200 – $1,800 / scope",
+    priceTag: "$840 – $1,260 / scope · 30% OFF",
     icon: Sparkles,
     filterSlug: "Explainers",
   },

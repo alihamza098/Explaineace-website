@@ -21,14 +21,14 @@ import { siteConfig } from "@/data/siteConfig";
 export const metadata: Metadata = {
   title: "SaaS Walkthrough Video Service",
   description:
-    "SaaS walkthrough video service & product demos. 4K recording, 3D zooms, cursor smoothing & studio voiceover. Packages from $449; single 60s walkthrough $349.",
+    "SaaS walkthrough video service & product demos. 4K recording, 3D zooms, cursor smoothing & studio voiceover. Packages from $314; single 60s walkthrough $244.",
   alternates: {
     canonical: "https://explainerace.com/services/saas-walkthrough-video",
   },
   openGraph: {
     title: "SaaS Walkthrough Video Service | EXPLAINERACE",
     description:
-      "SaaS walkthrough video service & product demos. 4K recording, 3D zooms, cursor smoothing & studio voiceover. Packages from $449; single 60s walkthrough $349.",
+      "SaaS walkthrough video service & product demos. 4K recording, 3D zooms, cursor smoothing & studio voiceover. Packages from $314; single 60s walkthrough $244.",
     url: "https://explainerace.com/services/saas-walkthrough-video",
     type: "website",
     images: [
@@ -44,7 +44,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "SaaS Walkthrough Video Service | EXPLAINERACE",
     description:
-      "SaaS walkthrough video service & product demos. 4K recording, 3D zooms, cursor smoothing & studio voiceover. Packages from $449; single 60s walkthrough $349.",
+      "SaaS walkthrough video service & product demos. 4K recording, 3D zooms, cursor smoothing & studio voiceover. Packages from $314; single 60s walkthrough $244.",
     images: ["https://img.youtube.com/vi/M5CJdH4k8wU/maxresdefault.jpg"],
   },
 };
@@ -56,7 +56,7 @@ const faqs = [
   },
   {
     q: "How much does a SaaS product demo video cost?",
-    a: "Most clients launch with a campaign package from $449, which includes the walkthrough plus social edits in 16:9, 1:1 and 9:16. A single 60-second walkthrough on its own is $349, including 4K screen recording, dynamic 3D focal zooms, cursor smoothing and studio voiceover. For longer product tours (such as 2 to 3 minute in-depth admin overviews), we provide discounted bundle rates upon inquiry.",
+    a: "Most clients launch with a campaign package from $314, which includes the walkthrough plus social edits in 16:9, 1:1 and 9:16. A single 60-second walkthrough on its own is $244, including 4K screen recording, dynamic 3D focal zooms, cursor smoothing and studio voiceover. For longer product tours (such as 2 to 3 minute in-depth admin overviews), we provide discounted bundle rates upon inquiry.",
   },
   {
     q: "Do I need to supply a finished script before commissioning a SaaS walkthrough?",
@@ -204,11 +204,11 @@ export default function SaasWalkthroughVideoPage() {
                   Single Video · SaaS Walkthrough
                 </span>
                 <div className="space-y-1">
-                  <div className="text-4xl font-extrabold text-white">$349</div>
+                  <div className="text-4xl font-extrabold text-white">$244 <span className="text-lg text-slate-500 line-through">$349</span></div>
                   <div className="text-xs text-slate-400">single video · per 60 seconds</div>
                 </div>
                 <p className="text-xs text-slate-300 leading-relaxed">
-                  High-production SaaS product demo & walkthrough video featuring dynamic zooms, cursor smoothing, UI framing, and studio narration. Campaign packages from $449 include this walkthrough plus social edits in 16:9, 1:1 and 9:16.
+                  High-production SaaS product demo & walkthrough video featuring dynamic zooms, cursor smoothing, UI framing, and studio narration. Campaign packages from $314 include this walkthrough plus social edits in 16:9, 1:1 and 9:16.
                 </p>
 
                 <div className="space-y-2 pt-2 border-t border-white/[0.06]">

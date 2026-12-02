@@ -74,7 +74,7 @@ export default function AboutPage() {
       year: "2026",
       title: "Founded EXPLAINERACE & AI Video Integration",
       description:
-        "Consolidated full-service software video production under EXPLAINERACE. Expanded specialized offerings to include high-velocity AI UGC ads and AI product videos, with campaign packages from $449 for software founders globally.",
+        "Consolidated full-service software video production under EXPLAINERACE. Expanded specialized offerings to include high-velocity AI UGC ads and AI product videos, with campaign packages from $314 for software founders globally.",
     },
   ];
 

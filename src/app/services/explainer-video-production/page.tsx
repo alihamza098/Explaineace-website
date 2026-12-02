@@ -18,14 +18,14 @@ import { siteConfig } from "@/data/siteConfig";
 export const metadata: Metadata = {
   title: "SaaS Explainer Video Production Service",
   description:
-    "SaaS explainer video production for SaaS teams. Packages from $449. Single 60s explainer $349, delivered in 48–72 hours with voiceover, captions & full rights.",
+    "SaaS explainer video production for SaaS teams. Packages from $314. Single 60s explainer $244, delivered in 48–72 hours with voiceover, captions & full rights.",
   alternates: {
     canonical: "https://explainerace.com/services/explainer-video-production",
   },
   openGraph: {
     title: "SaaS Explainer Video Production Service | EXPLAINERACE",
     description:
-      "SaaS explainer video production for SaaS teams. Packages from $449. Single 60s explainer $349, delivered in 48–72 hours with voiceover, captions & full rights.",
+      "SaaS explainer video production for SaaS teams. Packages from $314. Single 60s explainer $244, delivered in 48–72 hours with voiceover, captions & full rights.",
     url: "https://explainerace.com/services/explainer-video-production",
     type: "website",
     images: [
@@ -41,7 +41,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "SaaS Explainer Video Production Service | EXPLAINERACE",
     description:
-      "SaaS explainer video production for SaaS teams. Packages from $449. Single 60s explainer $349, delivered in 48–72 hours with voiceover, captions & full rights.",
+      "SaaS explainer video production for SaaS teams. Packages from $314. Single 60s explainer $244, delivered in 48–72 hours with voiceover, captions & full rights.",
     images: ["https://img.youtube.com/vi/M5CJdH4k8wU/maxresdefault.jpg"],
   },
 };
@@ -153,7 +153,7 @@ export default function ExplainerVideoProductionPage() {
               SaaS Explainer Video Production Service
             </h1>
             <p className="mt-5 text-base sm:text-lg text-slate-300 leading-relaxed max-w-3xl">
-              Your product is hard to explain in words. A 60-second explainer video makes it obvious: one problem, one solution, three proof moments, one next step. Campaign packages from $449 bundle it with social edits for every screen; a single 60-second explainer is $349, delivered in 48 to 72 hours, with studio voiceover, captions, two revision rounds, and full commercial rights.
+              Your product is hard to explain in words. A 60-second explainer video makes it obvious: one problem, one solution, three proof moments, one next step. Campaign packages from $314 bundle it with social edits for every screen; a single 60-second explainer is $244, delivered in 48 to 72 hours, with studio voiceover, captions, two revision rounds, and full commercial rights.
             </p>
             <div className="mt-6 flex flex-wrap items-center gap-x-5 gap-y-2 text-xs sm:text-sm text-slate-300">
               <span className="inline-flex items-center gap-1.5">
@@ -189,7 +189,7 @@ export default function ExplainerVideoProductionPage() {
                   The format works because it respects the viewer&apos;s time. Sixty seconds, one message, one next step. The viewer finishes knowing what the product does, who it is for, and what to do next, which is exactly what a homepage has to achieve before any demo or sales call can do its work.
                 </p>
                 <p>
-                  Our <strong>explainer video production service</strong> is built for software and SaaS teams that need that clarity fast. We produce the video from script to finished file: narration drafted from your product, motion graphics or 4K screen capture, studio voiceover, and captions, delivered in 48 to 72 hours — $349 as a single video, or from $449 as part of a campaign package.
+                  Our <strong>explainer video production service</strong> is built for software and SaaS teams that need that clarity fast. We produce the video from script to finished file: narration drafted from your product, motion graphics or 4K screen capture, studio voiceover, and captions, delivered in 48 to 72 hours — $244 as a single video, or from $314 as part of a campaign package.
                 </p>
                 <p>
                   If you are still deciding on format, our guide to{" "}
@@ -282,11 +282,11 @@ export default function ExplainerVideoProductionPage() {
                   Single Video · Explainer
                 </span>
                 <div className="space-y-1">
-                  <div className="text-4xl font-extrabold text-white">$349</div>
+                  <div className="text-4xl font-extrabold text-white">$244 <span className="text-lg text-slate-500 line-through">$349</span></div>
                   <div className="text-xs text-slate-400">single video · per 60 seconds</div>
                 </div>
                 <p className="text-xs text-slate-300 leading-relaxed">
-                  A complete 60-second explainer video: script, storyboard, motion graphics or 4K capture, studio voiceover, captions, and full commercial rights. As a single video this is our walkthrough-style tier — screen capture with dynamic zooms and studio voiceover. Campaign packages from $449 include it plus social edits for every screen. Bespoke custom UI-motion explainers with vector UI reconstruction are a separate tier at $1,200–$1,800.
+                  A complete 60-second explainer video: script, storyboard, motion graphics or 4K capture, studio voiceover, captions, and full commercial rights. As a single video this is our walkthrough-style tier — screen capture with dynamic zooms and studio voiceover. Campaign packages from $314 include it plus social edits for every screen. Bespoke custom UI-motion explainers with vector UI reconstruction are a separate tier at $840–$1,260.
                 </p>
 
                 <div className="space-y-2 pt-2 border-t border-white/[0.06]">
