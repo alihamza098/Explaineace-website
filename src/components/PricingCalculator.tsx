@@ -277,8 +277,8 @@ export const PricingCalculator: React.FC = () => {
         </div>
 
         {/* Calculation Result Card */}
-        <div className="lg:col-span-5 relative">
-          <div className="lg:sticky lg:top-28 rounded-2xl p-6 sm:p-7 bg-[#0E121E] border border-brand-500/40 shadow-2xl space-y-6">
+        <div className="lg:col-span-5 relative lg:self-stretch">
+          <div className="lg:sticky lg:top-32 rounded-2xl p-6 sm:p-7 bg-[#0E121E] border border-brand-500/40 shadow-2xl space-y-6">
             {/* Price Display */}
             <div>
               <span className="text-[11px] font-bold uppercase tracking-wider text-slate-400 block mb-1">
