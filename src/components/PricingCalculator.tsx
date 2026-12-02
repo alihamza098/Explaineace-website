@@ -274,6 +274,21 @@ export const PricingCalculator: React.FC = () => {
               })}
             </div>
           </div>
+
+          {/* Included in this quote */}
+          <div className="space-y-2 text-xs">
+            <span className="block font-bold text-white uppercase tracking-wider text-[11px]">
+              Included with this estimate:
+            </span>
+            <ul className="space-y-1.5 text-slate-300">
+              {activeService.features.map((feat, i) => (
+                <li key={i} className="flex items-start gap-2">
+                  <CheckCircle2 className="w-3.5 h-3.5 text-emerald-400 shrink-0 mt-0.5" />
+                  <span>{feat}</span>
+                </li>
+              ))}
+            </ul>
+          </div>
         </div>
 
         {/* Calculation Result Card */}
@@ -319,21 +334,6 @@ export const PricingCalculator: React.FC = () => {
                 <span className="text-slate-400">Est. Delivery:</span>
                 <span className="font-medium text-emerald-400">{turnaroundText}</span>
               </div>
-            </div>
-
-            {/* Included in this quote */}
-            <div className="space-y-2 text-xs">
-              <span className="block font-bold text-white uppercase tracking-wider text-[11px]">
-                Included with this estimate:
-              </span>
-              <ul className="space-y-1.5 text-slate-300">
-                {activeService.features.map((feat, i) => (
-                  <li key={i} className="flex items-start gap-2">
-                    <CheckCircle2 className="w-3.5 h-3.5 text-emerald-400 shrink-0 mt-0.5" />
-                    <span>{feat}</span>
-                  </li>
-                ))}
-              </ul>
             </div>
 
             {/* CTAs */}
