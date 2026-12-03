@@ -88,6 +88,7 @@ export default function PricingPage() {
               <Sparkles className="w-3.5 h-3.5 text-accent-lime" />
               <span>Pricing</span>
               <SaleBadge />
+              <span className="normal-case tracking-normal">ends 31 Dec 2026</span>
             </div>
             <h1 className="text-4xl sm:text-5xl lg:text-6xl font-extrabold tracking-tight text-warm-50 font-display">
               Explainer video pricing: campaign packages &amp; single-video rates
@@ -103,7 +104,7 @@ export default function PricingPage() {
               <a href="#faq" className="px-3 py-1.5 rounded-full bg-white/[0.05] hover:bg-white/[0.1] text-warm-200 hover:text-white border border-white/[0.08] transition-colors">FAQ</a>
             </nav>
             <p className="mt-4 text-base sm:text-lg text-warm-300 leading-relaxed max-w-2xl mx-auto">
-              30% off everything: complete video systems from $314 (was $449) — or a single video from $137 (was $195). Every price includes 100% commercial broadcast rights.
+              30% off everything until 31 Dec 2026: complete video systems from $314 (was $449) — or a single video from $137 (was $195). Every price includes 100% commercial broadcast rights.
             </p>
           </div>
         </div>

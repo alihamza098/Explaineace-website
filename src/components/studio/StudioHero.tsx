@@ -2,6 +2,7 @@
 
 import React, { useState, useEffect, useRef } from "react";
 import { Play, ArrowRight, Pause, Volume2, Sparkles, CheckCircle2, Film } from "lucide-react";
+import { SaleBadge } from "@/components/SaleBadge";
 
 // Single poster source for the hero reel (F18 / P-Perf-3): the <video poster>
 // below is the ONLY fetch of this image — the old next/image poster fetch
@@ -189,8 +190,10 @@ export const StudioHero: React.FC = () => {
             </div>
 
             {/* Quick reassurance */}
-            <p className="fade-up text-xs text-slate-400" style={{ "--d": "640ms" } as React.CSSProperties}>
-              Campaign packages from $314 · 30% off everything · Turnaround in 2–5 business days · 2 revision rounds
+            <p className="fade-up flex flex-wrap items-center gap-2 text-xs text-slate-400" style={{ "--d": "640ms" } as React.CSSProperties}>
+              <span>Campaign packages from $314</span>
+              <SaleBadge />
+              <span>ends 31 Dec 2026 · Turnaround in 2–5 business days · 2 revision rounds</span>
             </p>
           </div>
 

@@ -17,6 +17,19 @@ import {
 import { blogPosts } from "@/data/blog";
 import { siteConfig } from "@/data/siteConfig";
 import { BlogVideoEmbed } from "@/components/BlogVideoEmbed";
+import { SaleBadge } from "@/components/SaleBadge";
+
+// Removable sale note (remove this set + block after 31 Dec 2026): posts below
+// quote regular prices in the body, so flag the current 30% sale up top.
+const SALE_NOTE_SLUGS = new Set([
+  "saas-explainer-video-cost-2026",
+  "ai-ugc-video-ads-cost-roi-guide",
+  "screencast-tutorial-vs-saas-walkthrough-guide",
+  "saas-motion-graphics-guide-2026",
+  "what-is-an-explainer-video",
+  "60-second-product-demo-script-template",
+  "how-long-should-saas-onboarding-video-be",
+]);
 
 // Renders [text](url) markdown links inside blog body strings as real links.
 // Post content in blog.ts uses markdown link syntax; without this parser the
@@ -263,6 +276,16 @@ export default function BlogPostPage({ params }: BlogPostPageProps) {
               </div>
             </div>
           </header>
+
+          {SALE_NOTE_SLUGS.has(post.slug) && (
+            <div className="flex flex-wrap items-center gap-2.5 p-4 sm:p-5 rounded-2xl bg-white/[0.04] border border-accent-lime/30 mb-8 text-sm text-slate-200">
+              <SaleBadge />
+              <span>
+                <strong className="text-white">Sale until 31 Dec 2026:</strong> prices in this article are regular prices. Current sale prices are 30% off — packages from $314, single videos from $137.{" "}
+                <Link href="/pricing" className="text-accent-lime hover:text-white underline underline-offset-2">See sale pricing</Link>
+              </span>
+            </div>
+          )}
 
           {/* Quick Summary Callout */}
           <div className="p-6 sm:p-7 rounded-2xl bg-accent-lime/10 border border-accent-lime/25 mb-12 shadow-glow">

@@ -43,6 +43,7 @@ export const CampaignPackages: React.FC<CampaignPackagesProps> = ({
             <Sparkles className="w-3.5 h-3.5" />
             <span>Studio Packages</span>
             <SaleBadge />
+            <span className="normal-case tracking-normal">ends 31 Dec 2026</span>
           </div>
 
           <h2 className="text-3xl sm:text-5xl lg:text-6xl font-extrabold text-[#FAF8F5] tracking-tight">
