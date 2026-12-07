@@ -28,12 +28,14 @@ export const CountUp: React.FC<CountUpProps> = ({
     if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
     if (typeof IntersectionObserver === "undefined") return;
 
-    setValue(0);
     let frame = 0;
     const observer = new IntersectionObserver(
       ([entry]) => {
         if (!entry.isIntersecting) return;
         observer.disconnect();
+        // Keep the final value until first in view, so pre-scroll readers
+        // and crawlers never see 0; only then reset and count up.
+        setValue(0);
         const start = performance.now();
         const tick = (now: number) => {
           const t = Math.min((now - start) / duration, 1);
