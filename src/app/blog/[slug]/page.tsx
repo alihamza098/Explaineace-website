@@ -22,7 +22,8 @@ import { SaleBadge } from "@/components/SaleBadge";
 // Removable sale note (remove this set + block after 31 Dec 2026): posts below
 // quote regular prices in the body, so flag the current 30% sale up top.
 const SALE_NOTE_SLUGS = new Set([
-  "saas-explainer-video-cost-2026",
+  // saas-explainer-video-cost-2026 removed 9 Dec 2026: the post now labels
+  // sale and regular prices inline, so the generic note would mislead.
   "ai-ugc-video-ads-cost-roi-guide",
   "screencast-tutorial-vs-saas-walkthrough-guide",
   "saas-motion-graphics-guide-2026",

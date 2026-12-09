@@ -57,12 +57,12 @@ export const blogPosts: BlogPost[] = [
     title: "How Much Does a SaaS Explainer Video Cost in 2026? (Honest Breakdown)",
     headline: "The complete, transparent pricing guide for SaaS founders, product teams, and startups.",
     excerpt:
-      "Planning a SaaS walkthrough or product explainer? Here is what video agencies, generalist freelancers, and specialized solo creators actually charge in 2026, and how to avoid overpaying.",
+      "Planning a SaaS walkthrough or product explainer? Here is what agencies, generalist freelancers, and specialised solo creators charge in 2026 — plus ExplainerAce package and single-video prices, with sale and regular rates labelled.",
     metaDescription:
-      "How much does a SaaS explainer or walkthrough video cost in 2026? Compare agency rates ($5k–$25k) vs specialist rates, cost drivers, and how to get maximum ROI.",
+      "How much does a SaaS explainer video cost in 2026? Compare agency, marketplace and specialist rates, worked package examples, and package vs single-video pricing.",
     publishedAt: "2026-09-28",
-    updatedAt: "2026-09-28",
-    readingTime: "6 min read",
+    updatedAt: "2026-12-09",
+    readingTime: "8 min read",
     category: "Pricing & ROI",
     featuredImage: "https://img.youtube.com/vi/p0v9DLSzjOU/maxresdefault.jpg",
     author: {
@@ -81,7 +81,7 @@ export const blogPosts: BlogPost[] = [
       intro: [
         "If you are launching a SaaS product or looking to reduce churn on your onboarding funnel, adding a high-clarity video walkthrough is one of the highest-leverage investments you can make.",
         "However, researching video production costs can be frustrating. Some agencies quote $15,000 for a 90-second animated clip, while freelance marketplaces have $20 Fiverr gigs that look like amateur screen recordings with robotic AI voices.",
-        "In this guide, we break down what SaaS explainer videos actually cost in 2026, the 5 core drivers behind the price, and how smart software teams get agency-grade output without the 5-figure agency markup.",
+        "In this guide, we break down what SaaS explainer videos actually cost in 2026, the 5 core drivers behind the price, and how smart software teams get agency-grade output without the 5-figure agency markup. ExplainerAce prices below show both the current sale price (30% off until 31 Dec 2026) and the regular price, so you can budget either way.",
       ],
       summaryBox: {
         headline: "Quick Summary: Typical 2026 SaaS Video Rates",
@@ -89,6 +89,8 @@ export const blogPosts: BlogPost[] = [
           "Traditional Creative Agencies: $5,000 – $25,000+ (High overhead, 4–8 week turnaround)",
           "Offshore / Marketplace Generalists: $50 – $200 (Low technical understanding, rigid templates)",
           "Specialized Solo Software Creators: $200 – $800 (Direct founder collaboration, 48h–5d delivery)",
+          "ExplainerAce campaign packages: $314 / $524 / $839 on sale until 31 Dec 2026 (regular $449 / $749 / $1,199), each bundling a master film with captioned social edits in 3 formats.",
+          "ExplainerAce single videos: from $137 per 60 seconds on sale (regular $195) for a screencast tutorial; $244 on sale (regular $349) for a fancy SaaS walkthrough.",
           "Biggest cost factors: Video length, complexity of UI zooms/cursor smoothing, custom voiceover licensing, and revisions.",
         ],
       },
@@ -138,9 +140,9 @@ export const blogPosts: BlogPost[] = [
             "5. Revision Rounds: Transparent agreements typically include 2 to 3 revision passes for fine-tuning timing, text callouts, and zoom transitions.",
           ],
           callout: {
-            type: "stat",
-            title: "Conversion Impact",
-            text: "According to Wyzowl's 2026 State of Video Marketing, 87% of SaaS buyers state that watching a concise product walkthrough directly influenced their decision to sign up for a trial.",
+            type: "tip",
+            title: "Compare like with like",
+            text: "A headline price means little without the deliverables behind it. Before comparing quotes, check the video length, revision rounds, captioning, export formats and commercial rights included in each one.",
           },
         },
         {
@@ -151,8 +153,93 @@ export const blogPosts: BlogPost[] = [
             "• Crystal-clear 4K screen capture of the actual web dashboard.",
             "• Precision dynamic zooms highlighting API connection buttons and automated trigger flows.",
             "• Natural, friendly studio narration paced to let the viewer absorb each interface transition.",
-            "The entire turnaround was delivered in days at a fraction of traditional agency retainer fees, providing instant conversion lift on their homepage.",
+            "The entire turnaround was delivered in days at a fraction of traditional agency retainer fees, giving the team a homepage-ready walkthrough of the real product.",
           ],
+        },
+        {
+          id: "explainerace-package-prices",
+          heading: "ExplainerAce Package Prices: Sale vs Regular (Worked Examples)",
+          body: [
+            "Most SaaS teams do not just need one film — they need the launch or feature video plus short captioned cuts for LinkedIn, X, YouTube Shorts and the homepage. That is why our campaign packages bundle a master film with distinct social edits, each exported in 16:9, 1:1 and 9:16 with burned-in captions, one draft post caption per edit, a suggested posting order, and two consolidated revision rounds. Turnaround is 2–5 business days for every package.",
+            "Prices checked 9 Dec 2026. The sale column is 30% off until 31 Dec 2026; the regular column is what the same package costs from 1 Jan 2027.",
+          ],
+          table: {
+            headers: ["Package", "Sale until 31 Dec 2026", "Regular price", "What you get"],
+            rows: [
+              [
+                "Feature Demo",
+                "$314",
+                "$449",
+                "One 45–60s narrated walkthrough of real product screens + 2 social edits (quick tip, feature reveal) in 3 formats each = 7 finished files. Best for one feature release or one workflow.",
+              ],
+              [
+                "Product Launch",
+                "$524",
+                "$749",
+                "One 30–45s screen-led launch film + 3 social edits (teaser, launch announcement, feature spotlight) in 3 formats each = 10 finished files. Best for a launch, Product Hunt day or homepage hero.",
+              ],
+              [
+                "Launch + Onboarding",
+                "$839",
+                "$1,199",
+                "One 30–45s launch film + two 45–60s narrated tutorials + 5 social edits in 3 formats each = 18 finished files. Best when new users also need teaching, not just announcing.",
+              ],
+            ],
+          },
+          video: {
+            videoId: "M5CJdH4k8wU",
+            title: "Zestbrief — AI Meeting Summaries & Action Items SaaS Walkthrough",
+            subtitle: "A 39-second SaaS walkthrough explainer, produced by EXPLAINERACE — the kind of master film a package is built around.",
+            category: "SaaS Explainer",
+            duration: "0:39",
+            projectId: "zestbrief-ai-meeting-saas",
+          },
+        },
+        {
+          id: "worked-cost-examples",
+          heading: "Three Worked Examples, Priced End to End",
+          body: [
+            "Example 1 — one feature release. You are shipping a single workflow improvement and want a help-centre-ready walkthrough plus two social cuts. Feature Demo covers it in one fixed price: $314 on sale until 31 Dec 2026 (regular $449), 7 finished files, delivered in 2–5 business days. Compare that with a single fancy walkthrough at $244 on sale (regular $349): the package is $70 more during the sale and adds the two captioned social edits in every format.",
+            "Example 2 — a product launch. You need a hero film for launch day plus teaser, announcement and spotlight cuts. Product Launch is $524 on sale (regular $749) for 10 finished files. If you also want us to publish the launch — up to 6 organic placements across 2 agreed accounts over 2 weeks, with adapted copy and live links — that adds $69 once on sale (regular $99), for a $593 total during the sale (regular $848). Posting yourself is included at no extra cost.",
+            "Example 3 — launch plus onboarding. You are launching and your first-run experience needs teaching. Launch + Onboarding is $839 on sale (regular $1,199) for 3 masters and 5 social edits — 18 finished files — so the announcement and the two key getting-started tutorials arrive as one consistent set instead of three separate commissions.",
+            "Every package covers one product and one language. Original 3D production, extensive UI reconstruction and additional scripts are scoped separately, which is where the custom range below applies. See the full breakdown on our [Pricing page](/pricing).",
+          ],
+        },
+        {
+          id: "package-vs-single-video",
+          heading: "Package vs Single Video: Which Should You Buy?",
+          body: [
+            "Buy a single video when you need exactly one asset for one surface — a tutorial for the help centre, or one walkthrough for the homepage. Buy a package when the same story has to work on the homepage, in the help centre and on social feeds, because the social edits are cut from the same production rather than re-commissioned later.",
+          ],
+          table: {
+            headers: ["Option", "Sale until 31 Dec 2026", "Regular price", "Choose it when"],
+            rows: [
+              [
+                "Simple Screencast Tutorial (single)",
+                "$137 per 60 seconds",
+                "$195 per 60 seconds",
+                "You need a clean step-by-step tutorial for a knowledge base or SOP. 24–48 hour turnaround, 2 revision rounds. See our [Screencast Tutorial Service](/services/screencast-tutorials).",
+              ],
+              [
+                "Fancy SaaS Walkthrough (single)",
+                "$244 per 60 seconds",
+                "$349 per 60 seconds",
+                "You need one polished homepage or onboarding walkthrough with dynamic zooms and cursor tracking. 48–72 hour turnaround, 2 revision rounds. See our [SaaS Walkthrough Video Service](/services/saas-walkthrough-video).",
+              ],
+              [
+                "Campaign package",
+                "$314 – $839",
+                "$449 – $1,199",
+                "You need a master film plus captioned social edits in 16:9, 1:1 and 9:16, with draft captions and a posting order. 2–5 business days, 2 consolidated revision rounds.",
+              ],
+              [
+                "Custom UI Motion Explainer (single)",
+                "$840 – $1,260 per project",
+                "$1,200 – $1,800 per project",
+                "Your UI needs custom motion-graphics reconstruction rather than real screen capture. 5–8 day turnaround, milestone-based revisions.",
+              ],
+            ],
+          },
         },
         {
           id: "how-to-save",
@@ -165,7 +252,7 @@ export const blogPosts: BlogPost[] = [
             "List your top 3 'Aha!' moments: Don't try to cover every settings page. Highlight the single problem your software solves better than anyone else.",
             "Work directly with a specialist: Avoid middlemen agencies. Working directly with a video specialist who understands software UX ensures instant turnaround and zero miscommunication.",
             "Ready to see real examples and rates? Explore our dedicated [SaaS Walkthrough Video Service](/services/saas-walkthrough-video), check our transparent [SaaS Video Production Pricing](/pricing), or inspect the [Prim Automation Case Study](/work/prim-automation) to see exact production specs.",
-            "New to the format? Start with our [What Is an Explainer Video? guide](/blog/what-is-an-explainer-video) — definition, six types, length and 2026 costs — or go straight to our [Explainer Video Production Service](/services/explainer-video-production), from $349 for a single 60-second video (campaign packages from $449).",
+            "New to the format? Start with our [What Is an Explainer Video? guide](/blog/what-is-an-explainer-video) — definition, six types, length and 2026 costs — or go straight to our [Explainer Video Production Service](/services/explainer-video-production): single videos from $137 on sale until 31 Dec 2026 (regular $195), campaign packages from $314 on sale (regular $449).",
           ],
         },
       ],
@@ -177,6 +264,18 @@ export const blogPosts: BlogPost[] = [
         {
           q: "Do I need a script before requesting a video quote?",
           a: "Not necessarily. A rough bulleted outline of your key feature steps is plenty. An experienced software video creator will help refine the pacing and spoken script to fit the visuals.",
+        },
+        {
+          q: "How long does production take, and how many revisions are included?",
+          a: "Campaign packages take 2–5 business days. Single screencast tutorials take 24–48 hours and fancy SaaS walkthroughs 48–72 hours; custom UI motion projects take 5–8 days. Packages and standard single videos include two revision rounds (two consolidated rounds on packages), so gather feedback in one pass per round to keep the schedule.",
+        },
+        {
+          q: "What files do I receive?",
+          a: "Packages deliver the landscape master plus every social edit in 16:9, 1:1 and 9:16 with burned-in captions — 7 finished files on Feature Demo, 10 on Product Launch and 18 on Launch + Onboarding — along with one draft post caption per social edit and a suggested posting order. Single videos are delivered as a finished master in the agreed format.",
+        },
+        {
+          q: "Are the prices in this guide sale or regular prices?",
+          a: "Both are shown and labelled. ExplainerAce is running 30% off until 31 Dec 2026: packages are $314 / $524 / $839 during the sale and $449 / $749 / $1,199 at regular price; single videos start at $137 on sale and $195 regular. Prices were checked on 9 Dec 2026 — the Pricing page always carries the current figure.",
         },
         {
           q: "What rights are included in the production cost?",
