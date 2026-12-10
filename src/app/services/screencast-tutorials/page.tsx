@@ -54,11 +54,11 @@ const faqs = [
   },
   {
     q: "How much does a simple screencast tutorial cost?",
-    a: "Most clients launch with a campaign package from $314, which includes the video plus social edits in 16:9, 1:1 and 9:16. A single 60-second screencast on its own is $137, including 1080p/4K high-res recording, essential zooms on key input fields, audio leveling, and commercial rights. Volume batch discounts are available for libraries of 5+ videos.",
+    a: "Most clients launch with a campaign package from $314 (regular $449), which includes the video plus social edits in 16:9, 1:1 and 9:16. A single 60-second screencast on its own is $137 (regular $195), including 1080p/4K high-res recording, essential zooms on key input fields, audio levelling, and commercial rights. The 30% sale ends 31 Dec 2026. Volume batch discounts are available for libraries of 5+ videos.",
   },
   {
     q: "How fast is turnaround for screencast video projects?",
-    a: "Because this format focuses on direct execution without complex 3D keyframing, standard 60-to-120-second screencasts are delivered in just 24 to 48 hours.",
+    a: "A single 60-to-120-second screencast is typically delivered in 24 to 48 hours once the script and access are confirmed. Campaign packages that add social edits in 16:9, 1:1 and 9:16 run to the standard package turnaround of 2–5 business days.",
   },
   {
     q: "Can you provide timed subtitle files (.SRT / .VTT)?",
@@ -70,7 +70,7 @@ const faqs = [
   },
   {
     q: "How do we get started on a screencast tutorial project?",
-    a: "Simply share your app URL or test account, along with a bulleted list of the steps you need documented. We can write or refine the spoken script and proceed straight to recording.",
+    a: "Share a demo or test account with sample data, the tasks or questions each video must answer in priority order, brand assets and pronunciation notes, any claims needing approval, and one named reviewer. We write or refine the script from your task list, record in your product, and send a review cut before final delivery.",
   },
 ];
 
@@ -128,7 +128,7 @@ export default function ScreencastTutorialsPage() {
               Screencast Video Production Service
             </h1>
             <p className="mt-5 text-base sm:text-lg text-slate-300 leading-relaxed max-w-3xl">
-              Clear, straightforward screencast video tutorials with zero visual fluff. Built specifically for SaaS customer support libraries, internal SOPs, user onboarding checklists, and feature walkthroughs — as a single video at $137 per 60 seconds, or inside a campaign package from $314.
+              Clear, straightforward screencast video tutorials with zero visual fluff. Built specifically for SaaS customer support libraries, internal SOPs, user onboarding checklists, and feature walkthroughs — as a single video at $137 per 60 seconds (regular $195), or inside a campaign package from $314 (regular $449). 30% off ends 31 Dec 2026.
             </p>
           </div>
 
@@ -143,7 +143,7 @@ export default function ScreencastTutorialsPage() {
                   Not every video needs 3D camera sweeps, cinematic lens flares, or multi-layered vector animations. When a frustrated customer searches your help desk at 2 AM asking &quot;How do I configure my DNS records?&quot; or &quot;How do I invite team members with custom roles?&quot;, they do not want to sit through an energetic marketing promo. They need immediate, friction-free instructional clarity.
                 </p>
                 <p>
-                  Customer support teams and customer success managers spend hundreds of hours answering the same repetitive questions over email tickets and live chat. Providing concise 60-to-90-second screencast tutorial videos directly resolves these pain points, slashing support ticket volume by up to 43% and accelerating time-to-value for new software users.
+                  Customer support and customer success teams answer the same questions again and again over email and live chat. A concise 60-to-90-second screencast tutorial gives users a clear answer they can replay at the exact moment they are stuck, inside the help centre article or onboarding checklist they already have open.
                 </p>
                 <p>
                   Our <strong>screencast video production service</strong> bridges the gap between raw, amateur screen captures and expensive agency retainers. We record your product in clean 1080p or 4K resolution, edit out awkward loading pauses and mouse stalls, apply focused zooms onto important dropdown menus, and sync crisp studio voiceover narration that guides the learner step-by-step.
@@ -170,7 +170,7 @@ export default function ScreencastTutorialsPage() {
                       In-App Onboarding Checklists
                     </h3>
                     <p className="text-xs text-slate-300">
-                      Guide first-time users through their initial setup tasks to guarantee high activation rates.
+                      Guide first-time users through their initial setup tasks, one clear step at a time.
                     </p>
                   </div>
                   <div className="p-5 rounded-2xl bg-surface-card border border-white/[0.06] space-y-2">
@@ -193,6 +193,43 @@ export default function ScreencastTutorialsPage() {
                   </div>
                 </div>
               </section>
+
+              <section className="space-y-4">
+                <h2 className="text-2xl sm:text-3xl font-bold text-white tracking-tight">
+                  Examples: Three Tutorial Styles
+                </h2>
+                <div className="space-y-3">
+                  <p><Link href="/work/bybit-guide" className="text-accent-lime hover:text-white underline underline-offset-4 font-semibold">Narrated platform tutorial</Link> — a longer, voiceover-led walkthrough of a multi-step platform workflow, with zooms on the fields that matter. Best for setup and configuration topics.</p>
+                  <p><Link href="/work/prim-automation" className="text-accent-lime hover:text-white underline underline-offset-4 font-semibold">Workflow automation demo</Link> — shows an end-to-end automation being built and run. Best for onboarding and first-success tutorials.</p>
+                  <p><Link href="/work/painworth-legaltech" className="text-accent-lime hover:text-white underline underline-offset-4 font-semibold">Guided assessment tutorial</Link> — step-by-step guidance through a form-led process. Best for help centre articles where users must complete a task correctly first time.</p>
+                </div>
+              </section>
+
+              <section className="space-y-4">
+                <h2 className="text-2xl sm:text-3xl font-bold text-white tracking-tight">
+                  Building a Help Centre Library, Not Just One Video
+                </h2>
+                <p>
+                  Most teams start with the five questions support hears every week: getting started, account setup, the core workflow, billing or permissions, and the most common troubleshooting fix. We plan the set by user job, record in batches so voice, zooms and captions stay consistent, and deliver files you can embed in Zendesk, Intercom, Help Scout or Notion.
+                </p>
+                <p>
+                  Batch pricing applies to libraries of 5+ videos. A single 60-second screencast is $137 during the sale (regular $195), and campaign packages start at $314 (regular $449), with 30% off until 31 Dec 2026. See <Link href="/pricing" className="text-accent-lime hover:text-white underline underline-offset-4">fixed package pricing</Link>, or read the full <Link href="/blog/saas-explainer-video-cost-2026" className="text-accent-lime hover:text-white underline underline-offset-4">SaaS explainer video cost guide</Link>.
+                </p>
+              </section>
+
+              <section className="space-y-4">
+                <h2 className="text-2xl sm:text-3xl font-bold text-white tracking-tight">
+                  What You Need to Supply
+                </h2>
+                <ul className="space-y-2 list-disc pl-5">
+                  <li>A demo or test account with sample data — never live customer data or real keys.</li>
+                  <li>The list of tasks or questions each video must answer, in priority order.</li>
+                  <li>Brand assets: logo, colours and pronunciation notes for product terms.</li>
+                  <li>Claims or wording that needs approval, and one named reviewer for scripts.</li>
+                  <li>Where the videos will live — help centre, in-app or YouTube — so formats and captions match.</li>
+                </ul>
+                <p>We write or refine the script from your task list, record in your product, and send a review cut before final delivery.</p>
+              </section>
             </div>
 
             {/* Sidebar Pricing Box */}
@@ -206,7 +243,7 @@ export default function ScreencastTutorialsPage() {
                   <div className="text-xs text-slate-400">single video · per 60 seconds</div>
                 </div>
                 <p className="text-xs text-slate-300 leading-relaxed">
-                  Fast, clean screencast tutorial video with crisp screen recording, synchronized studio narration, and essential input zooms. Campaign packages from $314 include it plus social edits for every screen.
+                  Fast, clean screencast tutorial video with crisp screen recording, synchronised studio narration, and essential input zooms. Campaign packages from $314 (regular $449) include it plus social edits for every screen. 30% off ends 31 Dec 2026.
                 </p>
 
                 <div className="space-y-2 pt-2 border-t border-white/[0.06]">
