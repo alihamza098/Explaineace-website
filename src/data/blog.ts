@@ -289,6 +289,139 @@ export const blogPosts: BlogPost[] = [
     },
   },
   {
+    slug: "how-to-brief-a-video-studio",
+    title: "How to Brief a Video Studio: What to Prepare Before Production",
+    headline: "The demo account, assets, and approvals that keep a SaaS video on schedule.",
+    excerpt:
+      "A good explainer or walkthrough video is mostly decided before recording starts. Here is exactly what to prepare — demo access, feature list, brand assets, claims approval, and review process — so production does not stall halfway.",
+    metaDescription:
+      "How to brief a video studio for a SaaS explainer or walkthrough: demo account, feature list, brand assets, claims approval, script inputs, and review process.",
+    publishedAt: "2026-12-11",
+    updatedAt: "2026-12-11",
+    readingTime: "6 min read",
+    category: "Production Guides",
+    featuredImage: "https://img.youtube.com/vi/gOwL0pCTMtU/maxresdefault.jpg",
+    author: {
+      name: "Ali",
+      role: "Software Video Specialist & Founder of EXPLAINERACE",
+      avatar: "https://img.youtube.com/vi/2ZtQX_lXHOs/hqdefault.jpg",
+    },
+    tags: [
+      "Video Production",
+      "SaaS Marketing",
+      "Product Walkthroughs",
+      "Explainer Videos",
+    ],
+    content: {
+      intro: [
+        "Most video projects do not stall in editing. They stall waiting for a demo login that works, a logo file nobody can find, or a claim that legal has not approved. A clear brief removes those delays before production starts — and it is the single biggest factor in whether a two-to-five-business-day package actually ships in two to five business days.",
+        "This guide is the checklist we wish every client sent on day one: what to prepare, in what form, and the red flags that tell you a studio is not asking the right questions.",
+      ],
+      summaryBox: {
+        headline: "The brief, in one screen",
+        points: [
+          "A working demo account with realistic data — not production credentials",
+          "One primary viewer and one action the video must drive",
+          "A ranked feature list: must-show, nice-to-show, do-not-show",
+          "Brand assets in editable form: logo, colours, fonts, product screenshots",
+          "Every claim approved in writing before the script is locked",
+          "One named reviewer who can approve script and final cut",
+        ],
+      },
+      sections: [
+        {
+          id: "demo-account",
+          heading: "1. A demo account the studio can actually record",
+          body: [
+            "If the video shows your product, the studio needs to click through it. Provide a dedicated demo or staging account loaded with realistic sample data — names, numbers, and content that look like a real customer's, with nothing confidential on screen.",
+            "Check the account yourself before sending it: log in from a clean browser, confirm every screen in the feature list is reachable, and make sure no two-factor prompt, expired trial banner, or empty-state screen will appear mid-recording. If parts of the product are unfinished, say so in the brief; a good studio can frame around them, but only if it knows in advance.",
+          ],
+          listItems: [
+            "Demo/staging login (never production credentials or real customer data)",
+            "Sample data that tells the story: a populated dashboard beats an empty one",
+            "A note on any screen that must not be shown (unreleased features, internal tools)",
+            "Access that stays valid for the whole production window, plus revisions",
+          ],
+        },
+        {
+          id: "audience-and-action",
+          heading: "2. One viewer, one action",
+          body: [
+            "The brief should name a single primary viewer — for example, an operations manager evaluating your tool against a spreadsheet — and the single action the video exists to drive: start a trial, book a demo, activate a feature, or stop filing support tickets about one workflow.",
+            "Everything else is secondary. When a script tries to speak to founders, end users, and investors at once, it ends up convincing none of them. If you genuinely need different messages for different viewers, that is a case for a package of shorter videos, not one longer one.",
+          ],
+        },
+        {
+          id: "feature-list",
+          heading: "3. A ranked feature list, not a feature dump",
+          body: [
+            "List the features in three tiers: must-show (the video fails without them), nice-to-show (include if time allows), and do-not-show (unreleased, deprecated, or legally sensitive). For each must-show feature, add one line on the outcome it creates for the viewer — the result on screen matters more than the clicks that produce it.",
+            "A dense, multi-step workflow is not a problem if the brief identifies where the payoff lands. In this LegalTech walkthrough, for example, the value is the settlement estimate at the end, so production can move quickly through the questionnaire stages and slow down at the result:",
+          ],
+          video: {
+            videoId: "gOwL0pCTMtU",
+            title: "Painworth LegalTech Claim Assessment Platform",
+            subtitle: "Workflow example: fast through data entry, slow at the payoff",
+          },
+        },
+        {
+          id: "brand-assets",
+          heading: "4. Brand assets in editable form",
+          body: [
+            "Send the logo as SVG or transparent PNG, brand colours as hex codes, and font names (or font files if they are licensed for this use). If the video needs product screenshots beyond what the demo account shows, export them at the largest size available rather than screenshotting a compressed slide deck.",
+            "Also flag anything the studio must match: an existing video style, a voiceover accent or gender preference, caption requirements, and the aspect ratios you need — a homepage hero, a help-centre embed, and a vertical social cut are different deliverables, and naming them in the brief is cheaper than re-rendering later.",
+          ],
+        },
+        {
+          id: "claims-approval",
+          heading: "5. Claims approved before the script locks",
+          body: [
+            "Any number, comparison, or outcome claim in the script — time saved, tickets reduced, accuracy improved — needs an owner on your side who can approve it in writing. Send the approved wording, or the source the studio may cite, with the brief.",
+            "This protects you twice: the video stays accurate, and production does not stop at the final cut while a claim is re-checked. If a claim cannot be substantiated, a good studio will rewrite around the workflow instead of inventing a statistic.",
+          ],
+          callout: {
+            type: "warning",
+            title: "Red flag",
+            text: "If a studio offers to add impressive-sounding results or testimonials you did not provide, walk away. Invented proof in a sales video is a liability, not an asset.",
+          },
+        },
+        {
+          id: "review-process",
+          heading: "6. One reviewer, agreed checkpoints",
+          body: [
+            "Name one person who can approve the script and the final cut, and agree the checkpoints up front: typically script approval, then a first cut, then final delivery with captions and formats. Consolidated feedback from one reviewer keeps revisions fast; contradictory notes from five stakeholders are the most common cause of slippage we see.",
+            "State your deadline and what drives it — a launch date, a Product Hunt day, a help-centre migration. A studio that knows the real deadline can sequence script, recording, and review around it instead of discovering it at the end.",
+          ],
+          listItems: [
+            "See how the checkpoints work in practice: [our production process](/process)",
+            "Compare package and single-video scope: [transparent pricing](/pricing)",
+            "Help-centre and tutorial libraries: [screencast tutorial service](/services/screencast-tutorials)",
+            "Product tours and demos: [SaaS walkthrough video service](/services/saas-walkthrough-video)",
+            "Ready to brief us? [Start a project](/contact) with the checklist above",
+          ],
+        },
+      ],
+      faqs: [
+        {
+          q: "How long does production take once the brief is ready?",
+          a: "With demo access, assets, and claims approved up front, our packages run 2–5 business days and a single screencast tutorial typically 24–48 hours. Most overruns trace back to missing access or unapproved claims, which is exactly what this checklist prevents.",
+        },
+        {
+          q: "Do I need a finished script before contacting a studio?",
+          a: "No. Send the viewer, the action, and the ranked feature list; scripting is part of production. If you already have a draft script, include it — it is useful input, and the studio can tighten it for voiceover timing and on-screen pacing.",
+        },
+        {
+          q: "What if my product is not finished yet?",
+          a: "Say which screens are final and which are mockups. A studio can record finished flows, recreate unfinished ones as clean UI animation, and label anything conceptual — as long as the brief is honest about what exists today.",
+        },
+        {
+          q: "Who should review the video on our side?",
+          a: "One named approver who knows the product and can sign off claims. Others can comment, but their notes should reach the studio consolidated through that person, at the agreed checkpoints.",
+        },
+      ],
+    },
+  },
+  {
     slug: "top-saas-product-walkthrough-examples",
     title: "Top 7 SaaS Product Walkthrough Examples That Drive Onboarding & Conversions",
     headline: "Deconstructing high-performing software walkthroughs, interactive UI tours, and onboarding demos.",
