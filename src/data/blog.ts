@@ -61,7 +61,7 @@ export const blogPosts: BlogPost[] = [
     metaDescription:
       "How much does a SaaS explainer video cost in 2026? Compare agency, marketplace and specialist rates, worked package examples, and package vs single-video pricing.",
     publishedAt: "2026-09-28",
-    updatedAt: "2026-12-09",
+    updatedAt: "2026-12-13",
     readingTime: "8 min read",
     category: "Pricing & ROI",
     featuredImage: "https://img.youtube.com/vi/p0v9DLSzjOU/maxresdefault.jpg",
@@ -251,7 +251,7 @@ export const blogPosts: BlogPost[] = [
             "Prepare a staging demo account: Populate your software with clean dummy data (realistic names, sample numbers, crisp avatars) rather than blank placeholder screens.",
             "List your top 3 'Aha!' moments: Don't try to cover every settings page. Highlight the single problem your software solves better than anyone else.",
             "Work directly with a specialist: Avoid middlemen agencies. Working directly with a video specialist who understands software UX ensures instant turnaround and zero miscommunication.",
-            "Ready to see real examples and rates? Explore our dedicated [SaaS Walkthrough Video Service](/services/saas-walkthrough-video), check our transparent [SaaS Video Production Pricing](/pricing), or inspect the [Prim Automation Case Study](/work/prim-automation) to see exact production specs.",
+            "Ready to see real examples and rates? Explore our dedicated [SaaS Walkthrough Video Service](/services/saas-walkthrough-video), check our transparent [SaaS Video Production Pricing](/pricing), or inspect the [Prim Automation Case Study](/work/prim-automation) to see exact production specs. Before you commission anything, our guide on [how to brief a video studio](/blog/how-to-brief-a-video-studio) lists what to prepare so quotes come back accurate.",
             "New to the format? Start with our [What Is an Explainer Video? guide](/blog/what-is-an-explainer-video) — definition, six types, length and 2026 costs — or go straight to our [Explainer Video Production Service](/services/explainer-video-production): single videos from $137 on sale until 31 Dec 2026 (regular $195), campaign packages from $314 on sale (regular $449).",
           ],
         },
@@ -430,7 +430,7 @@ export const blogPosts: BlogPost[] = [
     metaDescription:
       "Explore 7 standout SaaS product walkthrough examples in 2026. Learn how UI zooms, stabilized cursor physics, and clear narrative arcs convert visitors into trial users.",
     publishedAt: "2026-09-28",
-    updatedAt: "2026-09-28",
+    updatedAt: "2026-12-13",
     readingTime: "7 min read",
     category: "Case Studies",
     featuredImage: "https://img.youtube.com/vi/2ZtQX_lXHOs/maxresdefault.jpg",
@@ -525,7 +525,7 @@ export const blogPosts: BlogPost[] = [
             "2. The First Action (0:15 – 0:45): Open your app and demonstrate the single quickest action that gives them a win.",
             "3. The Magic Moment (0:45 – 1:15): Reveal the automated result, dashboard visualization, or generated output that proves your software's superiority.",
             "4. The Clear CTA (1:15 – 1:30): Tell the viewer exactly what to do next—start a 14-day free trial or book a quick onboarding call.",
-            "Want professional execution? Check our [SaaS Walkthrough Video Service](/services/saas-walkthrough-video), compare [Transparent Video Pricing](/pricing), or explore our [Zestbrief AI Walkthrough](/work/zestbrief-ai-meeting-saas) and [METRADE Fintech Tour](/work/metrade-promo).",
+            "Want professional execution? Check our [SaaS Walkthrough Video Service](/services/saas-walkthrough-video), compare [Transparent Video Pricing](/pricing), or explore our [Zestbrief AI Walkthrough](/work/zestbrief-ai-meeting-saas) and [METRADE Fintech Tour](/work/metrade-promo). To get a walkthrough like these made, start with [how to brief a video studio](/blog/how-to-brief-a-video-studio) so the first draft lands close.",
           ],
         },
       ],
@@ -551,14 +551,14 @@ export const blogPosts: BlogPost[] = [
   },
   {
     slug: "ai-ugc-video-ads-cost-roi-guide",
-    title: "AI UGC Video Ads vs. Traditional Creators: Cost, ROI & Performance Guide (2026)",
+    title: "AI UGC Video Ads vs Traditional Creators: Cost & ROI (2026)",
     headline: "Why high-growth SaaS, mobile apps, and DTC brands are switching to AI-generated UGC and product video ads.",
     excerpt:
       "Tired of spending $2,500+ on creator agencies for inconsistent UGC? Here is the honest breakdown of AI UGC video ads: real production costs ($200–$300/ad), conversion benchmarks, 3-second hook strategies, and how to scale ad testing in 2026.",
     metaDescription:
       "Complete 2026 guide to AI UGC video ads and AI product videos. Compare traditional creator costs vs AI UGC rates ($200–$300/ad), ROI benchmarks, TikTok & Meta hook strategies.",
     publishedAt: "2026-09-29",
-    updatedAt: "2026-09-29",
+    updatedAt: "2026-12-13",
     readingTime: "8 min read",
     category: "AI Video & Ads",
     featuredImage: "https://img.youtube.com/vi/kqmPTZOBv9k/maxresdefault.jpg",
@@ -680,14 +680,14 @@ export const blogPosts: BlogPost[] = [
   },
   {
     slug: "screencast-tutorial-vs-saas-walkthrough-guide",
-    title: "Screencast Tutorials vs. SaaS Walkthroughs vs. Motion Explainers: Which Video Does Your Product Need?",
+    title: "Screencast vs SaaS Walkthrough vs Motion Explainer: Which to Choose?",
     headline: "A practical decision framework for software teams choosing between $195 screencasts, $349 walkthroughs, and $1,200 motion explainers.",
     excerpt:
       "Should you build a simple screencast, a fancy SaaS walkthrough with 3D zooms, or a full custom UI motion explainer? Compare pricing, production timelines, conversion goals, and viewer retention across all three formats.",
     metaDescription:
       "Screencast ($195/60s) vs walkthrough ($349/60s) vs custom UI motion explainer ($1,200–$1,800)? Compare cost, timeline, and conversion goals.",
     publishedAt: "2026-09-29",
-    updatedAt: "2026-09-29",
+    updatedAt: "2026-12-13",
     readingTime: "7 min read",
     category: "Production Guides",
     featuredImage: "https://img.youtube.com/vi/0QOVOmNEFME/maxresdefault.jpg",
@@ -806,14 +806,14 @@ export const blogPosts: BlogPost[] = [
   },
   {
     slug: "saas-motion-graphics-guide-2026",
-    title: "The 2026 SaaS Motion Graphics Guide: Why High-Growth Software Uses UI Animation",
+    title: "SaaS Motion Graphics Guide 2026: UI Animation That Sells",
     headline: "How custom 2D/3D UI motion graphics, kinetic feature reveals, and dynamic device framing drive 40%+ higher conversion on SaaS landing pages.",
     excerpt:
       "Planning a SaaS launch or homepage redesign? Discover why leading software platforms are replacing plain screen recordings with vector UI motion graphics, how to structure a 60-second explainer, and what agency-grade motion design costs in 2026 ($1,200–$1,800).",
     metaDescription:
       "Learn how SaaS companies use custom 2D/3D UI motion graphics explainers to boost landing page conversions. Compare costs ($1,200–$1,800), production steps, and real examples.",
     publishedAt: "2026-10-06",
-    updatedAt: "2026-10-06",
+    updatedAt: "2026-12-13",
     readingTime: "8 min read",
     category: "Production Guides",
     featuredImage: "https://img.youtube.com/vi/jzb-LpUo2i8/maxresdefault.jpg",
@@ -951,14 +951,14 @@ export const blogPosts: BlogPost[] = [
   },
 {
     slug: "product-demo-video-vs-explainer-video",
-    title: "Product Demo Video vs. Explainer Video: What's the Difference and Which Do You Need?",
+    title: "Product Demo vs Explainer Video: Which Does Your SaaS Need?",
     headline: "A plain-English comparison for SaaS and app teams deciding where to invest their video budget.",
     excerpt:
       "Product demos show the real software; explainer videos teach a concept, often with animation. Learn the differences in purpose, cost, and placement, and how to choose the right one.",
     metaDescription:
       "Product demo video vs explainer video: compare purpose, format, funnel stage, and cost for SaaS and apps, plus a simple framework for choosing the right video for your goal.",
     publishedAt: "2026-11-05",
-    updatedAt: "2026-11-05",
+    updatedAt: "2026-12-13",
     readingTime: "6 min read",
     category: "Strategy",
     featuredImage: "https://img.youtube.com/vi/ruSnnvafJdc/maxresdefault.jpg",
@@ -1215,7 +1215,7 @@ export const blogPosts: BlogPost[] = [
     metaDescription:
       "SaaS animated explainer videos explained: what they are, how they are produced, how long they take, what they cost, and where to place them for maximum conversion.",
     publishedAt: "2026-11-05",
-    updatedAt: "2026-11-05",
+    updatedAt: "2026-12-13",
     readingTime: "7 min read",
     category: "Production Guides",
     featuredImage: "https://img.youtube.com/vi/fQ7YXzamRvQ/maxresdefault.jpg",
@@ -1318,6 +1318,7 @@ export const blogPosts: BlogPost[] = [
           body: [
             "The most common mistake is explaining features instead of outcomes: nobody signs up for a dashboard, they sign up for the result the dashboard creates. The second is length creep — every added feature feels essential to the team and invisible to the viewer, so hold the line at one problem and one promise.",
             "The third is skipping captions. A large share of social and in-feed viewing happens muted, so burned-in captions or a caption file should ship with every export. Finally, treat the call to action as part of the script, not an end screen afterthought: the viewer should hear exactly what to do next while the story's payoff is still fresh.",
+            "If you want this produced for you, our [Explainer Video Production Service](/services/explainer-video-production) covers script, storyboard, animation and voiceover, with current package and single-video rates on the [Pricing Page](/pricing).",
           ],
         },
       ],
@@ -1348,9 +1349,9 @@ export const blogPosts: BlogPost[] = [
     excerpt:
       "The style of your explainer video shapes how your product feels before a single feature is mentioned. Compare 7 animation styles used by SaaS and app teams, what each does best, and how to choose.",
     metaDescription:
-      "Compare 7 animated explainer video styles for SaaS: 2D character animation, motion graphics, screencast hybrids, whiteboard, 3D, isometric, and cutout — with best uses and budget notes.",
+      "Compare 7 animated explainer video styles for SaaS — character, motion graphics, screencast hybrid, whiteboard, 3D, isometric and cutout — with best uses.",
     publishedAt: "2026-11-05",
-    updatedAt: "2026-11-05",
+    updatedAt: "2026-12-13",
     readingTime: "6 min read",
     category: "Strategy",
     featuredImage: "https://img.youtube.com/vi/4E72rncOnBc/maxresdefault.jpg",
@@ -1427,7 +1428,7 @@ export const blogPosts: BlogPost[] = [
           id: "comparison",
           heading: "Side-by-Side: Matching Style to Goal",
           body: [
-            "Start from the job the video must do, not from the style you personally like. Emotional persuasion points to characters. Feature clarity points to motion graphics or a hybrid. Teaching points to whiteboard. Premium launch impressions point to 3D. System explanation points to isometric. Brand personality on a budget points to collage. Once the style is picked, our [Explainer Video Production Service](/services/explainer-video-production) produces a 60-second explainer from $349 as a single video (campaign packages from $449) in 48 to 72 hours.",
+            "Start from the job the video must do, not from the style you personally like. Emotional persuasion points to characters. Feature clarity points to motion graphics or a hybrid. Teaching points to whiteboard. Premium launch impressions point to 3D. System explanation points to isometric. Brand personality on a budget points to collage. Once the style is picked, our [Explainer Video Production Service](/services/explainer-video-production) produces a 60-second explainer from $349 as a single video (campaign packages from $449) in 48 to 72 hours. Current rates for every format are on the [Pricing Page](/pricing), and if you are torn between the two most common styles, our [Motion Graphics vs Animation](/blog/motion-graphics-vs-animation-saas) comparison breaks down that specific choice.",
           ],
           table: {
             headers: ["Style", "Best for", "Budget level"],
@@ -1470,14 +1471,14 @@ export const blogPosts: BlogPost[] = [
   },
 {
     slug: "motion-graphics-vs-animation-saas",
-    title: "Motion Graphics vs Animation: What Is the Difference, and Which Does Your SaaS Video Need?",
+    title: "Motion Graphics vs Animation: Which Does Your SaaS Video Need?",
     headline: "Two terms the video industry uses loosely — defined plainly, with a decision framework for software teams.",
     excerpt:
       "Motion graphics and animation are not the same thing, and the difference decides what your video costs and how it feels. A clear breakdown for SaaS teams choosing a production style.",
     metaDescription:
       "Motion graphics vs animation: definitions, strengths, and costs compared — plus how SaaS explainer and walkthrough videos combine both, and how to choose for your product.",
     publishedAt: "2026-11-05",
-    updatedAt: "2026-11-05",
+    updatedAt: "2026-12-13",
     readingTime: "6 min read",
     category: "Production Guides",
     featuredImage: "https://img.youtube.com/vi/P8ceM6b5eDc/maxresdefault.jpg",
@@ -1565,6 +1566,7 @@ export const blogPosts: BlogPost[] = [
           body: [
             "Ask three questions. First, what is the video's job — emotional persuasion, product clarity, or teaching? Persuasion can justify characters; clarity and teaching almost always favor motion graphics. Second, how often will this video need updates? Fast-changing products should avoid heavy character scenes that lock the story in place. Third, where will it run? Homepage heroes can carry a story; in-product and help-center placements need clarity first.",
             "If you are unsure, start with motion graphics and add one short animated character moment at the open. You get the clarity and the revision-friendly budget, with just enough humanity to make the story land.",
+            "For the software-specific version of this decision, see our [SaaS Motion Graphics Guide](/blog/saas-motion-graphics-guide-2026). If you want it produced for you, our [Explainer Video Production Service](/services/explainer-video-production) covers both styles, with current rates on the [Pricing Page](/pricing).",
           ],
         },
       ],
@@ -1595,9 +1597,9 @@ export const blogPosts: BlogPost[] = [
     excerpt:
       "AI makes it cheap to produce UGC-style ads, which means the bottleneck is no longer production — it is the first three seconds. This guide breaks down the hook types that stop the scroll, and a simple testing system for finding your winners.",
     metaDescription:
-      "AI UGC ad hooks decide whether viewers stay or skip. Learn the hook types that work, how to produce variations fast, and how to test the first 3 seconds before scaling ad spend.",
+      "AI UGC ad hooks decide whether viewers stay or skip. Learn the hook types that work and how to test the first 3 seconds before scaling ad spend.",
     publishedAt: "2026-11-11",
-    updatedAt: "2026-11-11",
+    updatedAt: "2026-12-13",
     readingTime: "6 min read",
     category: "AI Video & Ads",
     featuredImage: "https://img.youtube.com/vi/AF_MrFEaAMU/maxresdefault.jpg",
@@ -1829,9 +1831,9 @@ export const blogPosts: BlogPost[] = [
     excerpt:
       "Most SaaS demo scripts fail before production starts: they open with the company, tour features in menu order, and end without asking for anything. This template gives you the 60-second structure, a timing table, and a fill-in script skeleton that works for walkthroughs, homepage demos, and sales follow-ups.",
     metaDescription:
-      "Learn how to write a SaaS demo video script with a proven 60-second structure: hook, problem, demo beats, proof, and call to action — plus a timing table and template you can copy.",
+      "Write a SaaS demo video script with a proven 60-second structure: hook, problem, demo beats, proof and CTA — plus a timing table and copy-ready template.",
     publishedAt: "2026-11-11",
-    updatedAt: "2026-11-11",
+    updatedAt: "2026-12-13",
     readingTime: "7 min read",
     category: "Production Guides",
     featuredImage: "https://img.youtube.com/vi/dYvGjP_Bi60/maxresdefault.jpg",
@@ -1909,7 +1911,7 @@ export const blogPosts: BlogPost[] = [
           body: [
             "Copy this skeleton and replace the brackets. It is deliberately plain — the polish comes from the specifics of your product, not from clever wording.",
             "HOOK: 'If you [specific situation], you already know [specific pain].' PROBLEM: 'Doing it the usual way means [cost in time, errors, or money] — every [day/week/month].' DEMO: 'With [product], you [action] — and [outcome appears]. Then [second action], and [second outcome]. Finally, [third outcome], without [old painful step].' PROOF: 'Teams like [customer type] use it to [result].' CTA: 'Start your free trial at [domain] — [one low-friction detail, e.g. no card required].'",
-            "Written out at natural length, that skeleton lands at 130–150 words — a full 60-second script. If your draft runs long, the problem block is usually where the fat is; if it runs short, add one more demo beat rather than more setup.",
+            "Written out at natural length, that skeleton lands at 130–150 words — a full 60-second script. If your draft runs long, the problem block is usually where the fat is; if it runs short, add one more demo beat rather than more setup. For the same structure broken into timed shots with word budgets, use our [60-Second Product Demo Script Template](/blog/60-second-product-demo-script-template).",
           ],
         },
         {
@@ -1948,9 +1950,9 @@ export const blogPosts: BlogPost[] = [
     excerpt:
       "Onboarding videos fail when they tour the product instead of completing the user's first task. This guide covers the nine practices that make onboarding video work: task-first planning, ruthless length control, placement where questions happen, and a maintenance habit that keeps videos true after every release.",
     metaDescription:
-      "SaaS onboarding videos that reduce support tickets: 9 best practices covering task-first planning, ideal length, placement in-app and in the help center, and keeping videos current.",
+      "SaaS onboarding videos that reduce support tickets: 9 best practices on task-first planning, length, in-app and help-centre placement, and keeping videos current.",
     publishedAt: "2026-11-11",
-    updatedAt: "2026-11-11",
+    updatedAt: "2026-12-13",
     readingTime: "6 min read",
     category: "Strategy",
     featuredImage: "https://img.youtube.com/vi/npUb2yMfLPo/maxresdefault.jpg",
@@ -2015,7 +2017,7 @@ export const blogPosts: BlogPost[] = [
           heading: "How Many Videos, and How Long Should They Be?",
           body: [
             "Most SaaS products should start with three to five videos: the path from signup to the first meaningful result, broken at its natural wins. Account setup, the core creation task, the first share or invite, and the first report or export cover the majority of early tickets for typical tools. Add videos only when a question repeats — the inbox, not enthusiasm, should commission new ones.",
-            "On length, the honest answer is 'as long as the task takes, and not a second longer.' In practice that lands between one and three minutes for onboarding tasks. Welcome and orientation videos are the exception, not the model — keep them under a minute and point them at the first task video rather than touring the product.",
+            "On length, the honest answer is 'as long as the task takes, and not a second longer.' In practice that lands between one and three minutes for onboarding tasks. Welcome and orientation videos are the exception, not the model — keep them under a minute and point them at the first task video rather than touring the product. Our length guide, [How Long Should a SaaS Onboarding Video Be?](/blog/how-long-should-saas-onboarding-video-be), gives target runtimes by use case.",
           ],
           callout: {
             type: "stat",
@@ -2062,7 +2064,7 @@ export const blogPosts: BlogPost[] = [
     metaDescription:
       "What is an explainer video? Definition, 6 types, ideal length (60-90s), real 2026 costs, and examples from produced SaaS and app videos.",
     publishedAt: "2026-11-18",
-    updatedAt: "2026-11-18",
+    updatedAt: "2026-12-13",
     readingTime: "8 min read",
     category: "Production Guides",
     featuredImage: "https://img.youtube.com/vi/M5CJdH4k8wU/maxresdefault.jpg",
@@ -2109,7 +2111,7 @@ export const blogPosts: BlogPost[] = [
           heading: "The 6 Main Types of Explainer Video",
           body: [
             "Explainer video is a category, not a single format. The style should follow what you are explaining, not what looks fashionable. A software dashboard needs a different treatment from a physical product, and a training process needs a different one again.",
-            "Most software explainers are motion graphics, screencast, or a hybrid of the two: animation carries the story, and real interface footage proves the product works. Our guide to [Animated Explainer Video Styles](/blog/animated-explainer-video-styles) breaks down the animated styles in more detail, with examples of each.",
+            "Most software explainers are motion graphics, screencast, or a hybrid of the two: animation carries the story, and real interface footage proves the product works. Our guide to [Animated Explainer Video Styles](/blog/animated-explainer-video-styles) breaks down the animated styles in more detail, with examples of each, and our [SaaS Animated Explainer Video Guide](/blog/saas-animated-explainer-video-guide) covers production, cost and placement for software teams specifically.",
           ],
           table: {
             headers: ["Type", "What it looks like", "Best for"],
@@ -2261,9 +2263,9 @@ export const blogPosts: BlogPost[] = [
     excerpt:
       "A demo video is made or lost at the script stage, and 60 seconds gives you roughly 140 words. This template breaks the minute into seven timed scenes — hook, problem, solution, two walkthrough beats, proof, call to action — with a fill-in skeleton and a worked example you can adapt today.",
     metaDescription:
-      "A 60-second product demo script template with shot-by-shot timings: hook, problem, solution, walkthrough beats, proof, and CTA — plus word budgets, a fill-in skeleton, and a worked example.",
+      "A 60-second product demo script template with shot-by-shot timings, word budgets, a fill-in skeleton and a worked example: hook to CTA in one minute.",
     publishedAt: "2026-12-01",
-    updatedAt: "2026-12-01",
+    updatedAt: "2026-12-13",
     readingTime: "8 min read",
     category: "Production Guides",
     featuredImage: "https://img.youtube.com/vi/4XKq7qGnJus/maxresdefault.jpg",
@@ -2414,9 +2416,9 @@ export const blogPosts: BlogPost[] = [
     excerpt:
       "Most onboarding videos are either too long to finish or too short to teach. This guide gives the length for each onboarding use case — welcome, first-win walkthrough, feature how-to, admin setup, and update clips — plus the completion and ticket signals that tell you when to cut or split.",
     metaDescription:
-      "How long should a SaaS onboarding video be? A length guide by use case: welcome 30–60s, first-win walkthrough 2–3 min, feature clips 30–90s — plus how to measure and fix length.",
+      "How long should a SaaS onboarding video be? Lengths by use case: welcome 30–60s, first-win walkthrough 2–3 min, feature clips 30–90s — plus how to fix length.",
     publishedAt: "2026-12-01",
-    updatedAt: "2026-12-01",
+    updatedAt: "2026-12-13",
     readingTime: "8 min read",
     category: "Strategy",
     featuredImage: "https://img.youtube.com/vi/2LguCXv3IsY/maxresdefault.jpg",
