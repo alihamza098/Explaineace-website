@@ -7,14 +7,14 @@ import { siteConfig } from "@/data/siteConfig";
 export const metadata: Metadata = {
   title: "Privacy Policy",
   description:
-    "Privacy Policy for EXPLAINERACE by Ali. How we protect client project data, demo sandbox credentials, NDA agreements, and website analytics.",
+    "Privacy Policy for EXPLAINERACE by Ali. How we protect client project data, demo sandbox credentials, NDA agreements, cookies, analytics, and advertising.",
   alternates: {
     canonical: "https://explainerace.com/privacy",
   },
   openGraph: {
     title: "Privacy Policy | EXPLAINERACE",
     description:
-      "Privacy Policy for EXPLAINERACE by Ali. How we protect client project data, demo sandbox credentials, NDA agreements, and website analytics.",
+      "Privacy Policy for EXPLAINERACE by Ali. How we protect client project data, demo sandbox credentials, NDA agreements, cookies, analytics, and advertising.",
     url: "https://explainerace.com/privacy",
     type: "website",
     images: [
@@ -30,7 +30,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "Privacy Policy | EXPLAINERACE",
     description:
-      "Privacy Policy for EXPLAINERACE by Ali. How we protect client project data, demo sandbox credentials, NDA agreements, and website analytics.",
+      "Privacy Policy for EXPLAINERACE by Ali. How we protect client project data, demo sandbox credentials, NDA agreements, cookies, analytics, and advertising.",
     images: ["https://img.youtube.com/vi/M5CJdH4k8wU/maxresdefault.jpg"],
   },
 };
@@ -48,7 +48,7 @@ export default function PrivacyPage() {
             Privacy Policy & Client Data Security
           </h1>
           <p className="mt-4 text-sm sm:text-base text-slate-400 leading-relaxed">
-            Last updated: October 2026. At EXPLAINERACE (operated by Ali), we treat your proprietary software, pre-release interfaces, and customer data with bank-grade discretion.
+            Last updated: December 2026. At EXPLAINERACE (operated by Ali), we treat your proprietary software, pre-release interfaces, and customer data with bank-grade discretion.
           </p>
         </div>
 
@@ -100,7 +100,23 @@ export default function PrivacyPage() {
           </section>
 
           <section className="p-6 sm:p-8 rounded-2xl bg-surface-card border border-white/[0.08] space-y-3">
-            <h2 className="text-xl font-bold text-white">5. Contact Regarding Privacy Inquiries</h2>
+            <h2 className="text-xl font-bold text-white flex items-center gap-2">
+              <Eye className="w-5 h-5 text-brand-400" />
+              <span>5. Cookies, Analytics & Advertising</span>
+            </h2>
+            <p>
+              This website may use cookies and similar technologies to understand how visitors use our pages and, where advertising is enabled, to display advertisements. Third parties, including Google, may place and read cookies on your browser, or use web beacons and IP addresses, to collect information as a result of advertising being served on this website.
+            </p>
+            <p>
+              Google and its partners may use advertising cookies to serve personalised advertisements based on your visits to this and other websites. You can opt out of personalised advertising through Google Ads Settings, and you can control or delete cookies through your browser settings. Where consent is required, including for visitors in the European Economic Area, the United Kingdom and Switzerland, advertising and related cookies are used in line with the choices made through the consent message shown on this website.
+            </p>
+            <p>
+              Embedded content, such as YouTube videos, may also set cookies or collect usage data under the relevant provider’s privacy policy when you interact with it.
+            </p>
+          </section>
+
+          <section className="p-6 sm:p-8 rounded-2xl bg-surface-card border border-white/[0.08] space-y-3">
+            <h2 className="text-xl font-bold text-white">6. Contact Regarding Privacy Inquiries</h2>
             <p>
               If you have specific data handling agreements, enterprise security questionnaires, or custom NDA requirements, please contact Ali directly at:
             </p>
