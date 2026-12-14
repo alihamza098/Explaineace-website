@@ -144,6 +144,7 @@ export default function RootLayout({
   return (
     <html lang="en" className={`dark ${inter.variable}`} suppressHydrationWarning>
       <head>
+        <meta name="google-adsense-account" content="ca-pub-5251798527185191" />
         <meta
           name="p:domain_verify"
           content="ff232ba86b16a3b241cacb8c680f9841"
