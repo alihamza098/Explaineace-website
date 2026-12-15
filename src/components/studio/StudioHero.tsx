@@ -4,12 +4,9 @@ import React, { useState, useEffect, useRef } from "react";
 import { Play, ArrowRight, Pause, Volume2, Sparkles, CheckCircle2, Film } from "lucide-react";
 import { SaleBadge } from "@/components/SaleBadge";
 
-// Single poster source for the hero reel (F18 / P-Perf-3): the <video poster>
-// below is the ONLY fetch of this image — the old next/image poster fetch
-// was removed. (A film-still poster exists locally at /hero/hero-still.jpg
-// but cannot be pushed via the GitHub connector, which rejects binary files;
-// the tracked poster webp is used until the still is committed via git.)
-const HERO_POSTER_SRC = "/hero/explainerace-saas-product-video-studio-hero-poster-play.webp";
+// Single poster source for the hero film: the <video poster> below is the
+// ONLY fetch of this image — no separate next/image poster fetch.
+const HERO_POSTER_SRC = "/hero/explainerace-studio-film-hero-poster.webp";
 
 export const StudioHero: React.FC = () => {
   const [isPlaying, setIsPlaying] = useState(false);
@@ -170,13 +167,13 @@ export const StudioHero: React.FC = () => {
                 type="button"
                 onClick={handlePlayVideo}
                 className="inline-flex items-center justify-center gap-2.5 text-sm font-semibold text-white bg-white/[0.06] hover:bg-white/[0.12] border border-white/[0.12] hover:border-white/25 px-6 py-3.5 rounded-full backdrop-blur-md transition-all duration-200 hover:-translate-y-0.5 group"
-                aria-label="Watch ExplainerAce launch film (0:38)"
+                aria-label="Watch ExplainerAce studio film (1:10)"
               >
                 <span className="w-6 h-6 rounded-full bg-[#D4FF3A]/20 flex items-center justify-center text-[#D4FF3A] group-hover:scale-110 transition-transform">
                   <Play className="w-3 h-3 fill-current ml-0.5" />
                 </span>
-                <span>Watch launch film</span>
-                <span className="text-xs text-slate-400 font-mono">(0:38)</span>
+                <span>Watch studio film</span>
+                <span className="text-xs text-slate-400 font-mono">(1:10)</span>
               </button>
 
               {/* Text link: Explore packages */}
@@ -214,7 +211,7 @@ export const StudioHero: React.FC = () => {
                 playsInline
                 preload="metadata"
                 poster={HERO_POSTER_SRC}
-                src="/hero/explainerace-saas-product-video-studio-hero-1080p-web.mp4"
+                src="/hero/explainerace-studio-film-hero-720p-web.mp4"
                 className="w-full h-full object-cover relative z-10"
                 onPlay={() => setIsPlaying(true)}
                 onPause={() => setIsPlaying(false)}
@@ -251,7 +248,7 @@ export const StudioHero: React.FC = () => {
                     </div>
 
                     <div className="px-2.5 py-1 rounded-full bg-black/75 backdrop-blur-md border border-[#D4FF3A]/30 text-[11px] font-mono font-semibold text-[#D4FF3A]">
-                      1080p · 0:38
+                      HD · 1:10
                     </div>
                   </div>
 
@@ -266,7 +263,7 @@ export const StudioHero: React.FC = () => {
                       <Volume2 className="w-3.5 h-3.5 text-[#D4FF3A]" />
                       <span>Click to watch with sound</span>
                     </div>
-                    <span className="text-[11px] font-mono text-warm-400">38.3s</span>
+                    <span className="text-[11px] font-mono text-warm-400">69.8s</span>
                   </div>
                 </div>
               )}
@@ -278,7 +275,7 @@ export const StudioHero: React.FC = () => {
                 <Film className="w-3.5 h-3.5 text-[#D4FF3A]" />
                 <span>ExplainerAce Official Studio Reel</span>
               </span>
-              <span>1920×1080 · 30fps</span>
+              <span>1280×720 · 30fps</span>
             </div>
 
             {/* Transcript / summary of the 38s reel (F14). Written only from
@@ -287,13 +284,12 @@ export const StudioHero: React.FC = () => {
                 actual narration, which is not published anywhere on the site). */}
             <p className="mt-3 w-full max-w-[560px] px-2 text-xs text-slate-400 leading-relaxed">
               <span className="font-semibold text-slate-300">
-                About this reel (0:38):{" "}
+                About this film (1:10):{" "}
               </span>
-              A fast cut through the studio&apos;s work — a dark-mode SaaS launch
-              film with 3D UI motion, a narrated walkthrough with focal zooms
-              and cursor highlights, and matching social edits in 16:9, 1:1 and
-              9:16. It previews the same campaign system on this page: one
-              master film, plus social cuts ready for every screen.
+              Why visitors skim past brilliant products — and how ExplainerAce
+              turns software into launch films, walkthroughs, app previews,
+              tutorials and AI creator ads, with matching 16:9, 1:1 and 9:16
+              cuts, delivered in days with two revision rounds.
             </p>
           </div>
         </div>
