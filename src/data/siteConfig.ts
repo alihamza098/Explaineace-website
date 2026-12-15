@@ -60,6 +60,10 @@ export const siteConfig = {
       desc: "Fast, low-cost international bank wire and credit card payments via official Payoneer business invoices.",
     },
   },
+  linkedin: {
+    pageUrl: "https://www.linkedin.com/company/explainerace/",
+    profileUrl: "https://www.linkedin.com/in/alihamza-explainerace/",
+  },
   youtube: {
     channelName: "ExplainerAce",
     channelUrl: "https://www.youtube.com/@Explainerace",

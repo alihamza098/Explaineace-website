@@ -95,6 +95,7 @@ const jsonLd = {
   "image": "https://img.youtube.com/vi/M5CJdH4k8wU/maxresdefault.jpg",
   "telephone": siteConfig.whatsapp.number,
   "email": siteConfig.contactEmail,
+  "sameAs": [siteConfig.linkedin.pageUrl, siteConfig.youtube.channelUrl],
   "priceRange": "$$$",
   "founder": {
     "@type": "Person",
@@ -104,6 +105,7 @@ const jsonLd = {
       siteConfig.fiverrProfiles[0].url,
       siteConfig.fiverrProfiles[1].url,
       siteConfig.youtube.playlistUrl,
+      siteConfig.linkedin.profileUrl,
     ],
   },
   "areaServed": "Worldwide",

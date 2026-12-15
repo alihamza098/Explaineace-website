@@ -1,7 +1,7 @@
 import React from "react";
 import Link from "next/link";
 import { Video, Star, ExternalLink, Mail, ShieldCheck, CheckCircle2 } from "lucide-react";
-import { YoutubeIcon, WhatsAppIcon, UpworkIcon } from "@/components/Icons";
+import { YoutubeIcon, WhatsAppIcon, UpworkIcon, LinkedinIcon } from "@/components/Icons";
 import { siteConfig } from "@/data/siteConfig";
 
 import { BrandLogo } from "@/components/BrandLogo";
@@ -136,6 +136,20 @@ export const Footer: React.FC = () => {
                 >
                   <Mail className="w-4 h-4 text-accent-cyan shrink-0" />
                   <span className="truncate">{siteConfig.contactEmail}</span>
+                </a>
+              </li>
+
+              {/* LinkedIn */}
+              <li>
+                <a
+                  href={siteConfig.linkedin.pageUrl}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="inline-flex items-center min-h-11 py-1.5 gap-2 text-slate-300 hover:text-white transition-colors group text-sm"
+                >
+                  <LinkedinIcon className="w-4 h-4 text-sky-400 shrink-0" />
+                  <span>LinkedIn: ExplainerAce</span>
+                  <ExternalLink className="w-3.5 h-3.5 text-slate-500 group-hover:text-white transition-colors" />
                 </a>
               </li>
 
