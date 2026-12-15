@@ -289,6 +289,181 @@ export const blogPosts: BlogPost[] = [
     },
   },
   {
+    slug: "saas-product-launch-video-checklist",
+    title: "SaaS Product Launch Video Checklist: Assets & Order",
+    headline: "The hero film, teaser, announcement and social cuts a launch actually needs — and the order to post them.",
+    excerpt:
+      "A SaaS launch needs more than one film. This checklist covers the hero launch video, teaser, announcement post, feature spotlight, Product Hunt and homepage use, captions, formats, and the posting order that ties them together.",
+    metaDescription:
+      "SaaS product launch video checklist: hero film, teaser, announcement, feature spotlight, Product Hunt use, captions, formats and posting order.",
+    publishedAt: "2026-12-15",
+    updatedAt: "2026-12-15",
+    readingTime: "7 min read",
+    category: "Strategy",
+    featuredImage: "https://img.youtube.com/vi/GCy-uIpd3kw/maxresdefault.jpg",
+    author: {
+      name: "Ali",
+      role: "Software Video Specialist & Founder of EXPLAINERACE",
+      avatar: "https://img.youtube.com/vi/2ZtQX_lXHOs/hqdefault.jpg",
+    },
+    tags: [
+      "Product Launch",
+      "SaaS Marketing",
+      "Launch Videos",
+      "Product Hunt",
+      "Video Strategy",
+    ],
+    content: {
+      intro: [
+        "Most SaaS launches do not fail because the launch film was weak. They fail because the film was the only asset: nothing to tease with the week before, nothing vertical for social on the day, no captioned cut for the homepage, and no follow-up feature video once the announcement spike passed.",
+        "This checklist treats a launch as a small asset sequence rather than a single video. It covers what to make, what each piece is for, where it goes — homepage, Product Hunt, social, email, help centre — and the order to post them in. Every item maps to a file you can plan, brief and check off before launch day, not improvise during it.",
+      ],
+      summaryBox: {
+        headline: "The launch asset sequence, in one screen",
+        points: [
+          "Hero launch film (30–60s): the one story — problem, product, payoff — for homepage and Product Hunt",
+          "Teaser cut (6–15s): one striking moment, posted days before launch, no feature list",
+          "Announcement cut: the hero film captioned and cropped for each social channel on launch day",
+          "Feature spotlight (30–60s): one workflow in depth, posted after the announcement",
+          "Captions on every public cut; 16:9, 1:1 and 9:16 exports checked for UI legibility",
+          "Posting order: teaser → announcement → hero on homepage/Product Hunt → feature spotlight → onboarding/help follow-up",
+        ],
+      },
+      sections: [
+        {
+          id: "asset-sequence",
+          heading: "1. Plan the sequence, not a single film",
+          body: [
+            "Before briefing anyone, list the assets and the job of each one. If two assets do the same job for the same audience on the same day, cut one. The table below is the default sequence we recommend for a SaaS product or major feature launch:",
+          ],
+          table: {
+            headers: ["Asset", "Length", "Job", "Where it goes"],
+            rows: [
+              ["Teaser cut", "6–15s", "Create curiosity; one moment only", "Social, email header, community posts"],
+              ["Hero launch film", "30–60s", "Tell the whole story: problem → product → payoff", "Homepage hero, Product Hunt, launch post"],
+              ["Announcement cuts", "15–30s each", "Carry the news natively on each channel", "LinkedIn, X, YouTube Shorts, Instagram"],
+              ["Feature spotlight", "30–60s", "Prove one workflow end to end", "Blog/changelog, social, sales follow-up"],
+              ["Onboarding or help video", "1–3 min", "Teach the first task after sign-up", "Help centre, onboarding email, in-app"],
+            ],
+          },
+        },
+        {
+          id: "hero-film",
+          heading: "2. The hero launch film: one story, real product",
+          body: [
+            "The hero film is the asset everything else is cut from, so it carries the full story in under a minute: the problem in the viewer's own terms, the product solving it on screen, and the visible result. Open inside the product, not on a logo animation — launch viewers decide in the first seconds whether this is for them.",
+            "Keep it to one primary viewer and one action. A launch film that tries to speak to founders, developers and operations teams at once usually convinces none of them; the feature spotlight and help videos are where secondary audiences get their depth. This 27-second launch promo is an example of the format — premium positioning and the core workspace story, with no attempt to teach the product:",
+          ],
+          video: {
+            videoId: "ruSnnvafJdc",
+            title: "Orbitra One — SaaS Product Launch Promo",
+            subtitle: "Hero-film example: positioning and story first, teaching later",
+          },
+          listItems: [
+            "Script locked before production: every claim approved in writing (see [how to brief a video studio](/blog/how-to-brief-a-video-studio))",
+            "Real product UI or faithful rebuilt UI — never stock footage standing in for your software",
+            "One clear end card: product name, one-line promise, single call to action",
+            "Master exported clean (no burned-in captions) plus a captioned version for muted autoplay",
+          ],
+        },
+        {
+          id: "teaser-and-announcement",
+          heading: "3. Teaser first, announcement on the day",
+          body: [
+            "The teaser is not a trailer with a feature list. It is one striking moment — the dashboard resolving, the automation firing, the before/after — cut to 6–15 seconds and posted two to five days before launch with a date or a waitlist link. Its only job is to make the announcement post feel like the second chapter, not the first time anyone has heard of you.",
+            "On launch day, post announcement cuts made for each channel rather than one file resized everywhere: vertical 9:16 for Shorts and Reels, square 1:1 where the feed crops, and 16:9 for LinkedIn and YouTube. Check each crop for UI legibility — a dashboard shrunk into a vertical frame with unreadable text is worse than a tighter crop on the one workflow that matters. An AI platform launch like this one shows why the moment matters more than the explanation at announcement stage:",
+          ],
+          video: {
+            videoId: "fQ7YXzamRvQ",
+            title: "Nexus AI Platform — SaaS Product Launch Promo",
+            subtitle: "Announcement-stage example: make the invisible workflow visible",
+          },
+        },
+        {
+          id: "product-hunt-homepage",
+          heading: "4. Product Hunt and homepage: the same film, two contexts",
+          body: [
+            "On Product Hunt, the hero film sits above the fold of your launch page and is watched by people deciding in seconds whether to upvote, comment or click through. It needs captions or on-screen text that carries the story muted, a thumbnail that shows the product rather than a logo, and a first comment that links the feature spotlight for anyone who wants depth.",
+            "On your homepage, the same film does a slower job: it supports the headline for visitors who arrive weeks after launch. Place it where it answers 'what does this actually look like?' — beside or directly under the hero copy — and make sure the page still makes sense if the video never plays. A launch film for a hosting product, for example, has to show deployment happening, not just claim speed:",
+          ],
+          video: {
+            videoId: "GCy-uIpd3kw",
+            title: "Landwind — Cloud Hosting SaaS Launch Film",
+            subtitle: "Homepage example: show the technical claim happening on screen",
+          },
+          listItems: [
+            "Thumbnail: product UI visible, minimal text, readable at small size",
+            "Captions checked against the script, not left as unedited auto-captions",
+            "File size and poster frame set so the homepage stays fast before anyone presses play",
+            "Alt text / surrounding copy that describes the film for search engines and screen readers",
+          ],
+        },
+        {
+          id: "feature-spotlight",
+          heading: "5. After the spike: the feature spotlight",
+          body: [
+            "Launch attention decays fast. The feature spotlight — one workflow shown end to end in 30–60 seconds — is the asset that keeps working: it goes in the changelog or launch blog post, gets sent to trial users who did not activate, and gives sales something concrete to share. Plan it during the launch brief, while the demo account and script approvals are already in place, rather than commissioning it from scratch a month later.",
+            "If the launch brings new users into the product, pair the spotlight with an onboarding or help-centre video for the first task. Announcement gets people in; teaching is what keeps them. Our [walkthrough examples by buyer job](/blog/top-saas-product-walkthrough-examples) guide shows how launch, feature and onboarding films differ in structure.",
+          ],
+        },
+        {
+          id: "captions-formats",
+          heading: "6. Captions, formats and file checklist",
+          body: [
+            "Most launch viewing starts muted, in a feed, on a phone. Captions are therefore part of the deliverable, not an afterthought — and they must be checked against the approved script, because auto-captions routinely mangle product names and technical terms. Export every social cut in the formats its channel actually uses, and watch each one at phone size before launch day.",
+          ],
+          listItems: [
+            "Hero master: 16:9, clean (no burned-in captions) + captioned version",
+            "Social edits: 16:9, 1:1 and 9:16, captions burned in, UI legible at phone size",
+            "Teaser: vertical and square, one moment, end card with date or link",
+            "Thumbnail/poster frame for homepage, Product Hunt and YouTube",
+            "Caption file (.srt) for the hero film, checked against the script",
+            "Filenames that say what each file is — channel, format, captions — so launch day is posting, not hunting",
+          ],
+        },
+        {
+          id: "posting-order",
+          heading: "7. Posting order: a simple launch-week sequence",
+          body: [
+            "A workable default sequence: teaser two to five days out; announcement cuts and the Product Hunt/homepage hero on launch morning; a founder or team post later that day linking the hero film; the feature spotlight two to four days after launch, once real questions from comments tell you which workflow people want to see; then the onboarding/help video in the first follow-up email to new sign-ups.",
+            "Whatever order you choose, decide it before launch week and prepare the copy alongside the files. Launch day should be spent replying to comments and fixing real problems, not exporting crops.",
+          ],
+        },
+        {
+          id: "package-mapping",
+          heading: "How this maps to a fixed-price package",
+          body: [
+            "This checklist is exactly what our Product Launch package is built around: one launch film plus three social edits, each exported in 16:9, 1:1 and 9:16 — ten finished files — delivered in 2–5 business days. It is $524 during the 30% sale until 31 Dec 2026 (regular $749). If you also need the onboarding teaching bundled in, the Launch + Onboarding package covers three masters plus five social edits in three formats (18 files) at $839 on sale (regular $1,199).",
+            "See the full breakdown on the [pricing page](/pricing), compare launch films on the [Orbitra One case page](/work/orbitra-one-saas-promo), or read how the format works on our [SaaS walkthrough video service](/services/saas-walkthrough-video) page. To start, send your launch date and feature list via the [contact page](/contact) — the brief checklist above is everything we need to quote and schedule it.",
+          ],
+          callout: {
+            type: "tip",
+            title: "Book production backwards from launch day",
+            text: "Count back from the launch date: script approval, production (2–5 business days for a package), your review round, then teaser posting two to five days before launch. If that chain does not fit, cut assets from the sequence — do not cut the review round.",
+          },
+        },
+      ],
+      faqs: [
+        {
+          q: "How long should a SaaS product launch video be?",
+          a: "30–60 seconds for the hero film is the practical range: long enough to show problem, product and payoff, short enough to hold a launch-day viewer. Teasers run 6–15 seconds, announcement cuts 15–30 seconds, and the feature spotlight can use the full minute on one workflow.",
+        },
+        {
+          q: "Do I need separate videos for Product Hunt and my homepage?",
+          a: "Usually not. One hero film serves both, provided it carries the story muted with captions or on-screen text, has a product-led thumbnail, and is surrounded by copy that works if it never plays. What differs is the supporting material: a first comment and feature link on Product Hunt, headline support on the homepage.",
+        },
+        {
+          q: "What formats should launch social cuts be exported in?",
+          a: "16:9 for LinkedIn and YouTube, 1:1 for square feed placements, and 9:16 for Shorts, Reels and TikTok — each with captions burned in and the crop checked so product UI stays legible at phone size.",
+        },
+        {
+          q: "How far ahead of launch should production start?",
+          a: "Work backwards: teaser posting two to five days before launch, your review round before that, and 2–5 business days of package production before that, with the script approved before production begins. Two to three weeks of total lead time is comfortable; the checklist above shows what to prepare so production is not waiting on assets or approvals.",
+        },
+      ],
+    },
+  },
+  {
     slug: "how-to-brief-a-video-studio",
     title: "How to Brief a Video Studio: What to Prepare Before Production",
     headline: "The demo account, assets, and approvals that keep a SaaS video on schedule.",
@@ -599,7 +774,7 @@ export const blogPosts: BlogPost[] = [
           body: [
             "Launch and feature films live on our [SaaS walkthrough video service](/services/saas-walkthrough-video); onboarding and help-centre teaching lives on the [screencast tutorial service](/services/screencast-tutorials). If you need the announcement and the teaching together, that is exactly what the Launch + Onboarding package bundles.",
             "Prices are published, not quoted behind a call: packages are $314 / $524 / $839 during the 30% sale until 31 Dec 2026 (regular $449 / $749 / $1,199), and single videos start at $137 on sale (regular $195). The [pricing page](/pricing) shows every option, and our [explainer video cost guide](/blog/saas-explainer-video-cost-2026) works through package-versus-single examples in full.",
-            "To get a walkthrough like these made, start with [how to brief a video studio](/blog/how-to-brief-a-video-studio) so the first draft lands close to the job you actually need done.",
+            "Planning a launch rather than a single film? Our [SaaS product launch video checklist](/blog/saas-product-launch-video-checklist) sequences the hero film, teaser, announcement cuts and feature spotlight. To get a walkthrough like these made, start with [how to brief a video studio](/blog/how-to-brief-a-video-studio) so the first draft lands close to the job you actually need done.",
           ],
         },
       ],
