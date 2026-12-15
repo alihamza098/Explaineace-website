@@ -87,10 +87,10 @@ export const StudioHero: React.FC = () => {
         <div className="aurora-slow absolute top-[25%] right-[10%] w-[420px] h-[420px] bg-[#D4FF3A]/20 blur-[140px] rounded-full" />
       </div>
 
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
-        <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-center">
+      <div className="max-w-[1440px] mx-auto px-4 sm:px-6 lg:px-12 relative z-10">
+        <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10 items-center">
           {/* Left Column: Studio Headline, 3-Pillar First-Screen Value, Actions */}
-          <div className="lg:col-span-7 text-left space-y-6 sm:space-y-7">
+          <div className="lg:col-span-6 text-left space-y-6 sm:space-y-7">
             {/* Studio Badge */}
             <div className="fade-up inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-white/[0.04] border border-white/[0.1] backdrop-blur-md" style={{ "--d": "0ms" } as React.CSSProperties}>
               <span className="w-2 h-2 rounded-full bg-[#D4FF3A] animate-pulse" />
@@ -197,13 +197,13 @@ export const StudioHero: React.FC = () => {
           {/* Right Column: Main Website Hero Video Player */}
           <div
             ref={playerContainerRef}
-            className="lg:col-span-5 relative flex flex-col items-center justify-center mt-6 lg:mt-0"
+            className="lg:col-span-6 relative flex flex-col items-center justify-center mt-6 lg:mt-0"
           >
             {/* Ambient lime glow catch behind video frame */}
             <div className="absolute -inset-3 rounded-3xl bg-gradient-to-tr from-brand-600/25 via-[#D4FF3A]/20 to-transparent blur-3xl pointer-events-none" />
 
             {/* 16:9 Video Player Frame */}
-            <div className="stage-enter relative w-full max-w-[560px] aspect-video rounded-2xl sm:rounded-3xl border border-white/[0.12] bg-[#0E1015] shadow-2xl overflow-hidden group">
+            <div className="stage-enter relative w-full max-w-[720px] aspect-video rounded-2xl sm:rounded-3xl border border-white/[0.12] bg-[#0E1015] shadow-2xl overflow-hidden group">
               {/* HTML5 Native Video Tag */}
               <video
                 ref={videoRef}
@@ -270,7 +270,7 @@ export const StudioHero: React.FC = () => {
             </div>
 
             {/* Video Footer Caption */}
-            <div className="mt-3 flex items-center justify-between w-full max-w-[560px] px-2 text-[11px] text-slate-400 font-mono">
+            <div className="mt-3 flex items-center justify-between w-full max-w-[720px] px-2 text-[11px] text-slate-400 font-mono">
               <span className="flex items-center gap-1.5">
                 <Film className="w-3.5 h-3.5 text-[#D4FF3A]" />
                 <span>ExplainerAce Official Studio Reel</span>
@@ -282,7 +282,7 @@ export const StudioHero: React.FC = () => {
                 the site's own copy — no narration is claimed, so no .vtt
                 captions track is added (open item: a .vtt needs the reel's
                 actual narration, which is not published anywhere on the site). */}
-            <p className="mt-3 w-full max-w-[560px] px-2 text-xs text-slate-400 leading-relaxed">
+            <p className="mt-3 w-full max-w-[720px] px-2 text-xs text-slate-400 leading-relaxed">
               <span className="font-semibold text-slate-300">
                 About this film (1:10):{" "}
               </span>
