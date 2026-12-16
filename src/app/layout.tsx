@@ -4,6 +4,7 @@ import "./globals.css";
 import { Navbar } from "@/components/Navbar";
 import { Footer } from "@/components/Footer";
 import { ScrollProgress } from "@/components/motion/ScrollProgress";
+import { LeadCapturePopup } from "@/components/LeadCapturePopup";
 import { siteConfig } from "@/data/siteConfig";
 
 const inter = Inter({ subsets: ["latin"], variable: "--font-inter" });
@@ -165,6 +166,7 @@ export default function RootLayout({
         <Navbar />
         <main className="flex-1">{children}</main>
         <Footer />
+        <LeadCapturePopup />
       </body>
     </html>
   );
