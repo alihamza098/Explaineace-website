@@ -157,21 +157,21 @@ export const projects: Project[] = [
     featured: true,
     caseStudy: {
       overview:
-        "Produced a premier product launch promo for Orbitra One, highlighting real-time team collaboration, smart dashboards, and fast cloud deployments.",
+        "Produced a 27-second product launch promo for Orbitra One, a dark-mode SaaS platform for modern engineering teams. The film introduces the cloud workspace, analytics dashboards, real-time team collaboration and fast cloud deployments in one continuous sequence, built from custom interface mockups rather than a screen recording so every frame could carry the premium, futuristic positioning the launch needed. It was finished as a 16:9 hero video with a loopable landing-page MP4 and a YouTube 4K master.",
       challenge:
         "Orbitra One faced the hardest version of a product launch: entering an established SaaS category where standing out requires instant premium authority and clean visual polish from the very first frame. The 27-second promo had to introduce a futuristic, dark-mode SaaS product while highlighting cloud workspace features, analytics dashboards, and seamless team collaboration — all without looking like every other launch video in the category. A launch in an established SaaS category leaves no room for looking amateur on day one, so the video had to position Orbitra One as a cutting-edge platform for modern engineering teams immediately. The premium authority had to be earned visually, before a single feature was explained.",
       approach:
-        "The production team built custom dark-mode interface mockups with glowing accent lines, so Orbitra One's product looked purpose-designed for the video rather than screen-captured. Smooth floating widgets carried the real-time team collaboration, smart dashboards, and fast cloud deployments, letting the workspace features drift through the frame with cinematic weight. An immersive electronic soundtrack ran underneath, giving the dark-mode visuals a futuristic pulse that matched the product's positioning. The dark-mode aesthetic was the differentiator: while competitors' launch videos default to bright, generic interfaces, Orbitra One's glowing dark-mode showpiece signaled premium authority from day one — exactly what Co-Founder and CEO David Sterling had asked for.",
+        "The production team built custom dark-mode interface mockups with glowing accent lines, so Orbitra One's product looked purpose-designed for the video rather than screen-captured. Smooth floating widgets carried the real-time team collaboration, smart dashboards, and fast cloud deployments, letting the workspace features drift through the frame with cinematic weight. An immersive electronic soundtrack ran underneath, giving the dark-mode visuals a futuristic pulse that matched the product's positioning. The dark-mode aesthetic was the differentiator: while competitors' launch videos default to bright, generic interfaces, Orbitra One's glowing dark-mode showpiece signaled premium authority from day one — exactly what Co-Founder and CEO David Sterling had asked for. The deliverables were prepared for reuse from the start: a 16:9 product hero video for launch pages, a loopable landing-page MP4, and a YouTube 4K master, so the same 27 seconds could run across the homepage, launch announcements and YouTube without a re-edit.",
       production: [
         "Dark-mode UI component styling",
         "Glow effects and particle accent passes",
         "Synced audio score and interface click SFX",
         "60 FPS smooth camera choreography",
+        "27-second launch structure covering cloud workspace, analytics dashboards, team collaboration and fast deployments",
+        "Deliverables prepared as 16:9 hero film, loopable landing-page MP4 and YouTube 4K master",
       ],
       finalResult:
-        "A polished commercial launch video that positions Orbitra One as a cutting-edge platform for modern engineering teams.",
-          clientOutcome:
-        "Secured #2 Product of the Day on Product Hunt launch and drove over 850 initial platform developer workspace trials.",
+        "A polished 27-second launch film that positions Orbitra One as a cutting-edge platform for modern engineering teams, delivered as a 16:9 hero video, a loopable landing-page MP4 and a YouTube 4K master. The dark-mode showpiece approach is the reusable lesson for SaaS launches in established categories: when competitors default to bright, generic interfaces, a purpose-built dark-mode interface with glowing accents earns premium authority before a single feature is explained. Planning a similar launch? Our SaaS product launch video checklist maps the teaser, hero film and announcement cuts around a film like this one.",
       videoSpecs: {
         resolution: "4K UHD (3840x2160)",
         fps: "60 FPS",

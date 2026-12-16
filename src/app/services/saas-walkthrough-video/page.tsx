@@ -21,14 +21,14 @@ import { siteConfig } from "@/data/siteConfig";
 export const metadata: Metadata = {
   title: "SaaS Walkthrough Video Service",
   description:
-    "SaaS walkthrough video service & product demos. 4K recording, 3D zooms, cursor smoothing & studio voiceover. Packages from $314; single 60s walkthrough $244.",
+    "SaaS walkthrough video service & product demos. 4K recording, 3D zooms, cursor smoothing & studio voiceover. Packages from $314 until 31 Dec 2026 (regular $449).",
   alternates: {
     canonical: "https://explainerace.com/services/saas-walkthrough-video",
   },
   openGraph: {
     title: "SaaS Walkthrough Video Service | EXPLAINERACE",
     description:
-      "SaaS walkthrough video service & product demos. 4K recording, 3D zooms, cursor smoothing & studio voiceover. Packages from $314; single 60s walkthrough $244.",
+      "SaaS walkthrough video service & product demos. 4K recording, 3D zooms, cursor smoothing & studio voiceover. Packages from $314 until 31 Dec 2026 (regular $449).",
     url: "https://explainerace.com/services/saas-walkthrough-video",
     type: "website",
     images: [
@@ -44,7 +44,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "SaaS Walkthrough Video Service | EXPLAINERACE",
     description:
-      "SaaS walkthrough video service & product demos. 4K recording, 3D zooms, cursor smoothing & studio voiceover. Packages from $314; single 60s walkthrough $244.",
+      "SaaS walkthrough video service & product demos. 4K recording, 3D zooms, cursor smoothing & studio voiceover. Packages from $314 until 31 Dec 2026 (regular $449).",
     images: ["https://img.youtube.com/vi/M5CJdH4k8wU/maxresdefault.jpg"],
   },
 };
@@ -56,7 +56,7 @@ const faqs = [
   },
   {
     q: "How much does a SaaS product demo video cost?",
-    a: "Most clients launch with a campaign package from $314, which includes the walkthrough plus social edits in 16:9, 1:1 and 9:16. A single 60-second walkthrough on its own is $244, including 4K screen recording, dynamic 3D focal zooms, cursor smoothing and studio voiceover. For longer product tours (such as 2 to 3 minute in-depth admin overviews), we provide discounted bundle rates upon inquiry.",
+    a: "During the 30% sale until 31 Dec 2026, campaign packages start at $314 (regular $449) for Feature Demo with 7 finished files, Product Launch is $524 (regular $749) with 10 files, and Launch + Onboarding is $839 (regular $1,199) with 18 files. A single 60-second walkthrough on its own is $244 on sale (regular $349), including 4K screen recording, dynamic 3D focal zooms, cursor smoothing and studio voiceover. Packages deliver in 2–5 business days; the full breakdown is on the pricing page.",
   },
   {
     q: "Do I need to supply a finished script before commissioning a SaaS walkthrough?",
@@ -64,11 +64,15 @@ const faqs = [
   },
   {
     q: "How do you protect sensitive company or user data during recording?",
-    a: "We always recommend using a staging environment or dummy test account populated with realistic sample data. In addition, we apply pixel-level motion-tracked blurs, privacy masks, and synthetic text overlays during post-production to guarantee zero confidential data is exposed.",
+    a: "We always recommend using a staging environment or dummy test account populated with realistic sample data. In addition, we apply pixel-level motion-tracked blurs, privacy masks, and synthetic text overlays during post-production so confidential data is not exposed in the finished film.",
   },
   {
     q: "What is the typical turnaround time for a 60-second SaaS walkthrough?",
     a: "Most 60 to 90-second SaaS walkthroughs are delivered within 48 to 72 hours for first-cut review. Two dedicated rounds of revisions are included to fine-tune pacing, zoom targets, and audio balancing.",
+  },
+  {
+    q: "What is the difference between a SaaS walkthrough and an explainer video?",
+    a: "A walkthrough shows your real product interface being used — the actual dashboard, workflow and clicks — so buyers can judge the software itself. An explainer video describes the problem and concept, usually with animated graphics rather than your live UI. Choose a walkthrough when the interface is the proof (launches, feature releases, onboarding); choose an explainer when the idea needs explaining before anyone sees the product. Our explainer video production service covers that format, and campaign packages can combine both.",
   },
   {
     q: "What video formats and commercial rights are included?",
@@ -90,9 +94,9 @@ export default function SaasWalkthroughVideoPage() {
     })),
   };
 
-  const relevantProjects = projects
-    .filter((p) => p.category === "SaaS" || p.id.includes("prim") || p.id.includes("metrade") || p.id.includes("green"))
-    .slice(0, 3);
+  const relevantProjects = ["orbitra-one-saas-promo", "zestbrief-ai-meeting-saas", "prim-automation"]
+    .map((id) => projects.find((p) => p.id === id))
+    .filter((p): p is NonNullable<typeof p> => Boolean(p));
 
   return (
     <>
@@ -130,7 +134,7 @@ export default function SaasWalkthroughVideoPage() {
               SaaS Walkthrough Video Service
             </h1>
             <p className="mt-5 text-base sm:text-lg text-slate-300 leading-relaxed max-w-3xl">
-              Turn complex platforms into clear, high-converting video walkthroughs. Our dedicated SaaS product demo video service combines calibrated 4K screen capture, dynamic 3D focal zooms, stabilized cursor physics, and studio voiceover narration to prove your software&apos;s value in under 90 seconds.
+              Turn complex platforms into clear video walkthroughs that show the real interface at work. Our dedicated SaaS product demo video service combines calibrated 4K screen capture, dynamic 3D focal zooms, stabilized cursor physics, and studio voiceover narration to prove your software&apos;s value in under 90 seconds.
             </p>
           </div>
 
@@ -145,7 +149,7 @@ export default function SaasWalkthroughVideoPage() {
                   When potential customers arrive on your SaaS landing page, they do not want to parse lengthy documentation or sit through a mandatory 30-minute sales qualifying call just to understand what your interface looks like. Modern software buyers want instant proof: they want to see the dashboard, watch the workflow in action, and experience the core &quot;aha!&quot; moment within seconds.
                 </p>
                 <p>
-                  However, raw screen recordings recorded over Zoom or recorded with basic desktop screen capture tools fail to convert. They suffer from tiny fonts, jerky mouse motions, long pauses while forms load, and zero visual guidance. Viewers get lost in complex navigation sidebars and abandon the page.
+                  However, raw screen recordings recorded over Zoom or with basic desktop screen capture tools are hard to follow. They suffer from tiny fonts, jerky mouse motions, long pauses while forms load, and zero visual guidance. Viewers get lost in complex navigation sidebars and stop watching before the value lands.
                 </p>
                 <p>
                   Our specialized <strong>SaaS product demo & walkthrough video service</strong> solves this directly. We re-engineer your software capture in post-production using frame-by-frame 3D camera pan, 150%–200% focal zooms, custom spotlight framing, and bezier-curved cursor stabilization. Every click is emphasized with subtle ripple animations, directing the viewer&apos;s eyes exactly where the magic happens.
@@ -195,6 +199,32 @@ export default function SaasWalkthroughVideoPage() {
                   </div>
                 </div>
               </section>
+              <section className="space-y-4">
+                <h2 className="text-2xl sm:text-3xl font-bold text-white tracking-tight">
+                  Walkthrough or Explainer? Picking the Right Format
+                </h2>
+                <p>
+                  A <strong>walkthrough</strong> shows your real interface being used: the dashboard, the workflow, the clicks. It is the right format when buyers need to judge the software itself — a launch film, a feature release, or first-run onboarding. An{" "}
+                  <Link href="/services/explainer-video-production" className="text-accent-lime underline">explainer video</Link>{" "}
+                  describes the problem and concept with animated graphics, which suits a new category or an idea that needs framing before the product appears. If you need both, the campaign packages on the{" "}
+                  <Link href="/pricing" className="text-accent-lime underline">pricing page</Link>{" "}
+                  bundle a hero film with social edits instead of commissioning each cut separately.
+                </p>
+                <p>
+                  Two examples show the range. The{" "}
+                  <Link href="/work/orbitra-one-saas-promo" className="text-accent-lime underline">Orbitra One case study</Link>{" "}
+                  is a 27-second dark-mode launch promo built from custom interface mockups — cloud workspace, analytics dashboards, team collaboration and fast deployments, finished as a 16:9 hero film with a loopable landing-page cut. The{" "}
+                  <Link href="/work/zestbrief-ai-meeting-saas" className="text-accent-lime underline">Zestbrief walkthrough</Link>{" "}
+                  shows a working workflow end to end: automated meeting transcription, AI executive summaries and action-item sync in 39 seconds. Planning a launch around films like these? The{" "}
+                  <Link href="/blog/saas-product-launch-video-checklist" className="text-accent-lime underline">SaaS product launch video checklist</Link>{" "}
+                  maps the teaser, hero film, announcement and spotlight cuts in posting order.
+                </p>
+                <p>
+                  To start, send a demo or staging login (or a screen recording), the three to five features that matter most, and your brand assets via the{" "}
+                  <Link href="/contact" className="text-accent-lime underline">contact page</Link>.
+                  We draft the script from your product and documentation, record and polish the interface, and deliver a first cut for review — a single 60-second walkthrough in 48–72 hours, campaign packages in 2–5 business days.
+                </p>
+              </section>
             </div>
 
             {/* Sidebar Pricing & CTA Box */}
@@ -208,7 +238,10 @@ export default function SaasWalkthroughVideoPage() {
                   <div className="text-xs text-slate-400">single video · per 60 seconds</div>
                 </div>
                 <p className="text-xs text-slate-300 leading-relaxed">
-                  High-production SaaS product demo & walkthrough video featuring dynamic zooms, cursor smoothing, UI framing, and studio narration. Campaign packages from $314 include this walkthrough plus social edits in 16:9, 1:1 and 9:16.
+                  High-production SaaS product demo & walkthrough video featuring dynamic zooms, cursor smoothing, UI framing, and studio narration. Prices shown are 30% off until 31 Dec 2026 (regular $349 single; campaign packages from $314 on sale, regular $449, including social edits in 16:9, 1:1 and 9:16). See the{" "}
+                  <Link href="/pricing" className="text-accent-lime underline">pricing page</Link>{" "}
+                  for every package, or plan a launch with the{" "}
+                  <Link href="/blog/saas-product-launch-video-checklist" className="text-accent-lime underline">SaaS product launch video checklist</Link>.
                 </p>
 
                 <div className="space-y-2 pt-2 border-t border-white/[0.06]">

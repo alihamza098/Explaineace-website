@@ -326,7 +326,7 @@ export default function ProjectDetailPage({ params }: ProjectPageProps) {
               <section className="p-7 sm:p-8 rounded-2xl bg-gradient-to-br from-surface-card via-surface-card to-accent-lime/[0.07] border border-accent-lime/20 space-y-3">
                 <h2 className="text-xl font-bold text-white flex items-center gap-2">
                   <TrendingUp className="w-5 h-5 text-emerald-400" />
-                  <span>Client Outcome & Conversion Lift</span>
+                  <span>Outcome & Final Result</span>
                 </h2>
                 <p className="text-slate-300 text-sm sm:text-base leading-relaxed">
                   {project.caseStudy.clientOutcome || project.caseStudy.finalResult}
@@ -421,6 +421,12 @@ export default function ProjectDetailPage({ params }: ProjectPageProps) {
                         <span className="text-slate-400 block">Turnaround</span>
                         <span className="text-emerald-400 font-medium">{project.caseStudy.videoSpecs.turnaround}</span>
                       </div>
+                      {project.caseStudy.videoSpecs.deliverables && (
+                        <div>
+                          <span className="text-slate-400 block">Deliverables</span>
+                          <span className="text-slate-200 font-medium">{project.caseStudy.videoSpecs.deliverables}</span>
+                        </div>
+                      )}
                     </div>
                   </div>
                 )}
