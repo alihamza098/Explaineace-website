@@ -2199,10 +2199,10 @@ export const blogPosts: BlogPost[] = [
     excerpt:
       "Onboarding videos fail when they tour the product instead of completing the user's first task. This guide covers the nine practices that make onboarding video work: task-first planning, ruthless length control, placement where questions happen, and a maintenance habit that keeps videos true after every release.",
     metaDescription:
-      "SaaS onboarding videos that reduce support tickets: 9 best practices on task-first planning, length, in-app and help-centre placement, and keeping videos current.",
+      "SaaS onboarding videos: 9 best practices plus a first-task pathway, welcome vs setup vs help videos, in-app placement, and keeping videos current.",
     publishedAt: "2026-11-11",
-    updatedAt: "2026-12-13",
-    readingTime: "6 min read",
+    updatedAt: "2026-12-17",
+    readingTime: "8 min read",
     category: "Strategy",
     featuredImage: "https://img.youtube.com/vi/npUb2yMfLPo/maxresdefault.jpg",
     author: {
@@ -2231,6 +2231,7 @@ export const blogPosts: BlogPost[] = [
           "Place videos where the question happens: in-app empty states, checklists, and the help center",
           "Show the completed result first, then the steps — users stay when they can see the destination",
           "Assign an owner and a review trigger for every video, or they silently go stale after releases",
+          "Sequence the set as a first-task pathway: welcome, setup, first win, then help videos for repeat questions",
         ],
       },
       sections: [
@@ -2262,6 +2263,61 @@ export const blogPosts: BlogPost[] = [
           ],
         },
         {
+          id: "welcome-setup-help",
+          heading: "Welcome, Setup, or Help Video? Three Different Jobs",
+          body: [
+            "Most onboarding sets blur three different jobs into one long tour. Separating them is what makes each video short enough to finish. A welcome video orients; a setup video gets the account working; a help video answers one repeat question at the moment it is asked. If a draft tries to do two of these jobs, split it before recording.",
+          ],
+          table: {
+            headers: ["Video type", "Job", "Where it lives", "Typical length"],
+            rows: [
+              ["Welcome", "Confirm the user is in the right place and point at the first task", "First login screen, welcome email", "Under 60 seconds"],
+              ["Setup", "Complete the configuration steps that block first use: account, data, integrations, permissions", "Onboarding checklist, setup wizard", "1–3 minutes per step"],
+              ["First-task walkthrough", "Take the user from a working account to their first real result", "Empty state of the core screen, checklist", "1–3 minutes"],
+              ["Help video", "Answer one repeat question in the user's own words", "Help-centre article, in-app tooltip, saved support reply", "60 seconds–3 minutes"],
+            ],
+          },
+        },
+        {
+          id: "first-task-pathway",
+          heading: "Build the First-Task Pathway, Not a Feature Tour",
+          body: [
+            "The first-task pathway is the shortest route from signup to the first result the user would describe as value: the first automation running, the first report shared, the first patient booked. Map that route on one page before scripting anything. Every step on the route that needs explaining becomes one video; everything off the route waits until support data asks for it.",
+            "The Prim Automation walkthrough below shows the teaching pattern a first-task video needs for a multi-step workflow: one connected sequence — trigger, node connections, execution logs — shown in order, so the viewer always knows which step they are on and what a finished setup looks like. See the [Prim Automation case page](/work/prim-automation) for the production detail.",
+          ],
+          listItems: [
+            "Name the first win in the user's words, not the feature name: 'my first automation ran', not 'workflow builder overview'",
+            "List only the blockers on that route: setup steps, permissions, and the two or three decisions new users get wrong",
+            "Order videos by the route, and end each one by naming the next step, so the set reads as a path rather than a playlist",
+            "Place each video at its step in the product — checklist, empty state, or setup screen — not only in the help centre",
+            "Measure by topic: tag support tickets for each step before and after its video ships, and let repeat questions commission the next help videos",
+          ],
+          video: {
+            videoId: "2ZtQX_lXHOs",
+            title: "Prim Automation — multi-step workflow walkthrough",
+            subtitle: "One connected workflow taught in sequence: triggers, node connections, and execution logs.",
+            category: "Onboarding walkthrough example",
+            duration: "2:10",
+            projectId: "prim-automation",
+          },
+        },
+        {
+          id: "onboarding-examples",
+          heading: "What Good Looks Like: Depth Where the Workflow Demands It",
+          body: [
+            "Some workflows are genuinely longer. The Green Medicine platform tour runs 3:15 because patient management, prescription tracking, and compliance steps have to be shown in the real interface, in order, with zooms on the fields that matter. That is the help-centre end of the pathway: a user with a specific job will watch three focused minutes; a new signup will not watch a three-minute tour. Same production craft, different placement and promise — see the [Green Medicine case page](/work/green-medicine).",
+            "When the pathway set is planned, the next question is library size: how many help videos a growing product actually needs, and how to batch and maintain them. That planning framework is the subject of our next guide in this series; the length targets for each video type are already covered in [How Long Should a SaaS Onboarding Video Be?](/blog/how-long-should-saas-onboarding-video-be).",
+          ],
+          video: {
+            videoId: "4E72rncOnBc",
+            title: "Green Medicine — healthcare SaaS platform tour",
+            subtitle: "Patient management, prescription tracking, and compliance workflows shown in the real interface.",
+            category: "Help-centre depth example",
+            duration: "3:15",
+            projectId: "green-medicine",
+          },
+        },
+        {
           id: "how-many-and-how-long",
           heading: "How Many Videos, and How Long Should They Be?",
           body: [
@@ -2280,7 +2336,7 @@ export const blogPosts: BlogPost[] = [
           body: [
             "The fear of re-recording is what stops most teams starting. Two production habits remove it. First, record in segments: keep each step of a task as a separate clip in the project file, so a changed screen means replacing one segment, not the whole video. Second, prefer zooms and highlights over pixel-perfect full-screen fidelity in fast-changing areas of the product — a slightly stylised view survives small UI changes that would date an exact capture.",
             "Pair those habits with the review trigger from practice nine and maintenance becomes an afternoon per release, not a project per quarter.",
-            "If you want the set built for you, our [Screencast Video Production Service](/services/screencast-tutorials) produces task-based onboarding and help-center videos, and the comparison in [Screencast vs Animated Explainer: Help Center Guide](/blog/screencast-vs-animated-explainer-help-center) explains when screencasts beat animation for support content. Formats and rates are on the [Pricing Page](/pricing).",
+            "If you want the set built for you, our [Screencast Video Production Service](/services/screencast-tutorials) produces task-based onboarding and help-center videos, and the comparison in [Screencast vs Animated Explainer: Help Center Guide](/blog/screencast-vs-animated-explainer-help-center) explains when screencasts beat animation for support content. A single 60-second screencast tutorial is $137 until 31 Dec 2026 (regular $195); the Launch + Onboarding package — 3 master videos plus 15 social files, 18 files in total — is $839 until 31 Dec 2026 (regular $1,199), delivered in 2–5 business days. Full formats and rates are on the [Pricing Page](/pricing).",
           ],
         },
       ],
@@ -2296,6 +2352,10 @@ export const blogPosts: BlogPost[] = [
         {
           q: "How often do onboarding videos need updating?",
           a: "Whenever a release changes a screen the video shows. Build a review trigger into your release process: if a touched screen appears in a video, that video gets checked the same week. Recording in replaceable segments keeps most updates to minutes of work instead of full re-records.",
+        },
+        {
+          q: "What is the difference between a welcome, setup, and help video?",
+          a: "A welcome video orients a new user and points at the first task, in under a minute. A setup video completes the configuration steps that block first use. A help video answers one repeat question, titled in the user's words, and lives in the help centre and at the in-app moment of confusion. Blurring the three jobs into one tour is the most common reason onboarding videos go unwatched.",
         },
         {
           q: "Do onboarding videos really reduce support tickets?",
