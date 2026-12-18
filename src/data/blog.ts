@@ -289,6 +289,159 @@ export const blogPosts: BlogPost[] = [
     },
   },
   {
+    slug: "how-many-videos-saas-help-centre-need",
+    title: "How Many Videos Does a SaaS Help Centre Need?",
+    headline: "Plan a tutorial library by user job — starter set, batching, and maintenance.",
+    excerpt:
+      "A SaaS help centre does not need a video for every feature. This guide shows how to plan a tutorial library by user job: the 5–8 video starter set, when to expand, how to batch production, and how to keep videos current as the product changes.",
+    metaDescription:
+      "How many help centre videos does a SaaS need? Plan by user job: starter set, expansion rules, batching and maintenance for a tutorial library.",
+    publishedAt: "2026-12-18",
+    updatedAt: "2026-12-18",
+    readingTime: "7 min read",
+    category: "Strategy",
+    featuredImage: "https://img.youtube.com/vi/Rp3mJA9otic/maxresdefault.jpg",
+    author: {
+      name: "Ali",
+      role: "Software Video Specialist & Founder of EXPLAINERACE",
+      avatar: "https://img.youtube.com/vi/2ZtQX_lXHOs/hqdefault.jpg",
+    },
+    tags: [
+      "Help Centre Videos",
+      "SaaS Tutorials",
+      "Onboarding",
+      "Tutorial Library",
+      "Screencast",
+    ],
+    content: {
+      intro: [
+        "Ask how many videos a SaaS help centre needs and most teams answer from their feature list: one video per feature, one per settings screen, one per integration. That is how libraries balloon into forty videos nobody watches — while the five questions your support inbox answers every week still have no video at all.",
+        "A help-centre library should be planned by user job, not by feature. This guide gives you a starter set, a rule for when to add more, a way to batch production so a library is affordable, and a maintenance habit so videos do not quietly go stale. It builds on our [SaaS onboarding video best practices](/blog/saas-onboarding-video-best-practices) guide, which covers the welcome, setup and first-task videos that sit in front of the help centre.",
+      ],
+      summaryBox: {
+        headline: "The short answer",
+        points: [
+          "Starter set: 5–8 videos covering getting started, setup blockers, and the 2–3 core workflows",
+          "Expand only from evidence: repeat support questions and repeated onboarding drop-off points",
+          "One video = one user job, titled in the user's words (“How do I…?”), not the feature name",
+          "Batch by screen area: record a set in one production run instead of commissioning one-offs",
+          "Every video gets an owner and a review trigger; stale videos are re-recorded or retired",
+        ],
+      },
+      sections: [
+        {
+          id: "plan-by-user-job",
+          heading: "1. Plan by user job, not by feature list",
+          body: [
+            "Users do not open a help centre to admire your feature set. They arrive mid-task, stuck on one job. So the library's table of contents should read like their questions, grouped into five shelves: getting started, setup, core workflows, troubleshooting, and feature updates. If a proposed video does not sit on one of those shelves with a real question attached, it is probably a feature tour in disguise.",
+          ],
+          table: {
+            headers: ["Shelf", "User's question", "Example video title"],
+            rows: [
+              ["Getting started", "What do I do first?", "Set up your workspace and invite your team"],
+              ["Setup", "Why won't this connect / verify?", "Connect your calendar and fix sync errors"],
+              ["Core workflows", "How do I do the main job?", "Build your first automation, step by step"],
+              ["Troubleshooting", "Why did this fail?", "Why your import failed — and how to fix the file"],
+              ["Feature updates", "What changed?", "What's new: bulk editing in the dashboard"],
+            ],
+          },
+        },
+        {
+          id: "starter-set",
+          heading: "2. The starter set: 5–8 videos that cover most questions",
+          body: [
+            "For most SaaS products, the first library is smaller than teams expect: one getting-started video, one or two setup videos for the blockers that stop activation, two or three core-workflow tutorials, and one troubleshooting video for the single most common failure. Five to eight videos, each answering a question you can point to in your support inbox or onboarding calls.",
+            "Core-workflow videos are the backbone. They show one complete job in the real interface — trigger to result — at a pace a new user can follow with the product open beside the video. This automation walkthrough is the pattern: a multi-step workflow shown end to end, with the canvas, connections and execution result all visible, rather than a narrated tour of menus:",
+          ],
+          video: {
+            videoId: "2ZtQX_lXHOs",
+            title: "Prim Automation — Workflow Tutorial",
+            subtitle: "Core-workflow example: one job, shown trigger to result",
+          },
+          listItems: [
+            "Getting started (1): signup to first result — the first-task pathway",
+            "Setup (1–2): integrations, permissions, imports — whatever blocks activation",
+            "Core workflows (2–3): the jobs users repeat weekly, one video each",
+            "Troubleshooting (1): the failure your inbox sees most, fixed on screen",
+          ],
+        },
+        {
+          id: "when-to-expand",
+          heading: "3. When to expand: let repeat questions vote",
+          body: [
+            "A mature library grows by evidence, not by roadmap. The expansion rule is simple: when the same “how do I…?” question keeps arriving — in support tickets, onboarding calls, or community threads — that question has earned a video. When a question is asked once, answer it in text and move on.",
+            "This keeps the library honest in both directions. You never produce a video for a feature nobody uses, and you never leave a proven repeat question answered only by a support agent's time. It also gives you the titles for free: use the user's own wording, because that is what the next user will type into your help-centre search.",
+            "Some workflows also earn a longer, guided treatment because the job itself is multi-stage. A claim-assessment flow, for example, has to carry the viewer through a long questionnaire to a calculated result without losing them — the video's job is pacing and clarity across the whole form, not any single screen:",
+          ],
+          video: {
+            videoId: "gOwL0pCTMtU",
+            title: "Painworth — Claim Assessment Walkthrough",
+            subtitle: "Long-workflow example: one multi-stage job, carried to the result",
+          },
+        },
+        {
+          id: "batching",
+          heading: "4. Batch production: a library is cheaper than one-offs",
+          body: [
+            "Commissioned one at a time, help videos are slow and inconsistent: every video re-pays the setup cost of demo data, brand treatment, voice, captions and review. Batched by screen area — all dashboard workflows together, all settings and setup together — the same library is recorded in one production run with one style, one demo account state, and one review round.",
+            "Batching also makes updates cheaper later. If each video is recorded in clean segments (intro, steps, result) rather than one continuous take, a UI change usually means re-recording one segment, not the whole video. Ask for that structure in the brief; our [how to brief a video studio](/blog/how-to-brief-a-video-studio) checklist covers the demo account, claims approval and assets that make a batch run smoothly.",
+            "A platform with several connected jobs — scheduling, engagement, tracking — is exactly where batching pays off: each job gets its own focused video, but they share one visual system, so users moving between them never feel they have changed products:",
+          ],
+          video: {
+            videoId: "Rp3mJA9otic",
+            title: "eatNgage — Virtual Engagement Platform Demo",
+            subtitle: "Connected-jobs example: separate workflows, one visual system",
+          },
+        },
+        {
+          id: "maintenance",
+          heading: "5. Maintenance: every video needs an owner and a trigger",
+          body: [
+            "The fastest way to destroy trust in a help centre is a video showing last year's interface. Maintenance is not a big project; it is a small habit. Each video gets a named owner on your team and a review trigger: a UI change in its screen area, a renamed feature, or a quarterly stale check, whichever comes first.",
+          ],
+          listItems: [
+            "Owner per video: one person who notices when the screens change",
+            "Review trigger: UI redesign, feature rename, or quarterly check",
+            "Fix in order: re-record the changed segment, update captions, keep the same URL",
+            "Retire honestly: if a workflow is gone, remove the video rather than leaving it to mislead",
+            "Length discipline: if a fix makes a video sprawl, split it by job instead — see [how long a SaaS onboarding video should be](/blog/how-long-should-saas-onboarding-video-be)",
+          ],
+        },
+        {
+          id: "cost",
+          heading: "What a starter library costs to build",
+          body: [
+            "With us, a single screencast tutorial is $137 per 60 seconds during the 30% sale until 31 Dec 2026 (regular $195), with 24–48 hour turnaround per video. A starter set of five short tutorials therefore sits in the hundreds, not the thousands — and batching them in one run keeps style and review in one place. If you are launching at the same time, the Launch + Onboarding package ($839 on sale until 31 Dec 2026, regular $1,199) bundles three master videos plus five social edits in three formats (18 files) in 2–5 business days, which covers the launch film and the first teaching set together.",
+            "See the full breakdown on the [pricing page](/pricing), how the format works on our [screencast tutorial service](/services/screencast-tutorials) page, or send your five most-asked support questions via the [contact page](/contact) — that list is the starter library, and we will quote it as a batch.",
+          ],
+          callout: {
+            type: "tip",
+            title: "Start from your inbox, not your roadmap",
+            text: "Pull your last 50 support conversations and tally the repeat “how do I…?” questions. The top five are your starter set, in the users' own words. Everything else can wait for evidence.",
+          },
+        },
+      ],
+      faqs: [
+        {
+          q: "How many help centre videos does a SaaS need at launch?",
+          a: "Five to eight for most products: one getting-started video, one or two setup videos for activation blockers, two or three core-workflow tutorials, and one troubleshooting video for the most common failure. Expand only when repeat support questions prove the need.",
+        },
+        {
+          q: "Should help videos be batched or made one at a time?",
+          a: "Batched, by screen area. One production run shares demo data, style, voice, captions and a single review round, so the library is faster, more consistent and cheaper per video than one-off commissions. Segment-based recording also makes later UI updates a partial re-record instead of a remake.",
+        },
+        {
+          q: "How often should help centre videos be updated?",
+          a: "On trigger, not just on schedule: whenever the interface in that screen area changes or a feature is renamed, plus a quarterly stale check as a backstop. Give every video a named owner so changes are noticed, and retire videos for workflows that no longer exist.",
+        },
+        {
+          q: "Do help videos belong in the help centre or inside the product?",
+          a: "Both, from the same files. The help centre is where users search with a question; in-app placement (empty states, tooltips, onboarding checklists) catches them before they leave to search. Produce once, place in both, and keep one canonical version so updates propagate.",
+        },
+      ],
+    },
+  },
+  {
     slug: "saas-product-launch-video-checklist",
     title: "SaaS Product Launch Video Checklist: Assets & Order",
     headline: "The hero film, teaser, announcement and social cuts a launch actually needs — and the order to post them.",
@@ -2306,7 +2459,7 @@ export const blogPosts: BlogPost[] = [
           heading: "What Good Looks Like: Depth Where the Workflow Demands It",
           body: [
             "Some workflows are genuinely longer. The Green Medicine platform tour runs 3:15 because patient management, prescription tracking, and compliance steps have to be shown in the real interface, in order, with zooms on the fields that matter. That is the help-centre end of the pathway: a user with a specific job will watch three focused minutes; a new signup will not watch a three-minute tour. Same production craft, different placement and promise — see the [Green Medicine case page](/work/green-medicine).",
-            "When the pathway set is planned, the next question is library size: how many help videos a growing product actually needs, and how to batch and maintain them. That planning framework is the subject of our next guide in this series; the length targets for each video type are already covered in [How Long Should a SaaS Onboarding Video Be?](/blog/how-long-should-saas-onboarding-video-be).",
+            "When the pathway set is planned, the next question is library size: how many help videos a growing product actually needs, and how to batch and maintain them. That planning framework is covered in [How Many Videos Does a SaaS Help Centre Need?](/blog/how-many-videos-saas-help-centre-need); the length targets for each video type are already covered in [How Long Should a SaaS Onboarding Video Be?](/blog/how-long-should-saas-onboarding-video-be).",
           ],
           video: {
             videoId: "4E72rncOnBc",
