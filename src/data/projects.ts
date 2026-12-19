@@ -47,7 +47,7 @@ export const projects: Project[] = [
     featured: true,
     caseStudy: {
       overview:
-        "Engineered an eye-catching 3D exploded mobile interface video illustrating multi-depth mobile application features with high-energy spatial motion.",
+        "A 20-second 3D exploded-interface promo for Bloom: the app UI separates into floating isometric layers, key screens punch in on the beat, and kinetic typography carries the message without sound. Built social-first — the same film works as a vertical feed cut and as the motion reference for a store preview — rather than as a flat screen recording.",
       challenge:
         "Bloom needed a 20-second mobile app promo built for app store previews and paid social ads, where viewers scroll past content in under two seconds. Standard mobile screen recordings — the default way to demonstrate an app — lack the punch to stop a thumb mid-feed, which made driving direct app install conversions the central problem for Bloom. The creative brief called for showcasing genuine app features, including interactive screen layers, without flattening them into another forgettable screen-capture ad. With only twenty seconds to hook and convert, every frame of the Bloom promo had to earn attention instantly, because mobile social feeds give a promo no second chance to make its case.",
       approach:
@@ -55,13 +55,13 @@ export const projects: Project[] = [
       production: [
         "3D UI layer separation and extrusion",
         "Kinetic camera orbit and whip transitions",
+        "Beat-synced zooms into key screens",
+        "Kinetic typography timed to the soundtrack",
         "Punchy bass impacts and riser SFX",
         "High-definition 1080x1920 & 16:9 deliverables",
       ],
       finalResult:
-        "A thumb-stopping 20-second promo that skyrockets viewer engagement and drives direct app install conversions.",
-          clientOutcome:
-        "Generated 42% higher app install click-through rates across mobile social ads within the first 14 days of campaign deployment.",
+        "A 20-second promo that shows the interface itself as the hook: layers separate, screens punch in on the beat, and the message reads with the sound off. The reusable lesson for app promos is placement first — a social cut can lead with motion, while an App Store preview must show the real in-app experience, so the two are planned as related but different edits. See how we separate the three placements on the app demo video service page.",
       videoSpecs: {
         resolution: "4K UHD (3840x2160) & 1080x1920 (9:16)",
         fps: "60 FPS",

@@ -19,14 +19,14 @@ import { siteConfig } from "@/data/siteConfig";
 export const metadata: Metadata = {
   title: "App Demo Video Service",
   description:
-    "App demo video service & mobile app promos for iOS & Android. Touch gestures, 3D device frames, onboarding walkthroughs. From $314; single demo from $244.",
+    "App demo video service for iOS & Android: App Store previews, Google Play promos and social cuts. Packages from $314 until 31 Dec 2026 (regular $449).",
   alternates: {
     canonical: "https://explainerace.com/services/app-demo-video",
   },
   openGraph: {
     title: "App Demo Video Service | EXPLAINERACE",
     description:
-      "App demo video service & mobile app promos for iOS & Android. Touch gestures, 3D device frames, onboarding walkthroughs. From $314; single demo from $244.",
+      "App Store previews, Google Play promos and social cuts for iOS & Android. Packages from $314 until 31 Dec 2026 (regular $449); single demo from $244 (regular $349).",
     url: "https://explainerace.com/services/app-demo-video",
     type: "website",
     images: [
@@ -42,7 +42,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "App Demo Video Service | EXPLAINERACE",
     description:
-      "App demo video service & mobile app promos for iOS & Android. Touch gestures, 3D device frames, onboarding walkthroughs. From $314; single demo from $244.",
+      "App Store previews, Google Play promos and social cuts for iOS & Android. Packages from $314 until 31 Dec 2026 (regular $449); single demo from $244 (regular $349).",
     images: ["https://img.youtube.com/vi/kqmPTZOBv9k/maxresdefault.jpg"],
   },
 };
@@ -54,11 +54,11 @@ const faqs = [
   },
   {
     q: "Can you produce mobile app promo videos for social ads and App Store Previews?",
-    a: "Yes! In addition to landscape (16:9) product tours, we deliver mobile-first 9:16 vertical video assets sized specifically for Apple App Store Previews, Google Play Store promo videos, TikTok ads, and Instagram Reels.",
+    a: "Yes — but they are three different deliverables. An Apple App Store preview is a short portrait video captured from the real app experience and shown on your App Store product page. A Google Play promo video is a YouTube-hosted video shown on your Play listing, usually landscape. A social cut has no store rules: it is built for the feed, with a fast hook and burned-in captions. We plan which of the three you need before production, because one export rarely satisfies all three placements well.",
   },
   {
     q: "Do you create saas onboarding video service assets for mobile & tablet apps?",
-    a: "Yes. Our app onboarding & feature walkthrough videos guide first-time mobile users through critical permission prompts, push notification opt-ins, biometric logins, and initial workspace creation to reduce app churn on Day 1.",
+    a: "Yes. Our app onboarding & feature walkthrough videos guide first-time mobile users through critical permission prompts, push notification opt-ins, biometric logins, and initial workspace creation, so the first session explains itself instead of relying on trial and error.",
   },
   {
     q: "How do you capture native mobile app screens with high fidelity?",
@@ -66,7 +66,7 @@ const faqs = [
   },
   {
     q: "How much does a mobile app demo video cost?",
-    a: "Most clients launch with a campaign package from $314, which includes the demo plus social edits in 16:9, 1:1 and 9:16. A single app demo or mobile walkthrough on its own starts at $244 for a 60-second walkthrough. High-energy 3D exploded mobile promos (like our Bloom App Store preview showcase) range between $210 and $420 depending on 3D motion requirements.",
+    a: "Campaign packages start at $314 on sale until 31 Dec 2026 (regular $449) and include a master video plus social edits in 16:9, 1:1 and 9:16 — 7 to 18 finished files depending on the package, delivered in 2–5 business days. A single app demo or mobile walkthrough on its own starts at $244 on sale (regular $349) per 60 seconds. A 3D exploded-interface promo like the Bloom film is quoted by scope, because the layer work depends on how many screens need rebuilding.",
   },
   {
     q: "What assets do I need to supply to begin?",
@@ -88,9 +88,9 @@ export default function AppDemoVideoPage() {
     })),
   };
 
-  const relevantProjects = projects
-    .filter((p) => p.category === "Mobile Apps" || p.id.includes("bloom") || p.id.includes("trading") || p.id.includes("app"))
-    .slice(0, 3);
+  const relevantProjects = ["bloom-3d-app-promo", "voyalo-travel-app-demo", "caremint-telehealth-booking-app"]
+    .map((id) => projects.find((p) => p.id === id))
+    .filter((p): p is NonNullable<typeof p> => Boolean(p));
 
   return (
     <>
@@ -128,7 +128,7 @@ export default function AppDemoVideoPage() {
               App Demo Video Service
             </h1>
             <p className="mt-5 text-base sm:text-lg text-slate-300 leading-relaxed max-w-3xl">
-              Flawless screen demonstrations and mobile app promo video service for iOS and Android products. Featuring 3D device frames, responsive touch gesture animations, and app onboarding & feature walkthrough videos that boost App Store conversions and retain mobile users.
+              Screen demonstrations and mobile app promo videos for iOS and Android products — App Store previews, Google Play promos and social cuts, each planned for where it will actually be shown. Featuring 3D device frames, responsive touch gesture animations, and app onboarding & feature walkthrough videos.
             </p>
           </div>
 
@@ -146,7 +146,7 @@ export default function AppDemoVideoPage() {
                   Our specialized <strong>mobile app promo video service</strong> elevates mobile screen recordings by placing them inside photorealistic 3D titanium iPhone and Android device frames. We add visual gesture pulses, ripple feedback rings on every tap, and fluid swipe trails that mimic natural hand interactions.
                 </p>
                 <p>
-                  Beyond marketing promos, we provide a complete <strong>saas onboarding video service</strong> and mobile feature guide solution. By guiding new app install users through biometric verification, permission dialogs, and initial workspace customization, you eliminate initial confusion and prevent early uninstalls.
+                  Beyond marketing promos, we provide a complete <strong>saas onboarding video service</strong> and mobile feature guide solution. By guiding new app install users through biometric verification, permission dialogs, and initial workspace customization, the first session stops depending on guesswork.
                 </p>
               </section>
 
@@ -193,6 +193,46 @@ export default function AppDemoVideoPage() {
                   </div>
                 </div>
               </section>
+              <section className="space-y-4">
+                <h2 className="text-2xl sm:text-3xl font-bold text-white tracking-tight">
+                  App Store Preview, Google Play Promo, or Social Cut?
+                </h2>
+                <p>
+                  These three placements look similar and obey different rules, so we decide the placement before we design a single frame. One export stretched across all three usually satisfies none of them well.
+                </p>
+                <div className="space-y-3">
+                  <div className="p-5 rounded-2xl bg-surface-card border border-white/[0.06] space-y-2">
+                    <h3 className="font-semibold text-white">Apple App Store preview</h3>
+                    <p className="text-xs text-slate-300">
+                      Shown on your App Store product page, in portrait, up to 30 seconds. It must show the real app experience — captured screens and genuine workflows, not a concept film — so the edit is built around your strongest in-app moments, readable at thumbnail size, with no reliance on sound. Our <Link href="/blog/app-store-preview-video-guide" className="text-accent-lime hover:text-white underline">App Store preview video guide</Link> covers what to put in those 30 seconds.
+                    </p>
+                  </div>
+                  <div className="p-5 rounded-2xl bg-surface-card border border-white/[0.06] space-y-2">
+                    <h3 className="font-semibold text-white">Google Play promo video</h3>
+                    <p className="text-xs text-slate-300">
+                      A YouTube-hosted video shown on your Google Play listing, normally landscape. Because it lives on YouTube as well as the store page, it can carry a fuller story — problem, core workflow, payoff — and double as the film on your landing page. It still has to sell the app, not the brand film around it.
+                    </p>
+                  </div>
+                  <div className="p-5 rounded-2xl bg-surface-card border border-white/[0.06] space-y-2">
+                    <h3 className="font-semibold text-white">Social cut (Reels, TikTok, Shorts, ads)</h3>
+                    <p className="text-xs text-slate-300">
+                      No store rules — built for the feed. Vertical 9:16, one hook in the first two seconds, burned-in captions because most viewers start muted, and one workflow or result rather than a feature list. This is where 3D exploded-interface work like the <Link href="/work/bloom-3d-app-promo" className="text-accent-lime hover:text-white underline">Bloom promo</Link> earns its place: motion first, explanation second.
+                    </p>
+                  </div>
+                </div>
+                <p>
+                  Most launches need the store asset plus social cuts, which is exactly how our packages are built: one master film, then social edits in 16:9, 1:1 and 9:16. See <Link href="/pricing" className="text-accent-lime hover:text-white underline">fixed package pricing</Link> — from $314 on sale until 31 Dec 2026 (regular $449), delivered in 2–5 business days — or read <Link href="/blog/how-to-brief-a-video-studio" className="text-accent-lime hover:text-white underline">what to prepare before production</Link>.
+                </p>
+              </section>
+
+              <section className="space-y-4">
+                <h2 className="text-2xl sm:text-3xl font-bold text-white tracking-tight">
+                  Three App Films, Three Different Jobs
+                </h2>
+                <p>
+                  <Link href="/work/bloom-3d-app-promo" className="text-accent-lime hover:text-white underline">Bloom (0:20)</Link> is the social-first end of the range: the interface separates into floating 3D layers so the app itself becomes the hook. <Link href="/work/voyalo-travel-app-demo" className="text-accent-lime hover:text-white underline">Voyalo (0:37)</Link> is a travel-app demo built around one job — pack, tap, go — showing the checklist and itinerary flow rather than every feature. <Link href="/work/caremint-telehealth-booking-app" className="text-accent-lime hover:text-white underline">Caremint (0:31)</Link> shows a trust-sensitive booking flow in three taps: find a doctor, book, consult. Same studio, three placements, three structures.
+                </p>
+              </section>
             </div>
 
             {/* Sidebar Pricing Box */}
@@ -203,10 +243,10 @@ export default function AppDemoVideoPage() {
                 </span>
                 <div className="space-y-1">
                   <div className="text-4xl font-extrabold text-white">From $244 <span className="text-lg text-slate-500 line-through">$349</span></div>
-                  <div className="text-xs text-slate-400">single video · per finished video</div>
+                  <div className="text-xs text-slate-400">single video · per finished video · 30% off until 31 Dec 2026</div>
                 </div>
                 <p className="text-xs text-slate-300 leading-relaxed">
-                  Professional mobile app walkthrough or promo with 3D device framing, gesture animations, and vertical/landscape sizing. Campaign packages from $314 include it plus social edits for every screen.
+                  Professional mobile app walkthrough or promo with 3D device framing, gesture animations, and vertical/landscape sizing. Campaign packages from $314 on sale until 31 Dec 2026 (regular $449) include it plus social edits for every screen, delivered in 2–5 business days.
                 </p>
 
                 <div className="space-y-2 pt-2 border-t border-white/[0.06]">
