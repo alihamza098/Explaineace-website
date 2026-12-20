@@ -1708,7 +1708,7 @@ export const projects: Project[] = [
     featured: true,
     caseStudy: {
       overview:
-        "Produced a warm, reassuring 31-second mobile walkthrough for Caremint demonstrating instant patient access to licensed physicians and same-day virtual appointments.",
+        "A warm, reassuring 31-second mobile walkthrough for Caremint, structured as care in three taps: find a doctor, book a same-day slot, join the video consultation. Each beat shows the real booking flow rather than describing it, so a first-time patient can see exactly what happens before they commit. The same film was delivered as a 4K master, an iOS App Store preview and a patient-portal embed — three placements planned from one structure, not one file stretched to fit all three.",
       challenge:
         "Healthcare apps must communicate trust, speed, and privacy at the same time, and the tone has to thread a needle: overly clinical videos feel cold, while flashy animations can undermine medical seriousness. Caremint's story — doctor search, real-time appointment booking, encrypted video consultations — is about a vulnerable moment: a patient choosing a doctor and trusting a video call with their health. The 31-second demo had to feel warm enough to reassure and credible enough to trust, in a category where either failure costs a booking.",
       approach:
@@ -1717,12 +1717,12 @@ export const projects: Project[] = [
               "Clean iOS device mockup with gentle tap and swipe animations",
               "Doctor profile card transitions and calendar slot selection",
               "Warm acoustic musical score and subtle positive notification chimes",
-              "Compliant healthcare presentation highlighting HIPAA and GDPR badges"
+              "Compliant healthcare presentation highlighting HIPAA and GDPR badges",
+              "Three-tap booking structure: search, slot selection, consultation",
+              "Privacy badges shown at the booking decision point, not buried in an end card"
       ],
       finalResult:
-        "A trustworthy and appealing 31-second app demo that encourages patients to book appointments without hesitation.",
-      clientOutcome:
-        "Boosted qualified booking conversions by 38% and reduced patient support questions regarding video call setup.",
+        "A 31-second demo that answers the patient's real question — how hard is this, and can I trust it? — by showing the booking happen in three taps with privacy visible at the decision point. The reusable lesson for trust-sensitive apps is to put the reassurance inside the flow, where the hesitation occurs, rather than in a badge screen at the end. See how we separate App Store preview, Google Play promo and social cut on the app demo video service page.",
       videoSpecs: {
         resolution: "4K UHD (3840x2160)",
         fps: "60 FPS",
