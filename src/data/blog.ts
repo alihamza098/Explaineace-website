@@ -2117,10 +2117,10 @@ export const blogPosts: BlogPost[] = [
     excerpt:
       "Your app preview video is the first thing most visitors see on your store page, and it has about five seconds to justify the install. This guide covers what to include, what gets previews rejected or ignored, and a simple structure that works in 30 seconds.",
     metaDescription:
-      "Planning an App Store preview video? Learn what to include in 30 seconds, what to leave out, the content rules that get previews rejected, and a structure that earns installs.",
+      "App Store preview video guide: Apple and Google Play rules checked 21 Dec 2026, a 30-second structure, a store-vs-social decision table, and what to leave out.",
     publishedAt: "2026-11-11",
-    updatedAt: "2026-11-11",
-    readingTime: "6 min read",
+    updatedAt: "2026-12-21",
+    readingTime: "7 min read",
     category: "Production Guides",
     featuredImage: "https://img.youtube.com/vi/Ro9uMMmXLmo/maxresdefault.jpg",
     author: {
@@ -2144,8 +2144,8 @@ export const blogPosts: BlogPost[] = [
       summaryBox: {
         headline: "Quick Summary: App Store Preview Videos",
         points: [
-          "Length: up to 30 seconds on the App Store — plan for 25–30 and put the core experience in the first 5",
-          "Content: real in-app capture is mandatory in spirit and in review — the preview must show the actual app in use",
+          "Apple: 15–30 seconds, up to three previews per supported device size and language — plan for 25–30 and put the core experience in the first 5",
+          "Google Play: one preview video added by YouTube URL (public or unlisted, ads off, embeddable); only the first 30 seconds autoplay, muted",
           "Structure: core loop first, then 3–4 key flows, one outcome statement, app name to close",
           "Sound: previews autoplay muted — captions and large text overlays carry the message",
           "Leave out: login walls, settings, long logo intros, and any feature the current build cannot do",
@@ -2165,12 +2165,44 @@ export const blogPosts: BlogPost[] = [
           heading: "The Rules That Get Previews Rejected",
           body: [
             "Apple's review of preview videos focuses on honesty and source material. The preview must be captured from the app itself — footage of people using devices, hands tapping screens, or scenes the app cannot produce are not acceptable substitutes for in-app capture. Minor framing, device bezels, and text overlays are fine; the core footage has to be your real interface doing real tasks.",
+            "The technical specs, checked against Apple's official documentation on 21 December 2026: previews run 15–30 seconds, you can upload up to three per supported device size and language, files are H.264 (.mov, .m4v or .mp4) or ProRes 422 HQ (.mov) at no more than 30 frames per second and 500MB, previews appear before screenshots, and the poster frame defaults to the frame at 5 seconds unless you set your own. Current iPhone accepted resolution is 886 × 1920 portrait or 1920 × 886 landscape. Always re-check [Apple's app preview specifications](https://developer.apple.com/help/app-store-connect/reference/app-information/app-preview-specifications) before export, because device sizes change.",
             "Accuracy rules are just as strict. Do not show features that are not in the current build, do not imply results the app cannot deliver, and avoid pricing claims and time-sensitive offers in the video itself. If your app changes significantly, the preview is expected to change with it — a preview showing a removed feature is a rejection and a user-trust problem at the same time.",
           ],
           callout: {
             type: "warning",
             title: "Plan around review, not around it",
             text: "A preview is reviewed with your app submission. A rejected preview can hold up a release, so build the video from the shipping build's real screens and keep every claim provable inside the app.",
+          },
+        },
+        {
+          id: "apple-vs-google",
+          heading: "Apple Preview, Google Play Video, or Social Cut? Decide First",
+          body: [
+            "The same app film rarely fits all three placements unchanged. Apple's preview is a short file uploaded to App Store Connect and built from real in-app capture. Google Play takes no file at all: you add one preview video by pasting a YouTube URL into the main store listing, and that video must be public or unlisted, have ads turned off, not be age-restricted, and be embeddable — with a 1024 × 500 feature graphic as its cover image. Google recommends showing the actual in-app experience within the first 10 seconds, keeping at least 80% of the video representative of real use, and keeping it short because only the first 30 seconds autoplay, muted; landscape and portrait are both supported, with no black bars on a portrait video. Those Google Play rules were checked against [Play Console Help](https://support.google.com/googleplay/android-developer/answer/9866151) on 21 December 2026. A social cut answers to neither store: it needs a hook and captions for a feed, and it can use motion and framing a store preview cannot.",
+          ],
+          table: {
+            headers: ["Placement", "Format rule", "Length that matters", "What it must show"],
+            rows: [
+              ["Apple App Store preview", "File upload; up to 3 per device size and language; H.264 or ProRes 422 HQ, max 30fps", "15–30 seconds, hard limits", "Real in-app capture of the shipping build"],
+              ["Google Play preview video", "One YouTube URL; public or unlisted, ads off, embeddable, not age-restricted", "No stated maximum; first 30 seconds autoplay muted", "Real experience early — Google recommends within 10 seconds, 80% representative"],
+              ["Social / homepage cut", "Feed formats (9:16, 1:1, 16:9); no store review", "Hook in the first 3 seconds; length by platform", "One outcome, captioned for muted viewing; motion framing allowed"],
+            ],
+          },
+        },
+        {
+          id: "examples",
+          heading: "Three App Films, Three Placement Lessons",
+          body: [
+            "Bloom's 20-second film below is a social-first promo: an exploded 3D interface with kinetic type. It is exactly the kind of motion that works in a feed — and exactly what must be rebuilt from real screen capture before it could serve as an Apple preview. See the [Bloom case page](/work/bloom-3d-app-promo) for how it was made.",
+            "Voyalo's 37-second travel demo shows the opposite problem: a clear packing-and-itinerary flow that runs past Apple's 30-second ceiling, so the store version needs a tighter cut even though the full film suits Google Play's autoplay window and social use — see the [Voyalo case page](/work/voyalo-travel-app-demo). Caremint's 31-second telehealth film is built around three taps — find a doctor, book a slot, join the consultation — with reassurance placed at the booking decision point; that structure trims naturally to a store preview because the core loop is already the whole story. See the [Caremint case page](/work/caremint-telehealth-booking-app).",
+          ],
+          video: {
+            videoId: "kqmPTZOBv9k",
+            title: "Bloom — 20-second social-first app promo",
+            subtitle: "Exploded 3D interface and kinetic type: built for the feed, rebuilt from real capture for the store.",
+            category: "App promo example",
+            duration: "0:20",
+            projectId: "bloom-3d-app-promo",
           },
         },
         {
@@ -2202,14 +2234,14 @@ export const blogPosts: BlogPost[] = [
           body: [
             "Capture at the highest resolution your target devices use, and record a clean demo account: realistic data, no personal information, no test gibberish in text fields. Reviewers and users both notice placeholder content. Add a subtle zoom or highlight on the exact element being tapped — store visitors are watching on small screens, often without sound, and need to be shown where to look.",
             "Treat the preview as a living asset. Budget for a refresh whenever a major redesign ships, and watch your listing's conversion after each change the same way you would watch an ad test.",
-            "If you want the production handled end to end, our [SaaS Walkthrough Video Service](/services/saas-walkthrough-video) covers store previews and app demos, with tiers on the [Pricing Page](/pricing). For examples of finished app work, the walkthrough case studies on this site — including the Bloom app promo — show the standard to aim for.",
+            "If you want the production handled end to end, our [App Demo Video Service](/services/app-demo-video) covers App Store previews, Google Play videos and social cuts as separate deliverables, so each placement gets a cut that fits its rules. Packages start at $314 until 31 Dec 2026 (regular $449) and a single app walkthrough at $244 (regular $349), with package turnaround of 2–5 business days; full tiers are on the [Pricing Page](/pricing).",
           ],
         },
       ],
       faqs: [
         {
           q: "How long can an App Store preview video be?",
-          a: "Up to 30 seconds per preview on Apple's App Store. In practice, plan the full structure to land in 25–30 seconds and make sure the core value lands in the first five, because the autoplay preview is often watched for only a few seconds before the visitor decides.",
+          a: "Between 15 and 30 seconds per preview on Apple's App Store — both limits are hard, so a 14-second or 31-second file is rejected. In practice, plan the structure to land in 25–30 seconds and make sure the core value lands in the first five. Google Play states no maximum length, but only the first 30 seconds autoplay, so the same discipline applies there.",
         },
         {
           q: "Can a preview video use animation instead of real app footage?",
@@ -2217,11 +2249,15 @@ export const blogPosts: BlogPost[] = [
         },
         {
           q: "How many preview videos should a listing have?",
-          a: "Listings can carry multiple previews per localization, but the first one does nearly all the work. One strong preview beats three average ones. Add a second only when you have a genuinely different audience or use case to show, such as a separate flow for a different user type.",
+          a: "Apple allows up to three previews per supported device size and language; Google Play allows one preview video per store listing. The first preview does nearly all the work on either store, so one strong preview beats three average ones. Add a second Apple preview only when you have a genuinely different audience or use case to show, such as a separate flow for a different user type.",
         },
         {
           q: "What does an app preview video cost to produce?",
-          a: "Because previews are short and built from your own app's capture, they sit at the affordable end of product video. At EXPLAINERACE, app demos and previews fall inside the same range as our walkthrough work — solo-specialist rates of $200–$800 per video depending on length and polish, versus agency quotes that commonly run into the thousands. Current tiers are listed on the pricing page.",
+          a: "Because previews are short and built from your own app's capture, they sit at the affordable end of product video. At ExplainerAce a single app walkthrough is $244 until 31 Dec 2026 (regular $349), and packages that bundle a master film with social cuts start at $314 (regular $449) with 2–5 business day turnaround. Current tiers are listed on the pricing page.",
+        },
+        {
+          q: "Can I use the same video on the App Store and Google Play?",
+          a: "Usually not unchanged. Apple needs a 15–30 second file built from real in-app capture, uploaded per device size and language. Google Play needs a YouTube URL — public or unlisted, ads off, embeddable — and autoplays only the first 30 seconds, muted, over your feature graphic. Plan one shoot and two edits: a tight store-capture cut for Apple, and a YouTube-hosted cut for Google Play and social.",
         },
       ],
     },
