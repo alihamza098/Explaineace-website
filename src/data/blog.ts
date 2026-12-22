@@ -289,6 +289,153 @@ export const blogPosts: BlogPost[] = [
     },
   },
   {
+    slug: "feature-release-videos-saas-changelog",
+    title: "Feature Release Videos: A Repeatable Format for SaaS Changelogs",
+    headline: "A 30–60 second before/after format your team can reuse for every release.",
+    excerpt:
+      "Most changelog entries describe a feature; few show it working. This guide gives a repeatable feature release video format — the 30–60 second structure, before/after filming rules, captions, posting sequence and batching — so every release ships with proof, not just text.",
+    metaDescription:
+      "Feature release videos for SaaS changelogs: a repeatable 30–60s before/after format, captions, posting sequence and batching, with examples.",
+    publishedAt: "2026-12-22",
+    updatedAt: "2026-12-22",
+    readingTime: "7 min read",
+    category: "Strategy",
+    featuredImage: "https://img.youtube.com/vi/-N4Ui-XdZjA/maxresdefault.jpg",
+    author: {
+      name: "Ali",
+      role: "Software Video Specialist & Founder of EXPLAINERACE",
+      avatar: "https://img.youtube.com/vi/2ZtQX_lXHOs/hqdefault.jpg",
+    },
+    tags: [
+      "Feature Release Video",
+      "Changelog Video",
+      "SaaS Walkthrough",
+      "Product Updates",
+      "Feature Demo",
+    ],
+    content: {
+      intro: [
+        "Your changelog says what shipped. It rarely shows it. A feature release video closes that gap: 30–60 seconds that put the old workflow and the new workflow side by side, so an existing user understands in one viewing what changed, why it matters, and where to click first.",
+        "The mistake is treating each release video as a one-off creative project. Releases are recurring, so the format should be too. This guide sets out a repeatable structure — same beats, same captions, same posting sequence — that a SaaS team can run every sprint or every month without reinventing the brief. It pairs with our [SaaS product launch video checklist](/blog/saas-product-launch-video-checklist): the launch film announces the product, the feature release format keeps announcing what improved.",
+      ],
+      summaryBox: {
+        headline: "The short answer",
+        points: [
+          "One feature per video, 30–60 seconds: problem, before, after, result, next step",
+          "Show the before state briefly — the contrast is what makes the improvement legible",
+          "Film the real workflow end to end; no menu tours, no feature lists read aloud",
+          "Captions always on: most release videos are watched muted in a feed or inbox",
+          "Post in sequence: changelog, in-app, email/social, then help centre as a lasting asset",
+          "Batch monthly: one production run for several releases beats one-off commissions",
+        ],
+      },
+      sections: [
+        {
+          id: "repeatable-structure",
+          heading: "1. The repeatable 30–60 second structure",
+          body: [
+            "Every feature release video answers the same four questions in the same order: what was painful, what changed, how does it work now, and what should I do next? Fix those beats once and each new release is just new screen content in a proven frame — which is also what makes the series recognisable to returning users.",
+          ],
+          table: {
+            headers: ["Beat", "Timing", "What the viewer sees"],
+            rows: [
+              ["Hook: the old pain", "0–5s", "The problem in the user's words, on the real screen"],
+              ["Before", "5–15s", "The old workflow, compressed — enough to feel the friction"],
+              ["After", "15–40s", "The new workflow end to end, cursor-led, one job only"],
+              ["Result", "40–55s", "The finished state: saved step, cleared queue, synced number"],
+              ["Next step", "55–60s", "Where to find it in the product, and one call to action"],
+            ],
+          },
+        },
+        {
+          id: "before-after",
+          heading: "2. Before/after: the contrast does the explaining",
+          body: [
+            "A release video that only shows the new feature forces the viewer to remember the old way themselves. Showing both — briefly — turns the improvement into something visible: fewer screens, one click instead of five, a queue that clears itself. Keep the before state honest and short; ten seconds of old workflow is plenty, and exaggerating it undermines trust with the users who lived it.",
+            "Developer tooling is a good test of the format, because the workflow is technical and the audience is sceptical. This [Mergewell film](/work/mergewell-dev-backlog-saas) keeps to one job — automated pull-request merge queues clearing the backlog — and lets the interface carry the claim instead of adjectives:",
+          ],
+          video: {
+            videoId: "dYvGjP_Bi60",
+            title: "Mergewell — Backlog Automation Walkthrough",
+            subtitle: "Feature-release example: one technical workflow, shown end to end in 39 seconds",
+          },
+          listItems: [
+            "Same demo data in before and after, so the only variable is the feature",
+            "Start the after shot where the before shot ended — continuity sells the change",
+            "Zoom to the decision point (the button, the toggle, the result), not the whole dashboard",
+            "End on the result state and hold it; do not cut away on the payoff frame",
+          ],
+        },
+        {
+          id: "one-job-examples",
+          heading: "3. One job per video, even when the release is bigger",
+          body: [
+            "Releases often bundle three improvements. The video should not. Pick the one change users will feel first, film that job completely, and let the changelog text carry the rest — or make a short series, one video per job, posted across the week. A single video trying to cover everything ends up demonstrating nothing at a pace anyone can follow.",
+            "Inventory sync is exactly the kind of multi-step job that tempts teams into a tour. This [Tallybird film](/work/tallybird-ecommerce-inventory-saas) stays on one promise — stock levels staying in sync across channels so a store does not sell out — and shows that single flow in 36 seconds:",
+          ],
+          video: {
+            videoId: "-N4Ui-XdZjA",
+            title: "Tallybird — Inventory Sync Walkthrough",
+            subtitle: "One-job example: a single workflow carried to its result in 36 seconds",
+          },
+        },
+        {
+          id: "captions-formats-posting",
+          heading: "4. Captions, formats and the posting sequence",
+          body: [
+            "Release videos are discovered muted: in a social feed, an email client, an in-app announcement. Burned-in captions are therefore not an accessibility extra, they are the narration for most viewers. Keep each caption line short enough to read at playback speed, and check the vertical crop for UI legibility before posting — a dashboard shrunk into 9:16 with unreadable text proves nothing.",
+            "Then post in a fixed sequence so no channel is an afterthought: the changelog entry embeds the 16:9 master, the in-app announcement uses the same cut, email and social get the captioned square or vertical edit, and the help centre keeps the master as the lasting answer to “how does this work now?” — the feature-updates shelf in our [help centre video library guide](/blog/how-many-videos-saas-help-centre-need). One production, four placements, same file set every release.",
+          ],
+          listItems: [
+            "Changelog / release notes: 16:9 master embedded beside the written entry",
+            "In-app announcement: same master, linked to the exact screen the video shows",
+            "Email and social: captioned 1:1 or 9:16 edit, hook in the first three seconds",
+            "Help centre: master filed under feature updates, titled in the user's words",
+          ],
+        },
+        {
+          id: "batching",
+          heading: "5. Batch the month, not the moment",
+          body: [
+            "Commissioned release by release, these videos are slow and inconsistent: every one re-pays setup — demo account, brand treatment, voice, captions, review. Batched monthly, the same set is produced in one run with one style and one review round, and the format stays identical across the series, which is what makes it a format rather than a pile of clips.",
+            "Batching needs the inputs ready in one place: demo account access, the feature list with the one job each video must show, approved claims, and brand assets. Our [how to brief a video studio](/blog/how-to-brief-a-video-studio) checklist covers exactly what to prepare so a batch run does not stall on access or approvals.",
+          ],
+        },
+        {
+          id: "cost",
+          heading: "What a feature release video costs",
+          body: [
+            "This format is what our Feature Demo package is built for: one narrated walkthrough plus two social edits in three formats (7 files), $314 during the 30% sale until 31 Dec 2026 (regular $449), delivered in 2–5 business days. If you only need the master, a single SaaS walkthrough is $244 per 60 seconds on sale until 31 Dec 2026 (regular $349), with 48–72 hour turnaround. For a monthly release cadence, batching several features into one production run is usually the better buy than either one-off.",
+            "See the full breakdown on the [pricing page](/pricing), how the format works on our [SaaS walkthrough video service](/services/saas-walkthrough-video) page, or send your next release notes via the [contact page](/contact) — the feature list is the brief, and we will map each item to the one job its video should show.",
+          ],
+          callout: {
+            type: "tip",
+            title: "Write the hook from the support inbox",
+            text: "The strongest opening line for a release video is the complaint the feature fixes, in the words users already used. Pull it from a ticket or a changelog request thread — it is pre-tested copy, and it tells existing users instantly that this release is for them.",
+          },
+        },
+      ],
+      faqs: [
+        {
+          q: "How long should a feature release video be?",
+          a: "30–60 seconds for one feature: roughly 5 seconds on the old pain, 10 on the before workflow, 25 on the new workflow end to end, and the rest on the result and next step. If a release needs more, split it into a short series of one-job videos rather than stretching a single film.",
+        },
+        {
+          q: "Does every release need a video?",
+          a: "No. Film the releases users will feel: workflow changes, new capabilities, and fixes for repeated complaints. Patch notes, minor UI polish and behind-the-scenes work belong in the written changelog. A useful rule is that if the change alters what a user clicks, it earns a video; if it does not, text is enough.",
+        },
+        {
+          q: "What is the difference between a feature release video and a launch video?",
+          a: "A launch video announces a product or major version to people who may never have used it, so it sells the overall promise. A feature release video speaks to existing users about one change, so it contrasts before and after and ends at the exact screen where the feature lives. Same production skills, different audience and structure.",
+        },
+        {
+          q: "Can feature release videos be batched?",
+          a: "Yes, and they should be. A monthly batch shares demo data, style, voice, captions and one review round, so the series stays consistent and cheaper per video than one-off commissions. Prepare demo access, the feature list and approved claims in advance so the batch run is not blocked on inputs.",
+        },
+      ],
+    },
+  },
+  {
     slug: "how-many-videos-saas-help-centre-need",
     title: "How Many Videos Does a SaaS Help Centre Need?",
     headline: "Plan a tutorial library by user job — starter set, batching, and maintenance.",
@@ -555,7 +702,7 @@ export const blogPosts: BlogPost[] = [
           id: "feature-spotlight",
           heading: "5. After the spike: the feature spotlight",
           body: [
-            "Launch attention decays fast. The feature spotlight — one workflow shown end to end in 30–60 seconds — is the asset that keeps working: it goes in the changelog or launch blog post, gets sent to trial users who did not activate, and gives sales something concrete to share. Plan it during the launch brief, while the demo account and script approvals are already in place, rather than commissioning it from scratch a month later.",
+            "Launch attention decays fast. The feature spotlight — one workflow shown end to end in 30–60 seconds — is the asset that keeps working: it goes in the changelog or launch blog post, gets sent to trial users who did not activate, and gives sales something concrete to share. Plan it during the launch brief, while the demo account and script approvals are already in place, rather than commissioning it from scratch a month later. For the repeatable version of that spotlight, see our [feature release video format](/blog/feature-release-videos-saas-changelog) guide.",
             "If the launch brings new users into the product, pair the spotlight with an onboarding or help-centre video for the first task. Announcement gets people in; teaching is what keeps them. Our [walkthrough examples by buyer job](/blog/top-saas-product-walkthrough-examples) guide shows how launch, feature and onboarding films differ in structure.",
           ],
         },
