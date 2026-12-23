@@ -72,7 +72,11 @@ const faqs = [
   },
   {
     q: "What is the difference between a SaaS walkthrough and an explainer video?",
-    a: "A walkthrough shows your real product interface being used — the actual dashboard, workflow and clicks — so buyers can judge the software itself. An explainer video describes the problem and concept, usually with animated graphics rather than your live UI. Choose a walkthrough when the interface is the proof (launches, feature releases, onboarding); choose an explainer when the idea needs explaining before anyone sees the product. Our explainer video production service covers that format, and campaign packages can combine both.",
+    a: "A walkthrough shows your real product interface being used — the actual dashboard, workflow and clicks — so buyers can judge the software itself. Our explainer video describes the problem and outcome using your real interface, rebuilt or captured cleanly, before going deep into workflow steps. Choose a walkthrough when the interface is the proof (launches, feature releases, onboarding); choose an explainer when the idea needs explaining before anyone sees the product. Our explainer video production service covers that format, and campaign packages can combine both.",
+  },
+  {
+    q: "Do you include captions for sound-off viewing?",
+    a: "Yes. Ask for captions when you brief us and we will include a captioned version for social and landing-page placements, so the walkthrough still makes sense with the sound off.",
   },
   {
     q: "What video formats and commercial rights are included?",

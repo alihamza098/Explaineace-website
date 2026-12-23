@@ -95,7 +95,7 @@ export const StudioHero: React.FC = () => {
             <div className="fade-up inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-white/[0.04] border border-white/[0.1] backdrop-blur-md" style={{ "--d": "0ms" } as React.CSSProperties}>
               <span className="w-2 h-2 rounded-full bg-[#D4FF3A] animate-pulse" />
               <span className="text-xs font-semibold tracking-wider uppercase text-slate-300">
-                Animated Product Video Studio
+                SaaS Explainer Video Service
               </span>
               <span className="text-slate-600">•</span>
               <span className="text-xs text-[#D4FF3A] font-medium">Ali · Video Specialist</span>
@@ -126,7 +126,7 @@ export const StudioHero: React.FC = () => {
 
             {/* Supporting Line */}
             <p className="fade-up text-base sm:text-xl text-[#E6E1D8] font-normal leading-relaxed max-w-2xl" style={{ "--d": "300ms" } as React.CSSProperties}>
-              Launch your software with a product film, show people how it works with clear tutorials, and get social cuts ready for every screen.
+              ExplainerAce is a product video studio for SaaS and software teams. Launch your software with a product film, show people how it works with clear tutorials, and get social cuts ready for every screen. Packages from $314 until 31 Dec 2026 (regular $449), delivered in 2–5 business days.
             </p>
 
             {/* First-Screen Buyer Proof: 3 Core Truths */}

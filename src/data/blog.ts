@@ -61,7 +61,7 @@ export const blogPosts: BlogPost[] = [
     metaDescription:
       "How much does a SaaS explainer video cost in 2026? Compare agency, marketplace and specialist rates, worked package examples, and package vs single-video pricing.",
     publishedAt: "2026-09-28",
-    updatedAt: "2026-12-13",
+    updatedAt: "2026-12-23",
     readingTime: "8 min read",
     category: "Pricing & ROI",
     featuredImage: "https://img.youtube.com/vi/p0v9DLSzjOU/maxresdefault.jpg",
@@ -80,15 +80,15 @@ export const blogPosts: BlogPost[] = [
     content: {
       intro: [
         "If you are launching a SaaS product or looking to reduce churn on your onboarding funnel, adding a high-clarity video walkthrough is one of the highest-leverage investments you can make.",
-        "However, researching video production costs can be frustrating. Some agencies quote $15,000 for a 90-second animated clip, while freelance marketplaces have $20 Fiverr gigs that look like amateur screen recordings with robotic AI voices.",
-        "In this guide, we break down what SaaS explainer videos actually cost in 2026, the 5 core drivers behind the price, and how smart software teams get agency-grade output without the 5-figure agency markup. ExplainerAce prices below show both the current sale price (30% off until 31 Dec 2026) and the regular price, so you can budget either way.",
+        "Prices vary because formats vary. A custom animated explainer and a real-screen walkthrough are different products, so compare format first, then provider. Vidico's 2026 cost guide puts specialist studios at $5,000–$15,000 for a 60-second explainer and full-service agencies at $10,000–$50,000+, while freelancers are listed at $500–$3,000 (checked 23 Dec 2026).",
+        "In this guide, we break down what SaaS explainer videos cost in 2026 by format, the 5 core drivers behind the price, and worked examples. ExplainerAce prices show both the sale price (30% off until 31 Dec 2026) and the regular price. Market ranges are dated seller/guide figures, not quotes for your project.",
       ],
       summaryBox: {
         headline: "Quick Summary: Typical 2026 SaaS Video Rates",
         points: [
-          "Traditional Creative Agencies: $5,000 – $25,000+ (High overhead, 4–8 week turnaround)",
-          "Offshore / Marketplace Generalists: $50 – $200 (Low technical understanding, rigid templates)",
-          "Specialized Solo Software Creators: $200 – $800 (Direct founder collaboration, 48h–5d delivery)",
+          "Custom animation, specialist studio: $5,000 – $15,000 for 60 seconds (Vidico 2026 guide, checked 23 Dec 2026)",
+          "Full-service agency: $10,000 – $50,000+ (Vidico 2026 guide); freelancer: $500 – $3,000 (same source)",
+          "Real-screen walkthrough/screencast is a different format from custom animation and is priced lower because your interface is the visual.",
           "ExplainerAce campaign packages: $314 / $524 / $839 on sale until 31 Dec 2026 (regular $449 / $749 / $1,199), each bundling a master film with captioned social edits in 3 formats.",
           "ExplainerAce single videos: from $137 per 60 seconds on sale (regular $195) for a screencast tutorial; $244 on sale (regular $349) for a fancy SaaS walkthrough.",
           "Biggest cost factors: Video length, complexity of UI zooms/cursor smoothing, custom voiceover licensing, and revisions.",
@@ -106,22 +106,22 @@ export const blogPosts: BlogPost[] = [
             headers: ["Provider Type", "Average Cost (60–90s)", "Turnaround Time", "Typical Quality & Fit"],
             rows: [
               [
-                "Full-Service Animation Agency",
-                "$5,000 – $25,000+",
-                "4 – 8 Weeks",
-                "High production value, but bloated with account managers, creative directors, and long revision cycles.",
+                "Full-service agency (custom animation)",
+                "$10,000 – $50,000+",
+                "Varies by studio",
+                "Vidico 2026 guide range. Best when you need original characters, illustration or a brand campaign, not just your interface explained.",
               ],
               [
-                "Generic Marketplace Freelancers",
-                "$50 – $250",
-                "2 – 4 Days",
-                "Often raw unedited screen captures with robotic synthetic audio, missed focal points, and zero software empathy.",
+                "Freelancer",
+                "$500 – $3,000",
+                "Varies",
+                "Vidico 2026 guide range. Quality and software experience vary widely; check finished SaaS examples before booking.",
               ],
               [
-                "Dedicated Software Video Specialist",
-                "$200 – $800",
-                "48 Hours – 5 Days",
-                "Direct communication with creator, calibrated 4K screen capture, smooth cursor physics, custom zooms, studio audio.",
+                "ExplainerAce real-screen specialist",
+                "$137–$244 single on sale (regular $195–$349)",
+                "24–72 hours single; 2–5 days packages",
+                "Our fixed prices below. Direct with the creator, 4K capture, zooms, cursor smoothing, studio voiceover and captions.",
               ],
             ],
           },
@@ -149,11 +149,11 @@ export const blogPosts: BlogPost[] = [
           id: "case-study-example",
           heading: "Real-World Example: Prim Automation Workflow Walkthrough",
           body: [
-            "Consider the walkthrough video produced for Prim Automation. Rather than spending $10,000 on complex abstract 3D graphics that confuse the buyer, the focus was placed on authentic product utility:",
+            "Consider the Prim Automation walkthrough example. The focus is authentic product utility rather than abstract graphics:",
             "• Crystal-clear 4K screen capture of the actual web dashboard.",
             "• Precision dynamic zooms highlighting API connection buttons and automated trigger flows.",
             "• Natural, friendly studio narration paced to let the viewer absorb each interface transition.",
-            "The entire turnaround was delivered in days at a fraction of traditional agency retainer fees, giving the team a homepage-ready walkthrough of the real product.",
+            "The result is a homepage-ready walkthrough of the real product. A single walkthrough like this is $244 on sale until 31 Dec 2026 (regular $349) at our current rates.",
           ],
         },
         {
@@ -905,7 +905,7 @@ export const blogPosts: BlogPost[] = [
     metaDescription:
       "8 SaaS product walkthrough examples grouped by buyer job: launch, feature, onboarding and technical workflow, with what to copy from each film.",
     publishedAt: "2026-09-28",
-    updatedAt: "2026-12-14",
+    updatedAt: "2026-12-23",
     readingTime: "9 min read",
     category: "Case Studies",
     featuredImage: "https://img.youtube.com/vi/2ZtQX_lXHOs/maxresdefault.jpg",
@@ -938,6 +938,26 @@ export const blogPosts: BlogPost[] = [
         ],
       },
       sections: [
+        {
+          id: "all-8-at-a-glance",
+          heading: "All 8 Examples at a Glance",
+          body: [
+            "Method: these are ExplainerAce portfolio films grouped by buyer job, checked 23 Dec 2026. No client outcome is claimed for any example. Start with the row that matches your job, then read that breakdown below.",
+          ],
+          table: {
+            headers: ["Example", "Buyer job", "Length", "What to copy"],
+            rows: [
+              ["Framer", "Launch", "51s", "Let motion prove taste"],
+              ["Mergewell", "Feature release", "39s", "Animate the mechanism"],
+              ["Zestbrief", "Feature release", "39s", "Lead with the finished result"],
+              ["Prim Automation", "Onboarding", "See case page", "Teach one branch at a time"],
+              ["Painworth", "Onboarding", "See case page", "Compress the form, dwell on the answer"],
+              ["Muscle Coach", "Onboarding", "See case page", "Frame mobile as mobile"],
+              ["Vaultline", "Technical workflow", "41s", "Isolate one dense screen at a time"],
+              ["METRADE", "Technical workflow", "See case page", "Make expert data legible"],
+            ],
+          },
+        },
         {
           id: "start-with-the-job",
           heading: "Start With the Job, Not the Format",
@@ -996,6 +1016,14 @@ export const blogPosts: BlogPost[] = [
             "Why it works for a feature: it opens on the artefact the buyer wants — the finished summary and action list — then shows just enough of the path to make that result believable. Nothing is claimed that the screen does not show.",
             "What to copy: lead with the output, then rewind through the two or three steps that produced it. If a step cannot be shown honestly on screen, cut it rather than narrating around it. See the [Zestbrief case page](/work/zestbrief-ai-meeting-saas).",
           ],
+          video: {
+            videoId: "M5CJdH4k8wU",
+            title: "Zestbrief — AI Meeting Summaries & Action Items SaaS Walkthrough",
+            subtitle: "A 39-second feature walkthrough: audio to summary to synced action items.",
+            category: "SaaS Walkthrough",
+            duration: "0:39",
+            projectId: "zestbrief-ai-meeting-saas",
+          },
         },
         {
           id: "onboarding-prim",
@@ -1107,7 +1135,7 @@ export const blogPosts: BlogPost[] = [
     metaDescription:
       "Complete 2026 guide to AI UGC video ads and AI product videos. Compare traditional creator costs vs AI UGC rates ($200–$300/ad), ROI benchmarks, TikTok & Meta hook strategies.",
     publishedAt: "2026-09-29",
-    updatedAt: "2026-12-13",
+    updatedAt: "2026-12-23",
     readingTime: "8 min read",
     category: "AI Video & Ads",
     featuredImage: "https://img.youtube.com/vi/kqmPTZOBv9k/maxresdefault.jpg",
@@ -1362,7 +1390,7 @@ export const blogPosts: BlogPost[] = [
     metaDescription:
       "Learn how SaaS companies use custom 2D/3D UI motion graphics explainers to boost landing page conversions. Compare costs ($1,200–$1,800), production steps, and real examples.",
     publishedAt: "2026-10-06",
-    updatedAt: "2026-12-13",
+    updatedAt: "2026-12-23",
     readingTime: "8 min read",
     category: "Production Guides",
     featuredImage: "https://img.youtube.com/vi/jzb-LpUo2i8/maxresdefault.jpg",
@@ -2709,7 +2737,7 @@ export const blogPosts: BlogPost[] = [
     metaDescription:
       "What is an explainer video? Definition, 6 types, ideal length (60-90s), real 2026 costs, and examples from produced SaaS and app videos.",
     publishedAt: "2026-11-18",
-    updatedAt: "2026-12-13",
+    updatedAt: "2026-12-23",
     readingTime: "8 min read",
     category: "Production Guides",
     featuredImage: "https://img.youtube.com/vi/M5CJdH4k8wU/maxresdefault.jpg",
@@ -2910,7 +2938,7 @@ export const blogPosts: BlogPost[] = [
     metaDescription:
       "A 60-second product demo script template with shot-by-shot timings, word budgets, a fill-in skeleton and a worked example: hook to CTA in one minute.",
     publishedAt: "2026-12-01",
-    updatedAt: "2026-12-13",
+    updatedAt: "2026-12-23",
     readingTime: "8 min read",
     category: "Production Guides",
     featuredImage: "https://img.youtube.com/vi/4XKq7qGnJus/maxresdefault.jpg",
@@ -3063,7 +3091,7 @@ export const blogPosts: BlogPost[] = [
     metaDescription:
       "How long should a SaaS onboarding video be? Lengths by use case: welcome 30–60s, first-win walkthrough 2–3 min, feature clips 30–90s — plus how to fix length.",
     publishedAt: "2026-12-01",
-    updatedAt: "2026-12-13",
+    updatedAt: "2026-12-23",
     readingTime: "8 min read",
     category: "Strategy",
     featuredImage: "https://img.youtube.com/vi/2LguCXv3IsY/maxresdefault.jpg",

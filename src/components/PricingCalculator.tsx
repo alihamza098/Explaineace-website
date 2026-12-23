@@ -142,7 +142,7 @@ export const PricingCalculator: React.FC = () => {
           <SaleBadge />
         </div>
         <h2 className="text-2xl sm:text-3xl lg:text-4xl font-extrabold text-white tracking-tight">
-          Calculate Your Exact Video Investment
+          Estimate Your Video Cost
         </h2>
         <p className="mt-2 text-sm text-slate-300">
           Pick your preferred video style, adjust the target duration, and see real-time sale pricing — 30% off everything, plus bulk discounts.

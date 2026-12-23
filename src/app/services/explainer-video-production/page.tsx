@@ -174,8 +174,12 @@ export default function ExplainerVideoProductionPage() {
               </span>
               <span className="inline-flex items-center gap-1.5">
                 <CheckCircle2 className="w-4 h-4 text-emerald-400" />
-                <span>48 hour turnaround</span>
+                <span>48–72 hour first cut</span>
               </span>
+            </div>
+            <div className="mt-6 flex flex-wrap gap-3">
+              <Link href="/contact" className="px-5 py-3 rounded-full bg-accent-lime text-black font-semibold">Start your explainer</Link>
+              <Link href="/blog/saas-explainer-video-cost-2026" className="px-5 py-3 rounded-full border border-white/20 text-white font-semibold">See the cost breakdown</Link>
             </div>
           </div>
 
@@ -340,7 +344,7 @@ export default function ExplainerVideoProductionPage() {
                   <div className="text-xs text-slate-400">single video · per 60 seconds</div>
                 </div>
                 <p className="text-xs text-slate-300 leading-relaxed">
-                  A complete 60-second explainer video: script, storyboard, motion graphics or 4K capture, studio voiceover, captions, and full commercial rights. As a single video this is our walkthrough-style tier — screen capture with dynamic zooms and studio voiceover. 30% off until 31 Dec 2026 (regular $349). Campaign packages from $314 until 31 Dec 2026 (regular $449) include it plus social edits for every screen. Bespoke custom UI-motion explainers with vector UI reconstruction are a separate tier at $840–$1,260 until 31 Dec 2026 (regular $1,200–$1,800).
+                  A complete 60-second explainer video: script, storyboard, motion graphics or 4K capture, studio voiceover, captions, and full commercial rights. As a single video this is our real-UI explainer tier — clean screen capture or rebuilt interface with dynamic zooms and studio voiceover. 30% off until 31 Dec 2026 (regular $349). Campaign packages from $314 until 31 Dec 2026 (regular $449) include it plus social edits for every screen. Bespoke custom UI-motion explainers with vector UI reconstruction are a separate tier at $840–$1,260 until 31 Dec 2026 (regular $1,200–$1,800).
                 </p>
 
                 <div className="space-y-2 pt-2 border-t border-white/[0.06]">

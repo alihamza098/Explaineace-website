@@ -30,7 +30,7 @@ export const Footer: React.FC = () => {
             <div className="pt-2 flex flex-wrap gap-2.5">
               <span className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl bg-emerald-500/10 border border-emerald-500/20 text-emerald-400 text-xs font-semibold">
                 <CheckCircle2 className="w-3.5 h-3.5" />
-                <span>Upwork Direct Contract (0% Client Fee)</span>
+                <span>Upwork Direct Contract</span>
               </span>
               <span className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl bg-sky-500/10 border border-sky-500/20 text-sky-400 text-xs font-semibold">
                 <CheckCircle2 className="w-3.5 h-3.5" />
@@ -183,7 +183,7 @@ export const Footer: React.FC = () => {
               Privacy Policy
             </Link>
             <span className="text-slate-400">
-              Upwork Direct (0% Client Fee) · Payoneer Invoicing · Fiverr Level 2
+              Upwork Direct Contract · Payoneer Invoicing · Fiverr Level 2
             </span>
           </div>
         </div>

@@ -104,7 +104,7 @@ export default function PricingPage() {
               <a href="#faq" className="px-3 py-1.5 rounded-full bg-white/[0.05] hover:bg-white/[0.1] text-warm-200 hover:text-white border border-white/[0.08] transition-colors">FAQ</a>
             </nav>
             <p className="mt-4 text-base sm:text-lg text-warm-300 leading-relaxed max-w-2xl mx-auto">
-              30% off everything until 31 Dec 2026: complete video systems from $314 (was $449) — or a single video from $137 (was $195). Every price includes 100% commercial broadcast rights.
+              Explainer video packages are $314 / $524 / $839 until 31 Dec 2026 (regular $449 / $749 / $1,199). Single videos start at $137 per 60 seconds on sale (regular $195). Delivery is 2–5 business days for packages, with two revision rounds included.
             </p>
           </div>
         </div>
@@ -115,7 +115,7 @@ export default function PricingPage() {
         {/* 2. Optional Distribution & Publishing */}
         <PublishingOptions />
 
-        {/* 3. Standalone Single-Video Section: "Need just one video?" */}
+        {/* 3. Standalone Single-Video Section: "Single explainer video rates" */}
         <section
           id="single-videos"
           className="relative py-20 sm:py-28 border-t border-white/[0.08] bg-[#0A0D14]"
@@ -128,7 +128,7 @@ export default function PricingPage() {
                 <span>Standalone Video Rates</span>
               </div>
               <h2 className="text-3xl sm:text-5xl font-bold tracking-tight text-warm-50 font-display">
-                Need just one video?
+                Single explainer video rates
               </h2>
               <p className="mt-4 text-base sm:text-lg text-warm-300 leading-relaxed max-w-2xl mx-auto">
                 If you only need a single instructional screencast, focused
@@ -320,7 +320,7 @@ export default function PricingPage() {
               <div className="p-6 rounded-2xl bg-white/[0.02] border border-white/[0.06] space-y-3">
                 <div className="flex items-center justify-between">
                   <span className="text-xs font-bold text-emerald-400 bg-emerald-500/10 px-2.5 py-1 rounded-full border border-emerald-500/20">
-                    0% Client Fee
+                    Escrow option
                   </span>
                   <UpworkIcon className="w-5 h-5 text-emerald-400" />
                 </div>
@@ -328,7 +328,7 @@ export default function PricingPage() {
                   Upwork Direct Contract
                 </h3>
                 <p className="text-xs text-warm-400 leading-relaxed">
-                  Full escrow and milestone release with 0% marketplace fees on
+                  Escrow and milestone release via Upwork (Upwork fees apply) on
                   direct contracts.
                 </p>
               </div>

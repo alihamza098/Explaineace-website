@@ -35,7 +35,7 @@ const HOMEPAGE_SERVICES = [
   },
   {
     name: "AI UGC Ads",
-    line: "Short, high-converting ads with hyper-realistic AI creators.",
+    line: "Short AI UGC ads with captions for social feeds.",
     href: "/services/ai-ugc-ads",
   },
   {
@@ -101,11 +101,10 @@ export default function StudioPageContent() {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
           <div className="text-center max-w-3xl mx-auto mb-12">
             <h2 className="text-3xl sm:text-5xl lg:text-6xl font-extrabold text-[#FAF8F5] tracking-tight">
-              What we make.
+              SaaS explainer video service — what we make
             </h2>
             <p className="mt-3 text-base text-[#C8C2B7] leading-relaxed">
-              Six production lines, one studio. Pick the format that fits your
-              launch — or start with the explainer.
+              Explainer sells the outcome, walkthrough proves the interface, screencast teaches one task. Pick by the job your video must do.
             </p>
           </div>
 

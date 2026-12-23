@@ -73,11 +73,11 @@ export const pricingTiers: PricingTier[] = [
     price: "$140 – $210",
     originalPrice: "$200 – $300",
     priceUnit: "per short ad video",
-    badge: "New & High CTR",
+    badge: "New",
     duration: "15s – 60s short-form ad",
     discountNote: "Volume packages available for 3x / 5x / 10x creative test batches",
     description:
-      "High-impact AI-powered UGC creators and hyper-realistic product advertisements built to drive high CTR and conversions on social feeds.",
+      "High-impact AI-powered UGC creators and hyper-realistic product advertisements made for social feeds.",
     idealFor: "TikTok Ads, Meta (Instagram/Facebook) Reels, YouTube Shorts, DTC & SaaS paid campaigns",
     features: [
       "Hyper-realistic AI UGC creator avatars & talking heads",
@@ -135,7 +135,7 @@ export const pricingFaqs = [
   },
   {
     q: "How do we handle payment safely?",
-    a: "You have 4 safe options: Upwork Direct Contract (0% buyer marketplace fee, full escrow protection), Payoneer business invoice, direct international bank transfer, or our vetted Fiverr Level 2 profiles.",
+    a: "You have 4 safe options: Upwork Direct Contract (escrow protection; Upwork fees apply), Payoneer business invoice, direct international bank transfer, or our vetted Fiverr Level 2 profiles.",
   },
   {
     q: "What do you need from me to get started?",

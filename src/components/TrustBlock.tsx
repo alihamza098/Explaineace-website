@@ -147,11 +147,11 @@ export const TrustBlock: React.FC = () => {
                     </span>
                   </div>
                   <span className="text-[11px] px-2.5 py-0.5 rounded-full bg-emerald-500/15 text-emerald-300 border border-emerald-500/30 font-semibold w-fit">
-                    0% Client Fee on Upwork
+                    Upwork escrow option
                   </span>
                 </div>
                 <p className="mt-3 text-xs sm:text-sm text-slate-300 leading-relaxed">
-                  Avoid high platform commissions! International clients can work via official <strong className="text-white">Upwork Direct Contracts with zero (0%) client fees</strong>, or pay seamlessly via <strong className="text-white">Payoneer</strong> international bank wire and card invoices.
+                  Avoid high platform commissions! International clients can work via official <strong className="text-white">Upwork Direct Contracts (Upwork fees apply)</strong>, or pay seamlessly via <strong className="text-white">Payoneer</strong> international bank wire and card invoices.
                 </p>
               </div>
             </div>

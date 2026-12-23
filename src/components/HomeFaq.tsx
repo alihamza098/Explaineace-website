@@ -8,7 +8,7 @@ import { Reveal } from "@/components/motion/Reveal";
 export const homeFaqs = [
   {
     q: "How do I hire a software explainer video specialist?",
-    a: "Hiring a software explainer video specialist at EXPLAINERACE is simple and transparent. You don't need a finished script or storyboard to get started. Just share your website or staging app URL and a bulleted list of the core features or workflow you want demonstrated. We review your interface, agree on the ideal format (simple screencast, SaaS walkthrough, AI ad, or custom UI motion), draft a focused script, record in native 4K, and deliver your draft in 48 to 72 hours. You can hire us directly via Upwork Escrow (0% buyer fee), Payoneer invoice, or through our vetted Level 2 Fiverr profile.",
+    a: "Hiring a software explainer video specialist at EXPLAINERACE is simple and transparent. You don't need a finished script or storyboard to get started. Just share your website or staging app URL and a bulleted list of the core features or workflow you want demonstrated. We review your interface, agree on the ideal format (simple screencast, SaaS walkthrough, AI ad, or custom UI motion), draft a focused script, record in native 4K, and deliver your draft in 48 to 72 hours. You can hire us directly via Upwork escrow (Upwork fees apply), Payoneer invoice, or through our vetted Level 2 Fiverr profile.",
   },
   {
     q: "What does a SaaS walkthrough video cost?",

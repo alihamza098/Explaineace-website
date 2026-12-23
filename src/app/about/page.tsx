@@ -68,7 +68,7 @@ export default function AboutPage() {
       year: "2024 – 2025",
       title: "Expanding to Upwork Direct & Agency-Grade Motion",
       description:
-        "Integrated Upwork Direct Contracts (0% buyer fee) for enterprise clients requiring corporate escrow security. Mastered 2D/3D vector UI recreation and isometric device camera sweeps for venture-funded SaaS launches.",
+        "Integrated Upwork Direct Contracts for clients who prefer escrow and milestone approvals (Upwork fees apply as shown by Upwork). Mastered 2D/3D vector UI recreation and isometric device camera sweeps for venture-funded SaaS launches.",
     },
     {
       year: "2026",
@@ -126,7 +126,7 @@ export default function AboutPage() {
               </div>
               <div className="flex items-center justify-between text-xs">
                 <span className="text-slate-400">Upwork Escrow</span>
-                <span className="text-emerald-400 font-medium">0% Client Fee</span>
+                <span className="text-emerald-400 font-medium">Escrow option</span>
               </div>
 
               <div className="pt-3 border-t border-white/[0.06] space-y-2">
@@ -146,7 +146,7 @@ export default function AboutPage() {
                   className="w-full py-2 px-3 rounded-xl bg-white/[0.04] hover:bg-white/[0.08] border border-white/[0.08] text-xs font-medium text-slate-200 flex items-center justify-center gap-1.5 transition-colors"
                 >
                   <UpworkIcon className="w-3.5 h-3.5 text-emerald-400" />
-                  <span>Hire on Upwork Direct (0% Fee)</span>
+                  <span>Hire on Upwork</span>
                 </a>
               </div>
             </div>

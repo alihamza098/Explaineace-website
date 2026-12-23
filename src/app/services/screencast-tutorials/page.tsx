@@ -88,8 +88,9 @@ export default function ScreencastTutorialsPage() {
     })),
   };
 
-  const relevantProjects = projects
-    .filter((p) => p.category === "Tutorials" || p.category === "Training" || p.id === "screencast-production-showcase")
+  const relevantProjects = ["bybit-guide", "prim-automation", "painworth-legaltech"]
+    .map((id) => projects.find((p) => p.id === id))
+    .filter((p): p is NonNullable<typeof p> => Boolean(p))
     .slice(0, 3);
 
   return (
@@ -130,6 +131,11 @@ export default function ScreencastTutorialsPage() {
             <p className="mt-5 text-base sm:text-lg text-slate-300 leading-relaxed max-w-3xl">
               Clear, straightforward screencast video tutorials with zero visual fluff. Built specifically for SaaS customer support libraries, internal SOPs, user onboarding checklists, and feature walkthroughs — as a single video at $137 per 60 seconds (regular $195), or inside a campaign package from $314 (regular $449). 30% off ends 31 Dec 2026.
             </p>
+            <div className="mt-6 flex flex-wrap gap-3">
+              <Link href="/contact" className="px-5 py-3 rounded-full bg-accent-lime text-black font-semibold">Order a screencast</Link>
+              <Link href="/pricing" className="px-5 py-3 rounded-full border border-white/20 text-white font-semibold">See library pricing</Link>
+            </div>
+            <p className="mt-4 text-sm text-slate-400">One task per video. A 90-second tutorial is priced at 1.5× the 60-second rate and a 120-second tutorial at 2×, confirmed before we start.</p>
           </div>
 
           {/* Deep Content: 500+ Words Targeted Copy */}

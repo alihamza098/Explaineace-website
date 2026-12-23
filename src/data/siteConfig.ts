@@ -51,8 +51,8 @@ export const siteConfig = {
   contracts: {
     upwork: {
       title: "Upwork Direct Contract",
-      badge: "0% Client Fee",
-      desc: "Hire safely with Upwork escrow protection without paying any client marketplace fee (0% buyer fee).",
+      badge: "Escrow option",
+      desc: "Hire with Upwork escrow protection. Upwork fees apply as shown by Upwork.",
     },
     payoneer: {
       title: "Payoneer Direct Invoicing",
@@ -76,7 +76,7 @@ export const siteConfig = {
     { value: "4.8 / 5", label: "Client Rating", sub: "Based on verified feedback" },
     { value: "160+", label: "Fiverr Reviews", sub: "100% genuine buyer feedback" },
     { value: "Level 2", label: "Fiverr Seller", sub: "Vetted platform ranking" },
-    { value: "0% Fee", label: "Upwork Direct", sub: "Zero fee on client contract" },
+    { value: "Escrow", label: "Upwork Direct", sub: "Milestone approvals" },
   ],
   navLinks: [
     { name: "Work", href: "/work" },
