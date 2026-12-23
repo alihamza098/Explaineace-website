@@ -138,8 +138,12 @@ export default function SaasWalkthroughVideoPage() {
               SaaS Walkthrough Video Service
             </h1>
             <p className="mt-5 text-base sm:text-lg text-slate-300 leading-relaxed max-w-3xl">
-              Turn complex platforms into clear video walkthroughs that show the real interface at work. Our dedicated SaaS product demo video service combines calibrated 4K screen capture, dynamic 3D focal zooms, stabilized cursor physics, and studio voiceover narration to prove your software&apos;s value in under 90 seconds.
+              Turn complex platforms into clear video walkthroughs that show the real interface at work. A single 60-second walkthrough is $244 until 31 Dec 2026 (regular $349), first cut in 48–72 hours, with 4K capture, focal zooms, cursor smoothing and studio voiceover.
             </p>
+            <div className="mt-6 flex flex-wrap gap-3">
+              <Link href="/contact" className="px-5 py-3 rounded-full bg-accent-lime text-black font-semibold">Start a walkthrough</Link>
+              <Link href="/pricing" className="px-5 py-3 rounded-full border border-white/20 text-white font-semibold">Compare packages from $314</Link>
+            </div>
           </div>
 
           {/* Deep Content: 500+ Words Targeted Copy */}
