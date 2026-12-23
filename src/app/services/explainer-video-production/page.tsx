@@ -18,14 +18,14 @@ import { siteConfig } from "@/data/siteConfig";
 export const metadata: Metadata = {
   title: "SaaS Explainer Video Production Service",
   description:
-    "SaaS explainer video production for SaaS teams. Packages from $314. Single 60s explainer $244, delivered in 48–72 hours with voiceover, captions & full rights.",
+    "SaaS explainer video production from real product UI. Packages from $314 until 31 Dec 2026 (regular $449); single 60s explainer $244 (regular $349), 48–72 hours.",
   alternates: {
     canonical: "https://explainerace.com/services/explainer-video-production",
   },
   openGraph: {
     title: "SaaS Explainer Video Production Service | EXPLAINERACE",
     description:
-      "SaaS explainer video production for SaaS teams. Packages from $314. Single 60s explainer $244, delivered in 48–72 hours with voiceover, captions & full rights.",
+      "SaaS explainer video production from real product UI. Packages from $314 until 31 Dec 2026 (regular $449); single 60s explainer $244 (regular $349), 48–72 hours.",
     url: "https://explainerace.com/services/explainer-video-production",
     type: "website",
     images: [
@@ -41,7 +41,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "SaaS Explainer Video Production Service | EXPLAINERACE",
     description:
-      "SaaS explainer video production for SaaS teams. Packages from $314. Single 60s explainer $244, delivered in 48–72 hours with voiceover, captions & full rights.",
+      "SaaS explainer video production from real product UI. Packages from $314 until 31 Dec 2026 (regular $449); single 60s explainer $244 (regular $349), 48–72 hours.",
     images: ["https://img.youtube.com/vi/M5CJdH4k8wU/maxresdefault.jpg"],
   },
 };
@@ -58,6 +58,10 @@ const faqs = [
   {
     q: "What is the difference between an explainer video and a SaaS walkthrough?",
     a: "An explainer sells the outcome in a short story for someone who does not yet understand the offer. A walkthrough shows the actual interface in detail for someone already evaluating the product. Many clients order both: the explainer for the homepage, the walkthrough for product and pricing pages.",
+  },
+  {
+    q: "Should I order a single explainer, a package, or a custom film?",
+    a: "Order a single explainer ($244 until 31 Dec 2026, regular $349) for one homepage film. Choose a campaign package (from $314 until 31 Dec 2026, regular $449, 2 to 5 business days) when the launch also needs social edits in 16:9, 1:1 and 9:16. Choose the custom UI-motion tier ($840 to $1,260 until 31 Dec 2026, regular $1,200 to $1,800) when your interface needs bespoke vector reconstruction rather than screen capture.",
   },
   {
     q: "Do I need to supply a finished script?",
@@ -111,8 +115,8 @@ export default function ExplainerVideoProductionPage() {
   };
 
   const explainerIds = [
+    "zestbrief-ai-meeting-saas",
     "framer-saas-explainer",
-    "metrade-promo",
     "internet-under-the-sea-explainer",
   ];
   const relevantProjects = projects.filter((p) => explainerIds.includes(p.id));
@@ -153,7 +157,7 @@ export default function ExplainerVideoProductionPage() {
               SaaS Explainer Video Production Service
             </h1>
             <p className="mt-5 text-base sm:text-lg text-slate-300 leading-relaxed max-w-3xl">
-              Your product is hard to explain in words. A 60-second explainer video makes it obvious: one problem, one solution, three proof moments, one next step. Campaign packages from $314 bundle it with social edits for every screen; a single 60-second explainer is $244, delivered in 48 to 72 hours, with studio voiceover, captions, two revision rounds, and full commercial rights.
+              Your product is hard to explain in words. A 60-second explainer video makes it obvious: one problem, one solution, three proof moments, one next step. Campaign packages from $314 until 31 Dec 2026 (regular $449) bundle it with social edits for every screen; a single 60-second explainer is $244 until 31 Dec 2026 (regular $349), delivered in 48 to 72 hours, with studio voiceover, captions, two revision rounds, and full commercial rights.
             </p>
             <div className="mt-6 flex flex-wrap items-center gap-x-5 gap-y-2 text-xs sm:text-sm text-slate-300">
               <span className="inline-flex items-center gap-1.5">
@@ -189,7 +193,7 @@ export default function ExplainerVideoProductionPage() {
                   The format works because it respects the viewer&apos;s time. Sixty seconds, one message, one next step. The viewer finishes knowing what the product does, who it is for, and what to do next, which is exactly what a homepage has to achieve before any demo or sales call can do its work.
                 </p>
                 <p>
-                  Our <strong>explainer video production service</strong> is built for software and SaaS teams that need that clarity fast. We produce the video from script to finished file: narration drafted from your product, motion graphics or 4K screen capture, studio voiceover, and captions, delivered in 48 to 72 hours — $244 as a single video, or from $314 as part of a campaign package.
+                  Our <strong>explainer video production service</strong> is built for software and SaaS teams that need that clarity fast. We produce the video from script to finished file: narration drafted from your product, motion graphics or 4K screen capture, studio voiceover, and captions, delivered in 48 to 72 hours — $244 as a single video until 31 Dec 2026 (regular $349), or from $314 as part of a campaign package (regular $449).
                 </p>
                 <p>
                   If you are still deciding on format, our guide to{" "}
@@ -246,6 +250,56 @@ export default function ExplainerVideoProductionPage() {
 
               <section className="space-y-4">
                 <h2 className="text-2xl sm:text-3xl font-bold text-white tracking-tight">
+                  Real-UI Explainer, Walkthrough, or Custom: Which Route Fits?
+                </h2>
+                <p>
+                  Our explainers are built from your real product interface — captured screens, animated UI, and motion graphics matched to your brand — not generic character animation. That makes this page the right route when a SaaS or software team needs a homepage or launch film that shows the actual product doing the job. If viewers already understand the offer and need to see a workflow step by step, a{" "}
+                  <Link href="/services/saas-walkthrough-video" className="text-accent-lime hover:text-white underline">
+                    SaaS walkthrough video
+                  </Link>{" "}
+                  is usually the better fit; if the job is teaching existing users, start with{" "}
+                  <Link href="/services/screencast-tutorials" className="text-accent-lime hover:text-white underline">
+                    screencast tutorials
+                  </Link>
+                  .
+                </p>
+                <div className="space-y-3 pt-2">
+                  <div className="p-5 rounded-2xl bg-surface-card border border-white/[0.06]">
+                    <h3 className="font-semibold text-white text-sm">Single explainer — $244 until 31 Dec 2026 (regular $349)</h3>
+                    <p className="text-xs sm:text-sm text-slate-300 mt-1">One 60-second film in 48 to 72 hours. Best when you need one homepage or landing-page explainer and will handle distribution yourself.</p>
+                  </div>
+                  <div className="p-5 rounded-2xl bg-surface-card border border-white/[0.06]">
+                    <h3 className="font-semibold text-white text-sm">Campaign package — from $314 until 31 Dec 2026 (regular $449)</h3>
+                    <p className="text-xs sm:text-sm text-slate-300 mt-1">The master film plus social edits in 16:9, 1:1 and 9:16 (7 to 18 finished files depending on tier), delivered in 2 to 5 business days. Best for launches and feature releases that need every screen covered.</p>
+                  </div>
+                  <div className="p-5 rounded-2xl bg-surface-card border border-white/[0.06]">
+                    <h3 className="font-semibold text-white text-sm">Custom UI-motion explainer — $840–$1,260 until 31 Dec 2026 (regular $1,200–$1,800)</h3>
+                    <p className="text-xs sm:text-sm text-slate-300 mt-1">Bespoke vector reconstruction of your interface with fully animated UI, for products that cannot be screen-captured cleanly or need a more polished, conceptual treatment.</p>
+                  </div>
+                </div>
+                <p>
+                  Two recent examples show the range: the{" "}
+                  <Link href="/work/zestbrief-ai-meeting-saas" className="text-accent-lime hover:text-white underline">
+                    Zestbrief AI meeting walkthrough
+                  </Link>{" "}
+                  proves a 39-second real-UI story — meeting captured, summary written, action items synced — while the{" "}
+                  <Link href="/work/framer-saas-explainer" className="text-accent-lime hover:text-white underline">
+                    Framer SaaS explainer
+                  </Link>{" "}
+                  shows the motion-graphics treatment. For worked price examples across every tier, see our{" "}
+                  <Link href="/blog/saas-explainer-video-cost-2026" className="text-accent-lime hover:text-white underline">
+                    SaaS explainer video cost guide
+                  </Link>{" "}
+                  or the full{" "}
+                  <Link href="/pricing" className="text-accent-lime hover:text-white underline">
+                    pricing page
+                  </Link>
+                  .
+                </p>
+              </section>
+
+              <section className="space-y-4">
+                <h2 className="text-2xl sm:text-3xl font-bold text-white tracking-tight">
                   From Brief to Finished Video in 48 to 72 Hours
                 </h2>
                 <div className="space-y-3 pt-2">
@@ -286,7 +340,7 @@ export default function ExplainerVideoProductionPage() {
                   <div className="text-xs text-slate-400">single video · per 60 seconds</div>
                 </div>
                 <p className="text-xs text-slate-300 leading-relaxed">
-                  A complete 60-second explainer video: script, storyboard, motion graphics or 4K capture, studio voiceover, captions, and full commercial rights. As a single video this is our walkthrough-style tier — screen capture with dynamic zooms and studio voiceover. Campaign packages from $314 include it plus social edits for every screen. Bespoke custom UI-motion explainers with vector UI reconstruction are a separate tier at $840–$1,260.
+                  A complete 60-second explainer video: script, storyboard, motion graphics or 4K capture, studio voiceover, captions, and full commercial rights. As a single video this is our walkthrough-style tier — screen capture with dynamic zooms and studio voiceover. 30% off until 31 Dec 2026 (regular $349). Campaign packages from $314 until 31 Dec 2026 (regular $449) include it plus social edits for every screen. Bespoke custom UI-motion explainers with vector UI reconstruction are a separate tier at $840–$1,260 until 31 Dec 2026 (regular $1,200–$1,800).
                 </p>
 
                 <div className="space-y-2 pt-2 border-t border-white/[0.06]">

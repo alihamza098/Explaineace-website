@@ -1060,21 +1060,21 @@ export const projects: Project[] = [
     featured: true,
     caseStudy: {
       overview:
-        "Engineered a polished product walkthrough for Zestbrief, demonstrating how their AI engine captures video conference audio, generates concise executive summaries, and distributes action items to project management tools.",
+        "A 39-second real-UI walkthrough for Zestbrief, the AI meeting assistant, built around one testable story: the meeting is captured without host effort, the executive summary writes itself on screen, and action items sync to the team's tools. The structure follows the viewer's own question — what happens to my meeting after it ends? — and answers it in three visible beats, so the product's value is proven by the interface itself rather than described in voiceover. Delivered as a 4K master with a 1080p web export and 16:9 and 9:16 social cutdowns for homepage, launch and social use.",
       challenge:
-        "AI meeting tools face immense market clutter, and every vendor claims the same magic — so Zestbrief needed to visually prove a specific, testable promise: zero-hallucination summaries in seconds, without burdening the host. The difficulty is that transcription accuracy is invisible; viewers cannot see “no hallucinations” the way they can see a pretty dashboard. The video had to make an abstract AI quality claim concrete in 39 seconds, showing the engine capturing live video conference audio and turning it into something a busy executive would trust. Anything that looked like another generic AI demo would have drowned in the same clutter Zestbrief was trying to escape.",
+        "AI meeting tools face immense market clutter, and every vendor claims the same magic — so Zestbrief needed to visually prove a specific, testable promise: accurate summaries in seconds, without burdening the host. The difficulty is that transcription accuracy is invisible; viewers cannot see summary accuracy the way they can see a pretty dashboard. The video had to make an abstract AI quality claim concrete in 39 seconds, showing the engine capturing live video conference audio and turning it into something a busy executive would trust. Anything that looked like another generic AI demo would have drowned in the same clutter Zestbrief was trying to escape.",
       approach:
         "Designed high-precision 4K viewport zooms that follow the exact moments a viewer needs to believe: the automated recording notification appearing without host effort, one-click agenda generation, and action items syncing in real time to Slack and Notion. Snappy interface callouts land on the key AI takeaways as they are generated, so the summary writes itself on screen instead of being described in voiceover. Crisp 4K 60FPS capture with cursor smoothing keeps every click legible, kinetic highlight callouts mark the executive summary as it forms, and rhythmic sound design with tactile click and whoosh effects gives each sync a satisfying finish. Color-matched brand motion graphics and modern typography hold the whole piece inside Zestbrief's identity, so the 39 seconds read as one polished product, not a feature reel.",
       production: [
               "Crisp 4K 60FPS UI capture and cursor smoothing",
               "Kinetic highlight callouts on key AI takeaways",
               "Rhythmic sound design with tactile click and whoosh SFX",
-              "Color-matched brand motion graphics and modern typography"
+              "Color-matched brand motion graphics and modern typography",
+              "Three-beat structure: capture, summary, action-item sync",
+              "Summary shown forming on screen instead of described in voiceover"
       ],
       finalResult:
-        "Delivered a razor-sharp 39-second walkthrough that explains the core user value proposition before viewer drop-off occurs.",
-      clientOutcome:
-        "Boosted landing page conversion by 28% and reduced free-trial onboarding drop-offs within the first 30 days of release.",
+        "A 39-second walkthrough that makes an abstract AI quality claim concrete: viewers watch the recording start itself, the summary form, and the action items land in Slack and Notion. The reusable lesson for AI SaaS films is to show the output being produced in the real interface — a finished summary appearing on screen is more convincing than any claim about the model behind it. Teams planning a similar film can compare formats on our explainer production service page.",
       videoSpecs: {
         resolution: "4K UHD (3840x2160)",
         fps: "60 FPS",
