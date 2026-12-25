@@ -176,12 +176,10 @@ export const Footer: React.FC = () => {
             &copy; {currentYear} EXPLAINERACE by Ali. All rights reserved.
           </p>
           <div className="flex items-center gap-6">
-            <Link
-              href="/privacy"
-              className="inline-flex items-center min-h-11 py-1.5 text-slate-400 hover:text-white transition-colors underline"
-            >
-              Privacy Policy
-            </Link>
+            <Link href="/privacy" className="inline-flex items-center min-h-11 py-1.5 text-slate-400 hover:text-white transition-colors underline">Privacy Policy</Link>
+            <Link href="/terms" className="inline-flex items-center min-h-11 py-1.5 text-slate-400 hover:text-white transition-colors underline">Terms</Link>
+            <Link href="/cookies" className="inline-flex items-center min-h-11 py-1.5 text-slate-400 hover:text-white transition-colors underline">Cookies</Link>
+            <Link href="/author/ali-hamza" className="inline-flex items-center min-h-11 py-1.5 text-slate-400 hover:text-white transition-colors underline">Author</Link>
             <span className="text-slate-400">
               Upwork Direct Contract · Payoneer Invoicing · Fiverr Level 2
             </span>

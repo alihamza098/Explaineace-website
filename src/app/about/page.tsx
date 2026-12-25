@@ -227,6 +227,10 @@ export default function AboutPage() {
               </div>
             </div>
 
+            <div className="p-6 rounded-2xl bg-surface-card border border-white/[0.08] space-y-3">
+              <h2 className="text-xl font-bold text-white">Who writes our guides, and our editorial standards</h2>
+              <p className="text-sm sm:text-base text-slate-300 leading-relaxed">Our blog is written by <Link href="/author/ali-hamza" className="underline">Ali Hamza</Link>, founder of ExplainerAce, based in Multan, Pakistan and working remotely. Guides draw on production experience, cite primary sources for changing facts, date prices, label spec work where it applies, and do not publish invented results or testimonials. Corrections: {siteConfig.contactEmail}.</p>
+            </div>
             <div className="pt-6 flex flex-wrap items-center gap-4">
               <Link
                 href="/work"

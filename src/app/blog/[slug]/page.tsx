@@ -144,7 +144,7 @@ export default function BlogPostPage({ params }: BlogPostPageProps) {
       "@type": "Person",
       name: post.author.name,
       jobTitle: post.author.role,
-      url: `${siteConfig.siteUrl}/about`,
+      url: `${siteConfig.siteUrl}/author/ali-hamza`,
     },
     publisher: {
       "@type": "Organization",
@@ -268,11 +268,11 @@ export default function BlogPostPage({ params }: BlogPostPageProps) {
                 Ali
               </div>
               <div>
-                <span className="block text-sm font-semibold text-white">
-                  {post.author.name}
-                </span>
+                <Link href="/author/ali-hamza" className="block text-sm font-semibold text-white hover:underline">
+                  Ali Hamza
+                </Link>
                 <span className="block text-xs text-slate-400">
-                  {post.author.role} · 160+ Reviews (4.8★)
+                  {post.author.role}
                 </span>
               </div>
             </div>

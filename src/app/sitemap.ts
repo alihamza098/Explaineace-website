@@ -28,6 +28,9 @@ const staticLastModified: Record<string, string> = {
   "/process": "2026-12-01",
   "/contact": "2026-12-01",
   "/privacy": "2026-11-29",
+  "/terms": "2026-12-25",
+  "/cookies": "2026-12-25",
+  "/author/ali-hamza": "2026-12-25",
 };
 
 export default function sitemap(): MetadataRoute.Sitemap {
@@ -54,7 +57,8 @@ export default function sitemap(): MetadataRoute.Sitemap {
     priority: 0.85,
   }));
 
-  const projectPages = projects.map((p) => ({
+  const noindexProjectIds = new Set(["fitamps-onboarding-login","fitamps-trainer-setup","nz-leads-platform","maths-labs-interactive","screencast-production-showcase","fiverr-marketplace-brand-promo"]);
+  const projectPages = projects.filter((p) => !noindexProjectIds.has(p.id)).map((p) => ({
     url: `${baseUrl}/work/${p.id}`,
     lastModified: new Date("2026-11-29"),
     changeFrequency: "monthly" as const,

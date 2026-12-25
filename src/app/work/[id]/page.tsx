@@ -51,7 +51,9 @@ export async function generateMetadata({
 
   const caseStudyTitle = caseStudyTitleFor(project.title);
 
+  const noindexIds = new Set(["fitamps-onboarding-login","fitamps-trainer-setup","nz-leads-platform","maths-labs-interactive","screencast-production-showcase","fiverr-marketplace-brand-promo"]);
   return {
+    ...(noindexIds.has(project.id) ? { robots: { index: false, follow: true } } : {}),
     title: caseStudyTitle,
     description: `Watch the ${project.title} video case study by Ali — specs, UI zooms, client outcome, full breakdown.`,
     alternates: {
