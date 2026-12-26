@@ -2176,8 +2176,8 @@ export const blogPosts: BlogPost[] = [
     metaDescription:
       "AI UGC ad hooks decide whether viewers stay or skip. Learn the hook types that work and how to test the first 3 seconds before scaling ad spend.",
     publishedAt: "2026-11-11",
-    updatedAt: "2026-12-13",
-    readingTime: "6 min read",
+    updatedAt: "2026-12-26",
+    readingTime: "7 min read",
     category: "AI Video & Ads",
     featuredImage: "https://img.youtube.com/vi/AF_MrFEaAMU/maxresdefault.jpg",
     author: {
@@ -2228,8 +2228,8 @@ export const blogPosts: BlogPost[] = [
             "The call-out: name the exact viewer — 'If you run a small agency and still chase invoices in spreadsheets…' — specificity makes the right people stop",
             "The problem-first open: state the painful moment before the product — 'I used to spend every Sunday night reconciling payments by hand'",
             "The myth-bust: challenge a default assumption — 'You don't need a bigger team to handle support. You need to stop answering the same question twice'",
-            "The result-first open: lead with the outcome, then explain — 'This app turned my 40-minute reporting task into about four minutes'",
-            "The curiosity gap: open a loop the viewer wants closed — 'The setting nobody turns on is the one that doubled our trial conversions'",
+            "The result-first open: lead with the outcome, then explain — 'This app turned my 40-minute reporting task into about four minutes' (illustrative — swap in a timed result from your own product)",
+            "The curiosity gap: open a loop the viewer wants closed — 'The setting most teams never turn on is the one that saves the most clicks' (illustrative line — only use a claim your product can prove)",
           ],
         },
         {
@@ -2247,6 +2247,23 @@ export const blogPosts: BlogPost[] = [
           },
         },
         {
+          id: "creative-testing-workflow",
+          heading: "The Creative-Testing Workflow, Round by Round",
+          body: [
+            "Hook testing works best as a repeating round, not a one-off experiment. Each round changes one layer, keeps a control, and writes the result into your hook library before the next round starts. That discipline is what turns a handful of ads into a system you can brief again next month.",
+            "A practical cadence for a small team is one round per week while a campaign is active: hooks first, because they decide whether anything else gets seen; then bodies behind the winning hook; then offers and calls to action. If a round produces no clear winner, that is still a result — it usually means the concept, not the opening, needs rethinking.",
+          ],
+          table: {
+            headers: ["Round", "Change only this", "Keep frozen", "Decision rule"],
+            rows: [
+              ["1 — Hooks", "3–5 openings for one concept", "Body, presenter, offer, audience, budget split", "Winner = best retention past the opening plus clicks/installs vs your own baseline"],
+              ["2 — Bodies", "Demo order, proof, story behind the winning hook", "Winning hook, offer, audience", "Keep the body that turns watches into next steps, not just longer watches"],
+              ["3 — Offer/CTA", "Call to action, landing promise, price framing", "Winning hook and body", "Judge on completed next steps; a click lift with no completions is not a win"],
+              ["4 — Refresh", "New hooks against the current control", "Current best full ad as control", "Replace the control only when a challenger beats it on the same measures"],
+            ],
+          },
+        },
+        {
           id: "production-workflow",
           heading: "Producing Hook Variations With AI",
           body: [
@@ -2256,12 +2273,28 @@ export const blogPosts: BlogPost[] = [
           ],
         },
         {
+          id: "hook-first-example",
+          heading: "What a Hook-First Opening Looks Like",
+          body: [
+            "Penny's 20-second portfolio example is a useful first-frame lesson: the product, the motion and the promise are all visible immediately, with no logo build or presenter introduction spending the opening seconds. That is the standard a hook test is trying to reach — the viewer knows what this is and why it might matter before they decide to stay or swipe.",
+            "The same discipline applies whatever the format: Nexus AI's launch promo leads with the product moment, Bloom's app film opens on the interface itself, and Invoy's 17-second cut is built around one paid-on-time outcome. None of them spends its opening on branding. When you write hook variations, judge every opening against that bar: product or problem visible in frame one, claim readable with the sound off, and a reason to watch the next five seconds.",
+          ],
+          video: {
+            videoId: "P8ceM6b5eDc",
+            title: "Penny — 20-second kinetic UI promo",
+            subtitle: "Product, motion and promise in the first frame: no logo build, no slow introduction.",
+            category: "AI/social ad example",
+            duration: "0:20",
+            projectId: "penny-kinetic-ui-promo",
+          },
+        },
+        {
           id: "mistakes",
           heading: "Hook Mistakes That Waste Good Ads",
           body: [
             "The most common mistake is the slow build: logo animations, 'Hey guys, welcome back,' or a presenter introducing themselves. Your name and brand earn attention later; the opening must spend its three seconds entirely on the viewer. A close second is the vague promise — 'This app will change your life' says nothing, while 'This app reconciles your invoices while you sleep' says something testable.",
             "Also avoid hooks the ad cannot pay off. A curiosity gap that the body never closes, or a result the product cannot actually deliver, may win the watch and lose the trust — and platforms notice the difference between clicks and satisfied clicks. Every hook in this guide's list works with honest claims; if a hook only works when exaggerated, it is the wrong hook.",
-            "Ready to put this into practice? Our [AI UGC & Product Ad Service](/services/ai-ugc-ads) produces hook-tested ad sets for apps and SaaS, and our breakdown of [AI UGC Video Ads: Cost and ROI](/blog/ai-ugc-video-ads-cost-roi-guide) covers what a testing programme should budget. Compare tiers on the [Pricing Page](/pricing) when you are ready to brief a batch.",
+            "Ready to put this into practice? Our [AI UGC & Product Ad Service](/services/ai-ugc-ads) produces hook-tested ad sets for apps and SaaS, and our breakdown of [AI UGC Video Ads: Cost and ROI](/blog/ai-ugc-video-ads-cost-roi-guide) covers what a testing programme should budget. AI UGC ads are $140–$210 per ad during the 30% sale until 31 Dec 2026 (regular $200–$300 per ad). Compare tiers on the [Pricing Page](/pricing) when you are ready to brief a batch.",
           ],
         },
       ],
@@ -2281,6 +2314,10 @@ export const blogPosts: BlogPost[] = [
         {
           q: "Should the hook mention my product's name?",
           a: "Usually not in the first line. The opening should name the viewer's problem, situation, or desired result. Introduce the product once the viewer has a reason to care — typically right after the hook, at the start of the body. Brand-first openings are one of the most common reasons good ads get skipped.",
+        },
+        {
+          q: "What should I test after I find a winning hook?",
+          a: "Keep the winning hook as your control and test the body behind it next — demo order, proof and story — then the offer and call to action. Changing one layer per round is what tells you why an ad won. Once a full ad is your control, write fresh hooks against it rather than starting from zero.",
         },
       ],
     },
